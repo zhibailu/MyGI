@@ -199,3 +199,20 @@ class BaselineChecks(TestCase):
         self.addCleanup(lambda:junction.rmdir() if junction.exists() else None)
         with self.assertRaisesRegex(ValueError,'link'):reclaim(self.settings,sealed)
         self.assertEqual((other/'keep').read_text(encoding='utf-8'),'keep')
+
+    def test_owned_root_alias_preserves_physical_containment_and_inner_link_rejection(self):
+        import subprocess
+        from mygi.preprocessing.store import owned
+        physical=self.root/'physical';physical.mkdir()
+        child=physical/'child';child.mkdir()
+        alias=self.root/'alias'
+        subprocess.run(['cmd','/c','mklink','/J',str(alias),str(physical)],check=True,capture_output=True)
+        self.addCleanup(lambda:alias.rmdir() if alias.exists() else None)
+        self.assertEqual(owned(alias/'child',alias).resolve(),child.resolve())
+        with self.assertRaisesRegex(ValueError,'escaped'):owned(alias/'child/..',alias)
+        outside=self.root/'outside';outside.mkdir()
+        with self.assertRaisesRegex(ValueError,'escaped'):owned(outside,alias)
+        inner=physical/'linked'
+        subprocess.run(['cmd','/c','mklink','/J',str(inner),str(outside)],check=True,capture_output=True)
+        self.addCleanup(lambda:inner.rmdir() if inner.exists() else None)
+        with self.assertRaisesRegex(ValueError,'link'):owned(alias/'linked',alias)

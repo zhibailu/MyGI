@@ -28,12 +28,15 @@ def digest(value):
 
 def owned(path,root):
     """Resolve destructive targets within their owner, rejecting directory links."""
-    path,root=Path(path).absolute(),Path(root).resolve()
+    # Compare the same lexical form first. Windows TEMP can use an 8.3 alias,
+    # whereas resolve() expands it; mixing the two rejects valid owned paths.
+    path,root=Path(path).absolute(),Path(root).absolute()
     if not path.is_relative_to(root) or path==root:raise ValueError('Cleanup target escaped its owned root')
     for part in (path,*path.parents):
         if part==root:break
         if part.is_symlink() or part.is_junction():raise ValueError('Cleanup target traverses a link')
-    if not path.resolve().is_relative_to(root):raise ValueError('Resolved cleanup target escaped its owned root')
+    physical,owner=path.resolve(),root.resolve()
+    if physical==owner or not physical.is_relative_to(owner):raise ValueError('Resolved cleanup target escaped its owned root')
     return path
 
 
