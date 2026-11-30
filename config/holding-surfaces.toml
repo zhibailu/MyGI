@@ -1,0 +1,6 @@
+# Current approximate female-traveler template and permission evidence.
+source = "data/reference/holding-model.json"
+# Explicit model selection; add user body overrides here, never to source facts.
+[body]
+# User approximation: round the source radius up for the female capsule.
+radius = 0.20

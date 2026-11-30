@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "CN 7.2 static planning baseline",
+  "units": "metres, seconds, stamina, degrees",
+  "conditions": "Existing nominal offline model; climb cycle metres retain historical unscaled animation envelope, not actual live speed. No buffs.",
+  "evidence": [
+    "data/reference/planning-motion-evidence.json"
+  ],
+  "model": {
+    "full_stamina": 240.0,
+    "climb_stamina_per_metre": 7.092497874910324,
+    "climb": {
+      "vertical_cycle_metres": 0.84483176,
+      "lateral_cycle_metres": 0.5639762,
+      "events_per_cycle": 2.0,
+      "slope_reference_degrees": 50.0,
+      "base_charge": 0.8,
+      "slope_linear": 0.002,
+      "slope_quadratic": 0.00016,
+      "maximum_charge": 2.0
+    },
+    "glide": {
+      "horizontal_speed": 6.0,
+      "descent_speed": 1.899999976158142,
+      "stamina_per_second": 3.0,
+      "evidence": [
+        "data/reference/planning-motion-evidence.json"
+      ]
+    }
+  }
+}

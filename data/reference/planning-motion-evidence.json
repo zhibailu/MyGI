@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "scope": "Offline base movement, PlayerGirl animation reference; no buffs, no live actor input",
+  "client": {
+    "exe_sha256": "8b014f64b5dc12fbc476e0c362b053abfdd7a1378cd282e4ad81057621dbd6b5",
+    "version": "CN 7.2"
+  },
+  "stamina": {
+    "baseline": 240,
+    "source": "https://github.com/DimbreathBot/AnimeGameData/blob/a311cd77d7dafbd2bedc7d3cac4e986c6125b586/ExcelBinOutput/ConstValueExcelConfigData.json",
+    "source_sha256": "54637a73348835f93127e05bcb74abf4d5c95d7fb04811b873c1ca7f19993003",
+    "derivation": "100 base + 140 extra; fixed nominal planning baseline, not an account query"
+  },
+  "climb": {
+    "event_pattern": {
+      "asset": "NudeHeroine_T1_EventPattern",
+      "cab": "CAB-a48cfd39d4ef368ac6a4ee161e837eeb",
+      "path_id": 2205271588345808153,
+      "block": "00/06031170.blk",
+      "sha256": "8dd6e8274e3d1c6b8b75c16fb0c263b1f7668c4950b8f57ab349dfb97a45f5c2",
+      "pattern_name_offset": 3600,
+      "name": "ClimbStep",
+      "events": [
+        {
+          "type": 11,
+          "normalized_time": 0.25
+        },
+        {
+          "type": 11,
+          "normalized_time": 0.75
+        }
+      ],
+      "record_stride": 52
+    },
+    "animation": {
+      "block": "00/04161624.blk",
+      "sha256": "1c63ea2b62324319a3e5c49bf6ff8ebe0ef5f3d90f400d352e0d6188b22f75ba",
+      "cycles": [
+        {
+          "name": "Ani_Avatar_Girl_ClimbU",
+          "metres": 0.84483176
+        },
+        {
+          "name": "Ani_Avatar_Girl_ClimbR",
+          "metres": 0.5639762
+        }
+      ],
+      "source": "Unity AnimationClip averageSpeed, duration 1; phase data independently matches vertical displacement"
+    },
+    "charge": {
+      "source": "https://github.com/Havesten/hk4e-sources/blob/master/src/player/avatar/avatar.cpp",
+      "symbol": "Avatar::getClimbCostStamina / procStaminaStep",
+      "formula": "clamp(0.8 + 0.002*(slope-50) + 0.00016*(slope-50)^2, 0.8, 2)",
+      "unit": "stamina per step EVENT, not per metre",
+      "maximum": 2,
+      "compatibility": "3.4 server consumer; named constants independently match the 7.2 Excel table"
+    },
+    "envelope": {
+      "search_path_metres": 95.04357300000001,
+      "vertical_90_degree_metres": 66.93209366197185,
+      "lateral_90_degree_metres": 44.68121302816902,
+      "derivation": "Search uses the minimum event charge and longest cycle; acceptance integrates event cost on contact normals and selected axis cycles. All consuming phases share 180 units.",
+      "scope": "Average animation-event model; diagonal blends use the slower sourced axis conservatively. Attachment/mantle charged at maximum traced rate; missing contact normals use the sourced maximum charge."
+    }
+  },
+  "glide": {
+    "state_class": "PBPEDGONJDM",
+    "state_getter_rva": "0x13521730",
+    "state_id": 13,
+    "constructor_rva": "0x1352b000",
+    "velocity_propagation_rva": "0x13524a70",
+    "horizontal_field": "0x234",
+    "horizontal_default_m_s": 6,
+    "descent_cap_field": "0x2d8",
+    "vertical_default_m_s": -1.899999976158142,
+    "stamina_s": 3,
+    "scope": "steady deployed base flight; excludes acceleration/deployment, turning and region/character modifiers",
+    "evidence": "ctor field writes and velocity consumers, plus CONST_VALUE_FLY_COST_STAMINA and server periodic timer"
+  }
+}

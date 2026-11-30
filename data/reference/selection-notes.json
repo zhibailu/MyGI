@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "role": "user selection archive, separate from official facts",
+  "active": false,
+  "scope": "Record only; frozen movement/navigation source remains the task-start authority",
+  "jump_rise_metres": 1.0,
+  "climb_distance_weight": 2.5,
+  "jump_evidence": "data/reference/jump-heights.json"
+}

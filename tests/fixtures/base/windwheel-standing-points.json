@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "风车菊",
+    "area_name": "蒙德",
+    "x": 2488.1455078125,
+    "z": 277.2744140625,
+    "evidence": "modules-base/runs/user-flower-coordinate-check/input-1.png",
+    "coordinate_source": "BetterGI surface SIFT localization of user standing screenshot",
+    "coordinate_meaning": "Measured standing anchor; not an exported game resource or exact plant centre",
+    "reference_heading": null,
+    "nearest_portal": 37
+  },
+  {
+    "id": 2,
+    "name": "风车菊",
+    "area_name": "蒙德",
+    "x": 2486.0693359375,
+    "z": 274.8779296875,
+    "evidence": "modules-base/runs/user-flower-coordinate-check/input-2.png",
+    "coordinate_source": "BetterGI surface SIFT localization of user standing screenshot",
+    "coordinate_meaning": "Measured standing anchor; not an exported game resource or exact plant centre",
+    "reference_heading": null,
+    "nearest_portal": 37
+  },
+  {
+    "id": 3,
+    "name": "风车菊",
+    "area_name": "蒙德",
+    "x": 2485.6845703125,
+    "z": 273.828125,
+    "evidence": "modules-base/runs/user-flower-coordinate-check/input-3.png",
+    "coordinate_source": "BetterGI surface SIFT localization of user standing screenshot",
+    "coordinate_meaning": "Measured standing anchor; not an exported game resource or exact plant centre",
+    "reference_heading": null,
+    "nearest_portal": 37
+  },
+  {
+    "id": -101,
+    "name": "风车菊",
+    "x": 1930.865234375,
+    "z": -1233.701171875,
+    "evidence": "terrain-lab/runs/near-multi-23/stopped-1.png",
+    "coordinate_meaning": "Measured stopped-F standing anchor; not plant centre and not a material database ID",
+    "criterion": "Nearest visible flower in this local cluster; stopped F required",
+    "area_name": "蒙德",
+    "coordinate_source": "BetterGI surface SIFT localization of stopped-F screenshot",
+    "nearest_portal": 4
+  },
+  {
+    "id": -102,
+    "name": "风车菊",
+    "x": 1873.658203125,
+    "z": -1279.0625,
+    "evidence": "terrain-lab/runs/resource-field-21/stopped-1553.png",
+    "coordinate_meaning": "Measured stopped-F standing anchor; not plant centre and not a material database ID",
+    "criterion": "Nearest visible flower in this local cluster; stopped F required",
+    "area_name": "蒙德",
+    "coordinate_source": "BetterGI surface SIFT localization of stopped-F screenshot",
+    "nearest_portal": 4
+  },
+  {
+    "id": -103,
+    "name": "风车菊",
+    "x": 1896.66796875,
+    "z": -1418.54296875,
+    "evidence": "terrain-lab/runs/resource-field-22/stopped-1542.png",
+    "coordinate_meaning": "Measured stopped-F standing anchor; not plant centre and not a material database ID",
+    "criterion": "Nearest visible flower in this local cluster; stopped F required",
+    "area_name": "蒙德",
+    "coordinate_source": "BetterGI surface SIFT localization of stopped-F screenshot",
+    "nearest_portal": 4
+  }
+]

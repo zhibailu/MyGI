@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-23",
+  "scope": "Local migration discovery; not a full file inventory or backup.",
+  "deletion_ready": false,
+  "source_baseline_scope": "Source, configs, docs, business coordinates and existing frozen test fixtures only.",
+  "observed_directory_summaries": [
+    {
+      "path": "terrain-lab/assets/client-data",
+      "files": 276897,
+      "approx_mib": 2873.0,
+      "role": "extracted_client_truth_and_indexes"
+    },
+    {
+      "path": "terrain-lab/assets/tools",
+      "files": 9335,
+      "approx_mib": 1980.1,
+      "role": "third_party_sources_sdks_and_binaries"
+    },
+    {
+      "path": "terrain-lab/assets/geometry",
+      "files": 399,
+      "approx_mib": 104.7,
+      "role": "derived_geometry_with_provenance"
+    },
+    {
+      "path": "terrain-lab/assets/world-heightfields",
+      "files": 2,
+      "approx_mib": 93.2,
+      "role": "derived_heightfields"
+    },
+    {
+      "path": "terrain-lab/assets/navigation",
+      "files": 30,
+      "approx_mib": 76.3,
+      "role": "derived_navigation_and_saved_inputs"
+    },
+    {
+      "path": "modules-base/evidence/heading-white",
+      "files": 243,
+      "approx_mib": 445.0,
+      "role": "historical_evidence"
+    },
+    {
+      "path": "modules-base/evidence/heading-field",
+      "files": 116,
+      "approx_mib": 168.9,
+      "role": "historical_evidence"
+    }
+  ],
+  "anchors": [
+    {
+      "path": "README.md",
+      "bytes": 5869,
+      "sha256": "2feb306c8b59febb233fe0e52069e7396e118a783ccede648c655d34ba3bdb44"
+    },
+    {
+      "path": "data/teleports.json",
+      "bytes": 428769,
+      "sha256": "ec50223920ca2b10e54883aecb9338f211288f788c67af9414e909f3e6b2456b"
+    },
+    {
+      "path": "data/materials.json",
+      "bytes": 8405051,
+      "sha256": "3cc75aa21778e734f8140fcf327f5aa91fb929d9c6745337747cc2923508d43d"
+    },
+    {
+      "path": "modules-base/state/pickups.json",
+      "bytes": 13986,
+      "sha256": "24486432607804bceffb82fbe23d223edf27881f172a4e311f4f2e63a5bf3884"
+    },
+    {
+      "path": "terrain-lab/assets/client-data/client-motion-01/navigation-data.json",
+      "bytes": 2633391,
+      "sha256": "652e00c22a8b6f79faa8ec39fb5e0d71243992b67e03f785169fd87d98db53d0"
+    },
+    {
+      "path": "terrain-lab/assets/client-data/client-mondstadt-mesh-01/index.json",
+      "bytes": 11204975,
+      "sha256": "ec849daa24d8d89c45f452812e2a0919387bd8e0982d063cf7d375d6441cbac2"
+    },
+    {
+      "path": "terrain-lab/assets/client-data/windrise-instances-01/instances.json",
+      "bytes": 7488611,
+      "sha256": "9c66236cc62b3b3432b5ca46f3400bcb0756ad89ef5feac24a5fee464fc9d0a3"
+    },
+    {
+      "path": "terrain-lab/assets/client-data/windrise-prop-resources-01/resources.json",
+      "bytes": 4841352,
+      "sha256": "ef17514ede9a946333bf23c369417f825cf9cbd73e172e33ae222dff2a301be7"
+    },
+    {
+      "path": "terrain-lab/assets/geometry/placed-collision/index.json",
+      "bytes": 3365576,
+      "sha256": "1ea1106667aee2a2c67595496d6aa5eb8d73d03544bdc58da820b951f129c505"
+    },
+    {
+      "path": "terrain-lab/assets/navigation/city-regression/build.json",
+      "bytes": 1024,
+      "sha256": "5d2fd06776063f517c4558cc8d7f4561c5ba032c74a9352a42ca870abb50011e"
+    },
+    {
+      "path": "terrain-lab/runs/raw-material-audit-20261123/audit.json",
+      "bytes": 17210,
+      "sha256": "83dd64d4d68ea844641040cc705f155a6851a0bdd4e62b9648e9787f41cbf2f2"
+    }
+  ],
+  "third_party_sources": [
+    {
+      "path": "terrain-lab/assets/tools/AnimeStudio-official",
+      "commit": "76234e9f6f5a839504f41f9612719529fe2309a5",
+      "working_tree_dirty": false
+    },
+    {
+      "path": "terrain-lab/assets/tools/unluac-source",
+      "commit": "9c59af46483a932a47224bf2ac84ad8a63094da5",
+      "working_tree_dirty": true
+    }
+  ],
+  "pending": [
+    "Create complete per-file resource and state manifests before migration.",
+    "Copy or relocate retained assets and state; verify hashes independently before deleting source paths.",
+    "Record rebuild dependencies, licensing and source revisions; verify reconstruction.",
+    "Preserve historical evidence needed to explain known failures."
+  ]
+}

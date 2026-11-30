@@ -1,0 +1,6 @@
+# Register original client scene builds here after restoration.
+[scenes.windrise-original]
+package = "windrise-original-04"
+
+[scenes.springvale-original]
+package = "springvale-original-01"

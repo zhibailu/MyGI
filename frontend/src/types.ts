@@ -1,0 +1,20 @@
+export type Vec3 = [number, number, number];
+export interface SceneDisplay {
+  objects: Record<string, {visibility:{serialized_visible:boolean;renderer_enabled:boolean;runtime_activation:string};preview?:{material:string;texture:string;alpha_test:number;scale:{X:number;Y:number};offset:{X:number;Y:number};approximation:string}|null;unsupported?:string}>;
+  meshes: Record<string,{uv:number[]}>;
+  coverage: {render_objects:number;source_facts:number;textured:number};
+}
+export interface SceneRef { id: string; title: string; metadata_sha256: string; geometry_sha256: string; navmesh_sha256: string; bounds: Vec3[]; kind: string; sources: string[]; execution_blockers: string[]; navigation_ready: boolean; summary: {objects:number; meshes:number; chunks:number; rendered_instances:number; triangles:number}; profile: Partial<{radius:number; height:number; cellSize:number; cellHeight:number}> }
+export interface SceneObject { id:string; instance_id:string; name:string; layer:'render'|'collision'|'terrain'; physical?:boolean; collider?:{enabled?:boolean;is_trigger?:boolean}; mesh:string; matrix:number[][]; bounds:Vec3[]; activation:string; placement_uncertainty:string[]; instance?:{instance_key:number|string; group_key:number|string; position:Vec3; rotation_euler:Vec3|null; scale:Vec3|null}; source:Record<string,unknown> }
+export interface SceneIssue {instance_id:string; instance_key:number|string|null; position:Vec3|null; in_window:boolean; extent_known:boolean; reasons:string[]}
+export interface SceneDocument {schema:number; id:string; focus:Vec3; bounds:Vec3[]; coverage?:Vec3[][]; meshes:Record<string,{triangles:number; sha256:string; source:Record<string,unknown>}>; chunks:Record<string,{bounds:Vec3[]; objects:number}>; issues:SceneIssue[];summary?:SceneRef['summary']}
+export type MovementMode = 'walk'|'climb'|'drop'|'glide';
+export interface ActionSegment {mode:MovementMode; points:Vec3[]; corners:Vec3[]; length:number; conditions:string[]; requirements:Record<string,number>}
+export interface Scenario { portal_id?:number; id: string; title: string; scene_id: string; start: Vec3; goal: Vec3; modes?:MovementMode[]; scene_geometry_sha256?:string }
+export interface RoutePlan { field_trial:boolean; verification?:{ready:boolean;reason:string|null}; origin:{portal_id:number;name:string;landing:Vec3;source:string}|null; id: string; scene: SceneRef; requested_start: Vec3; requested_goal: Vec3; execution_blockers:string[]; budgets:({max_seconds:number; stamina_required:number}|null)[]; route: {status: string; ground_status:string; segments:ActionSegment[]; corners: Vec3[]; points: Vec3[]; length: number | null; direct_walk: boolean | null; actor:{name:string; party_slot:number; calibrated:boolean}; execution_accepted:boolean; search:{budget_exhausted:boolean; candidates_checked:number; query_bounds?:Vec3[]}} }
+export interface Stamina {current:number; maximum:number; resolution:number}
+export interface Pose {stamina: Stamina | null; stamina_reason: string | null; frame: number; captured: number; x: number | null; z: number | null; heading: number | null; y_measured: boolean; position_reason: string | null; heading_reason: string | null; motion: string}
+export interface Status {status: string; kind:string|null; error: string | null; run_id: string | null; pose: Pose | null; observation_age: number | null; supervision?:{state:string; forward_seconds_left:number; last_decision_frame:number}|null}
+export interface Run {id: string; kind: string; status: string; error?: string; started_at: string; configuration: {scene?: SceneRef}}
+export interface TimelineEvent { kind: string; t: number; frame?: number; captured?: number; media?: string; actual_xz?: [number, number]; model_ground_xyz?: Vec3; corners?: Vec3[]; points?: Vec3[]; start?: number; end?: number; keys?: string[]; reason?: string; status?: string; error?: string }
+export interface CalibrationResultEvent extends TimelineEvent {kind:'calibration_result'; held_seconds:number; input_segments:number; displacement_xz:number; observations:number; verdict:'needs_visual_review'}

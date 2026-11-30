@@ -1,0 +1,35 @@
+{
+  "id": "00-confirmed-star",
+  "title": "清泉镇 · 用户确认的白色星标",
+  "scene_id": "springvale-original",
+  "scene_geometry_sha256": "c072ec6855d80d49fd3124da2896c7a98b92ac40392fe2cdeaf65f09b772e46d",
+  "start": [
+    1679.7822,
+    263.5595,
+    -887.194
+  ],
+  "goal": [
+    1711.4453125,
+    300.838964690344,
+    -923.529296875
+  ],
+  "modes": [
+    "walk",
+    "climb",
+    "drop",
+    "glide"
+  ],
+  "actor": "traveler-slot-1",
+  "acceptance": "user-confirmed target; route search incomplete; not game verified",
+  "target_source": {
+    "image": "codex-clipboard-7ac31eb7-7f67-4410-8789-3b5a64490ab5.png",
+    "pixel": [
+      309,
+      177
+    ],
+    "registration_evidence": "artifacts/verification/confirmed-star-goal.json",
+    "y_source": "highest model navigation support at registered star XZ"
+  },
+  "start_source": "teleport 44 tranPosition from data/teleports.json; task origin, not current player position",
+  "portal_id": 44
+}

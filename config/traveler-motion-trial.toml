@@ -1,0 +1,13 @@
+actor_id = "traveler-slot-1"
+calibrated = false
+evidence = ["docs/navigation-field-trial.md"]
+climb_speed_lower = 0.5
+glide_speed_lower = 1.0
+safe_drop_height = 1.0
+glide_ratio_lower = 1.0
+stamina_capacity = 200.0
+climb_stamina_per_meter_upper = 4.0
+glide_stamina_per_second_upper = 20.0
+stamina_recovery_per_second_lower = 6.0
+transition_seconds_upper = 12.0
+stamina_recovery_delay_upper = 3.0

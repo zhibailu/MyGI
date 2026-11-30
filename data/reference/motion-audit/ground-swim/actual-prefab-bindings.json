@@ -1,0 +1,357 @@
+[
+  {
+    "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\06703886.blk",
+    "cab": "CAB-3a06d6ff022cbc8961c82c657945f3e6",
+    "animatorid": -9221821621683780181,
+    "goid": 4780175258593139887,
+    "avatar": {
+      "cab": "cab-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575
+    },
+    "avatar_object": {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04161624.blk",
+      "cab": "CAB-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575,
+      "type": "Avatar",
+      "name": "Avatar_Girl_Sword_PlayerGirl_ModelAvatar",
+      "scale": 0.92720217,
+      "root": {
+        "t": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "q": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "W": 1
+        },
+        "s": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      },
+      "externals": []
+    },
+    "controller": {
+      "cab": "cab-f373a19a6fe8bf99f2d01aadb3c9ca6c",
+      "id": 7742086965980860790
+    },
+    "transform_chain": [
+      {
+        "id": 2372421640103802388,
+        "goid": 4780175258593139887,
+        "name": "Avatar_Girl_Sword_PlayerGirl",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 2400881107277570480
+        }
+      },
+      {
+        "id": 2400881107277570480,
+        "goid": 6947216317714935880,
+        "name": "Avatar_Girl_Sword_PlayerGirl",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ]
+  },
+  {
+    "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\06703886.blk",
+    "cab": "CAB-d4eb83db261c0f73e4b38a6742522826",
+    "animatorid": 5419459303525510849,
+    "goid": -8454112886027203596,
+    "avatar": {
+      "cab": "cab-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575
+    },
+    "avatar_object": {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04161624.blk",
+      "cab": "CAB-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575,
+      "type": "Avatar",
+      "name": "Avatar_Girl_Sword_PlayerGirl_ModelAvatar",
+      "scale": 0.92720217,
+      "root": {
+        "t": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "q": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "W": 1
+        },
+        "s": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      },
+      "externals": []
+    },
+    "controller": {
+      "cab": "cab-899c2e4c62d61ff1ef699c39104cc3c7",
+      "id": 7957646764945962324
+    },
+    "transform_chain": [
+      {
+        "id": -2252664285280946521,
+        "goid": -8454112886027203596,
+        "name": "Avatar_Girl_Sword_PlayerGirl",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": -993591735130778084
+        }
+      },
+      {
+        "id": -993591735130778084,
+        "goid": 392509317651391123,
+        "name": "Avatar_Girl_Sword_PlayerGirl_Edit",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ]
+  },
+  {
+    "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\06703886.blk",
+    "cab": "CAB-b340071aef74fba1d82d79dd5a068c50",
+    "animatorid": 4983896564356035479,
+    "goid": 3493633009707526585,
+    "avatar": {
+      "cab": "cab-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575
+    },
+    "avatar_object": {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04161624.blk",
+      "cab": "CAB-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575,
+      "type": "Avatar",
+      "name": "Avatar_Girl_Sword_PlayerGirl_ModelAvatar",
+      "scale": 0.92720217,
+      "root": {
+        "t": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "q": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "W": 1
+        },
+        "s": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      },
+      "externals": []
+    },
+    "controller": {
+      "cab": "cab-962564dc3c0f067353959ac991ece188",
+      "id": -1774136090090419769
+    },
+    "transform_chain": [
+      {
+        "id": 1686493708674437661,
+        "goid": 3493633009707526585,
+        "name": "Avatar_Girl_Sword_PlayerGirl",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": -3311156597362182708
+        }
+      },
+      {
+        "id": -3311156597362182708,
+        "goid": 4502944993855508483,
+        "name": "Avatar_Girl_Sword_PlayerGirl_HeroEntity",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ]
+  },
+  {
+    "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\09572612.blk",
+    "cab": "CAB-cdf0b2bcf6020dd123d2c9d1d04eb039",
+    "animatorid": 1550214132424384442,
+    "goid": 8193136595170497897,
+    "avatar": {
+      "cab": "cab-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575
+    },
+    "avatar_object": {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04161624.blk",
+      "cab": "CAB-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575,
+      "type": "Avatar",
+      "name": "Avatar_Girl_Sword_PlayerGirl_ModelAvatar",
+      "scale": 0.92720217,
+      "root": {
+        "t": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "q": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "W": 1
+        },
+        "s": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      },
+      "externals": []
+    },
+    "controller": {
+      "cab": "cab-a09c1e2e59a9f3f01967a35871a0baa8",
+      "id": -8918162026794088494
+    },
+    "transform_chain": [
+      {
+        "id": 5583582064525645850,
+        "goid": 8193136595170497897,
+        "name": "Avatar_Girl_Sword_PlayerGirl",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 6530161888848144093
+        }
+      },
+      {
+        "id": 6530161888848144093,
+        "goid": 4122186278034012637,
+        "name": "Avatar_Girl_Sword_PlayerGirl_HeroEntity_Edit",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ]
+  },
+  {
+    "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\09572612.blk",
+    "cab": "CAB-46245a0580ddada04b3049aa2cfbfa11",
+    "animatorid": 4141199614360508480,
+    "goid": 8800633586713178811,
+    "avatar": {
+      "cab": "cab-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575
+    },
+    "avatar_object": {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04161624.blk",
+      "cab": "CAB-3bec6b44ed016dfdd55b5fbc6f7ef760",
+      "id": 1807547982750665575,
+      "type": "Avatar",
+      "name": "Avatar_Girl_Sword_PlayerGirl_ModelAvatar",
+      "scale": 0.92720217,
+      "root": {
+        "t": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "q": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "W": 1
+        },
+        "s": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      },
+      "externals": []
+    },
+    "controller": {
+      "cab": "cab-62df56015d59339558e86b6ab5a2afd4",
+      "id": -7847546240802771427
+    },
+    "transform_chain": [
+      {
+        "id": 4914327030014333428,
+        "goid": 8800633586713178811,
+        "name": "Avatar_Girl_Sword_PlayerGirl",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 5194683346339093272
+        }
+      },
+      {
+        "id": 5194683346339093272,
+        "goid": -5804207881471286553,
+        "name": "Avatar_Girl_Sword_PlayerGirl_Remote",
+        "scale": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "parent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ]
+  }
+]

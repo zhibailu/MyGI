@@ -1,0 +1,25 @@
+{
+  "id": "03-drop",
+  "title": "清泉镇 · 低台下落",
+  "scene_id": "springvale-original",
+  "scene_geometry_sha256": "c072ec6855d80d49fd3124da2896c7a98b92ac40392fe2cdeaf65f09b772e46d",
+  "start": [
+    1692.336,
+    271.92325,
+    -891.5351
+  ],
+  "goal": [
+    1693.3688,
+    271.0396,
+    -890.25415
+  ],
+  "modes": [
+    "walk",
+    "drop"
+  ],
+  "expected_modes": [
+    "drop"
+  ],
+  "actor": "traveler-slot-1",
+  "acceptance": "conditional_geometry_preview; not game verified"
+}

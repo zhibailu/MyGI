@@ -1,0 +1,46 @@
+[project]
+name = "mygi"
+version = "0.1.0"
+description = "Local scene inspection, navigation and observable game assistance"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "trimesh>=4.4",
+    "scipy>=1.14",
+    "rtree>=1.4",
+    "pillow>=10",
+    "matplotlib>=3.11.2",
+]
+
+[project.scripts]
+mygi = "mygi.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mygi"]
+
+[dependency-groups]
+dev = ["httpx>=0.28"]
+# ONNX providers share the same import namespace: install exactly one variant.
+perception-cpu = ["onnxruntime==1.24.4"]
+perception-cuda = ["onnxruntime-gpu[cuda,cudnn]==1.24.4"]
+preprocessing-cuda = ["cupy-cuda13x==14.2.0", "cuda-toolkit[cudart,nvrtc]==13.5.0"]
+# Standalone navigation viewer: uv sync --only-group navigation.
+# It requires neither ONNX Runtime nor CUDA.
+navigation = [
+    "numpy>=2.5.5", "scipy>=1.14", "trimesh>=4.4", "rtree>=1.4",
+    "fastapi>=0.115", "uvicorn>=0.34", "pillow>=10",
+]
+
+[tool.uv]
+package = true
+default-groups = ["dev", "perception-cpu"]
+conflicts = [[{ group = "perception-cpu" }, { group = "perception-cuda" }]]
+required-environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]

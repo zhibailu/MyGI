@@ -1,0 +1,11 @@
+# Fixed pixel arc in the default 2560x1440 HUD; no image-wide search.
+center = [1316.0, 728.0]
+radius = 150.0
+angles = [-28.5, 28.5]
+half_width = 3
+# Empty-slot RGB mixture is calibrated from recorded stable depleted frames.
+empty_bgr = [18.0, 65.0, 170.0]
+empty_alpha = 0.4
+similarity_threshold = 18.0
+# User-selected approximation when the slot is hidden.
+maximum = 200.0

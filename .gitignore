@@ -1,0 +1,46 @@
+.venv/
+.venv-navigation/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.uv-cache/
+.coverage
+htmlcov/
+modules-base/runs/
+terrain-lab/runs/
+
+# Local environments, credentials and generated build output.
+node_modules/
+bin/
+obj/
+dist/
+/build/
+/release/
+/releases/
+*.whl
+*.egg-info/
+.env
+.env.*
+!.env.example
+config/local.toml
+
+# Local runtime state and reproducible or externally managed resources.
+# Ignoring these paths does not back them up or authorize deleting them.
+/state/
+/artifacts/
+/resources/
+# Finished navigation payloads ship with matching GitHub Releases, outside Git
+# history. They are required user resources, not disposable build caches.
+/data/navigation/
+/data/runtime/
+# Frozen migration/reference projects; production lives in src/ and tests/.
+/modules-base/
+/terrain-lab/
+modules-base/state/
+modules-base/assets/models/
+modules-base/evidence/
+terrain-lab/evidence/

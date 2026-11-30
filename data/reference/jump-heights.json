@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "version": "CN 7.2 / PlayerGirl",
+  "unit": "metres",
+  "status": "animation-root peaks after Avatar scaling; disabled by current uniform-height policy",
+  "source": {
+    "file": "data/reference/motion-audit/brief.md",
+    "sha256": "d2bb7b6bdc57a790c2c8eea2fb62794d09cbfd420b8588fafc82e18b8c5ee3c8"
+  },
+  "heights": {
+    "walk": 0.934382,
+    "run": 1.141884,
+    "sprint": 1.09285
+  }
+}

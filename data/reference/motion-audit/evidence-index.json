@@ -1,0 +1,692 @@
+{
+  "version": "CN7.2",
+  "scope": "official static only; no business changes/runtime memory",
+  "generated_utc": "2026-11-26T16:13:42.810309+00:00",
+  "artifacts": [
+    {
+      "path": "animator-move-fields.json",
+      "sha256": "685a7bebb6d109819bb547e3360dfc5395790b2b99f69854ca20b8846120464b",
+      "bytes": 35033
+    },
+    {
+      "path": "brief.md",
+      "sha256": "d2bb7b6bdc57a790c2c8eea2fb62794d09cbfd420b8588fafc82e18b8c5ee3c8",
+      "bytes": 9943
+    },
+    {
+      "path": "climb-controller-projection.json",
+      "sha256": "cfe9c8b54e94db48f19ba9e5993e9f64687be8dd867f3340aa5109339e95577f",
+      "bytes": 57559
+    },
+    {
+      "path": "climb-evidence.json",
+      "sha256": "76b140bce9a4eaf6544e68937c2b2e624ea3bc851b3cd3b78db0370008541d38",
+      "bytes": 4738
+    },
+    {
+      "path": "climb-fields.json",
+      "sha256": "3b98e67c477431c70325226e13c45faed1f71a14496dae3ddf533af31c5a440c",
+      "bytes": 115535
+    },
+    {
+      "path": "climb-native/109cb4c0.c",
+      "sha256": "cc0344895c20fbe816b557050b6a5f7f3a7349dad429cd0e4960d70f73dce9cb",
+      "bytes": 10653
+    },
+    {
+      "path": "climb-native/121f590.c",
+      "sha256": "14c290a4ff329368ee5cb5ddb92872bc60a06aae1ca99eb5051cafdf2984fbce",
+      "bytes": 310
+    },
+    {
+      "path": "climb-native/13988b40.c",
+      "sha256": "e0051c50894d88f38ddf2a418a5d27dcdbddd58499b183ce0a5ba9e7f08028d0",
+      "bytes": 18979
+    },
+    {
+      "path": "climb-native/13989a30.c",
+      "sha256": "87c3bae34fd1e0f2d595fcff73884bf4e78cf7cb212333be4ab4a9e3e6bbad3f",
+      "bytes": 4103
+    },
+    {
+      "path": "climb-native/13e6d660.c",
+      "sha256": "5f4dab736dab822a4d4e1030eedb1239aa90f91107e4e6a6cbac8da000b45de0",
+      "bytes": 15763
+    },
+    {
+      "path": "climb-native/145be60.c",
+      "sha256": "9e7b6e8dd4567c320854db126db325d9cf29d78e4d26fb2322a5806526a68a30",
+      "bytes": 207
+    },
+    {
+      "path": "climb-native/1705750.c",
+      "sha256": "b94b799577caaa50f944a27926d15a4947c04f4be394c5b12ec37f0b4f3f9781",
+      "bytes": 141
+    },
+    {
+      "path": "climb-native/8d733b0.c",
+      "sha256": "7d484dce3baa1a69fe1b368317ba730390a56c2bca2975cda6a7a7c931a1cb8c",
+      "bytes": 27626
+    },
+    {
+      "path": "climb-native/8d73570.c",
+      "sha256": "9f315e93acf4555fd0934ecfdaa8a0234edb582beba3b03d03cf76dfd7f536e5",
+      "bytes": 21508
+    },
+    {
+      "path": "climb-native/8d8a960.c",
+      "sha256": "6576748ebbdaae754020926d6a0c01dc97e4008dffb2f24e8d5c026fedd70946",
+      "bytes": 8819
+    },
+    {
+      "path": "climb-native/8d8dae0.c",
+      "sha256": "b26c3abece1d5d15c723477091be919aa1d2c8f08acd9f0ecfd07b5a98cb176c",
+      "bytes": 1435
+    },
+    {
+      "path": "climb-native/ac200d0.c",
+      "sha256": "244874d6692a9ef307fd63b06108d06118dd31e87a94fe2e895727bf4a8593b9",
+      "bytes": 4105
+    },
+    {
+      "path": "climb-native/ec4a890.c",
+      "sha256": "982c08dcf56317e507eaa9754608694f56761180b8b1fbc0635edbbe4ba93402",
+      "bytes": 10955
+    },
+    {
+      "path": "cost-coefficients.json",
+      "sha256": "81606913eb32e0a53b112de948ecbb7b6bf611ad6476804c2342fe8f7b9fd20b",
+      "bytes": 4000
+    },
+    {
+      "path": "fall-glide/air-field-references.json",
+      "sha256": "49188a1e3a38a71308710090e6a058d1d300a6cd21123ac69cc2ababc4362cfb",
+      "bytes": 5430
+    },
+    {
+      "path": "fall-glide/air-state-fields.json",
+      "sha256": "a5057fead04cf2112a9767ad7bd6eac3412d88461a589805b18737add585d134",
+      "bytes": 91488
+    },
+    {
+      "path": "fall-glide/fall-literal-usages.json",
+      "sha256": "830a980bfe168d552707b28fde426480085da415525a6d196cc38ee04f165505",
+      "bytes": 1790
+    },
+    {
+      "path": "fall-glide/gravity-field-matches.json",
+      "sha256": "ee9ef987b621745cbf7d438e74c542013af371040e218629884d15b5eed8dd65",
+      "bytes": 1315
+    },
+    {
+      "path": "fall-glide/jump-controller-transitions.json",
+      "sha256": "c7d33bd770351649a1cdcdabc6d4dc259877a9531de3da204ad03c57a4765e5f",
+      "bytes": 6128
+    },
+    {
+      "path": "fall-glide/jump-direct-callers.json",
+      "sha256": "d460b93f1053e2caaa2aede001eae498b23f96d1a210b6319aa87c7ae2a30864",
+      "bytes": 1250
+    },
+    {
+      "path": "fall-glide/jump-literal-usages.json",
+      "sha256": "14f8bfc3eda73dc0a70cc62966bc73d50bd0cdb264d91463ad950fc2ddb05e8f",
+      "bytes": 1182
+    },
+    {
+      "path": "fall-glide/motion-field-references.json",
+      "sha256": "f8bb30fade8d15533bb8d4aa4d9ca3dd88cc0980057eb9dd5008d55180691e39",
+      "bytes": 1554
+    },
+    {
+      "path": "fall-glide/motion-fields.json",
+      "sha256": "90d56ebee3cdfb5dca141af4ac21799027a1b04ba1423b0aa9a9f4bf7688caae",
+      "bytes": 67726
+    },
+    {
+      "path": "fall-glide/move-context-fields.json",
+      "sha256": "e96ba5983da56e2f77618c08a3c4fab7a95cb866fba0cef97e1979232ca6a105",
+      "bytes": 15399
+    },
+    {
+      "path": "fall-glide/move-data-fields.json",
+      "sha256": "f6d62c90be70f96eb774a9c3f41a31b2e37b37ebb44d3c3bc8c64db8eebd2d46",
+      "bytes": 19724
+    },
+    {
+      "path": "fall-glide/native/10961b80.c",
+      "sha256": "d384b0fa3c958fd20fffa15f92c9bf4a8e11545069ecfd8092c033ef645e0245",
+      "bytes": 43509
+    },
+    {
+      "path": "fall-glide/native/115c30c0.c",
+      "sha256": "76e276e8a3b3e2439c2caa0b6ad8c5b373742270eaeb6762ffa7b88923e4b485",
+      "bytes": 23902
+    },
+    {
+      "path": "fall-glide/native/115c3e30.c",
+      "sha256": "003fec87b3dd2940bbeef005d36ef0ee481bac10acb4a7ee61a5286e47c4e398",
+      "bytes": 18606
+    },
+    {
+      "path": "fall-glide/native/115c4400.c",
+      "sha256": "144eed38a2d949871542d5bcf6ad36f2e3dd099bca2c55ac6b6a651b7ae231c5",
+      "bytes": 16080
+    },
+    {
+      "path": "fall-glide/native/115c5060.c",
+      "sha256": "8af94ca35d2114f17a2aafb3504fb2028f36f0f0dbe0e04b021819c5f2cb0c85",
+      "bytes": 8509
+    },
+    {
+      "path": "fall-glide/native/115c5400.c",
+      "sha256": "28c0bcfbefc536f9b414c804aacb9ade0959d3ccdcf8a43efb5d39fff1d32721",
+      "bytes": 13108
+    },
+    {
+      "path": "fall-glide/native/115c58b0.c",
+      "sha256": "5a1a7f7a809f801733e0ec3a065e57d2dd3ba1308b8c16cdd6427cf7a2b5e21b",
+      "bytes": 15017
+    },
+    {
+      "path": "fall-glide/native/115c6280.c",
+      "sha256": "25f09dc86bd54d7494ab91be70571751f02a70fea867630997a1b9928fb9fa2f",
+      "bytes": 15610
+    },
+    {
+      "path": "fall-glide/native/115c6d70.c",
+      "sha256": "eb491d53d1136a78f5420fbb12436c92fba205c42d6007143fec1caff58d63fb",
+      "bytes": 18397
+    },
+    {
+      "path": "fall-glide/native/115c75a0.c",
+      "sha256": "854c871dfd3de01dfaa5a63de173464215990258c9096d2dbc0bd0ca74669c52",
+      "bytes": 3667
+    },
+    {
+      "path": "fall-glide/native/115c7a40.c",
+      "sha256": "a618975bb33c732e2fd7d7bd239a253a4037be47f556f7200998d8e76b9c2c62",
+      "bytes": 15958
+    },
+    {
+      "path": "fall-glide/native/115c8520.c",
+      "sha256": "a3cf97481f3587c7056cc03bc878f9c3d7946ca6fdc1df440dafda631b8376c4",
+      "bytes": 7914
+    },
+    {
+      "path": "fall-glide/native/115c9500.c",
+      "sha256": "e362f482e1fa2c6912bc92b6155ee5c917c4324c3440e9637c6a561e503ee10d",
+      "bytes": 12473
+    },
+    {
+      "path": "fall-glide/native/115c9f30.c",
+      "sha256": "55de358d33a4f7c97ac827a8293858d912f4cc56e6cb6ccffbf3eb20a1dda4fb",
+      "bytes": 2481
+    },
+    {
+      "path": "fall-glide/native/118e9a00.c",
+      "sha256": "6bf1887d75506d402f5125207763273953fcf750225c1ff87d40ecfb75f1f3b9",
+      "bytes": 4335
+    },
+    {
+      "path": "fall-glide/native/118ea150.c",
+      "sha256": "c73c02109417a7d23430a37b80aa4fdaeca7ba21bdd99d0ed955daadcaa550fb",
+      "bytes": 22198
+    },
+    {
+      "path": "fall-glide/native/118eb270.c",
+      "sha256": "6f7433e399a1e4fa95cf0921e459be9d75ea4104d844f3a78438ec0dc49915fa",
+      "bytes": 3458
+    },
+    {
+      "path": "fall-glide/native/118eb2b0.c",
+      "sha256": "9fd08f54e9401cbacc8c25048248f4069c751d11ce669751acf0324dcb8c76f1",
+      "bytes": 19681
+    },
+    {
+      "path": "fall-glide/native/118ebe80.c",
+      "sha256": "ab7647888e4ba85de21d5441d24a2e6a73484a26af04bcade4fad492532728ef",
+      "bytes": 20360
+    },
+    {
+      "path": "fall-glide/native/118ec950.c",
+      "sha256": "13bbab195cb1918f0b378438e4ab51dde8e3877d05b74df4b9821b83e7842ce1",
+      "bytes": 9074
+    },
+    {
+      "path": "fall-glide/native/118ed720.c",
+      "sha256": "3a786ce7182e2be07408516509f022ab5362f2512f6d56669db30597916bc0c2",
+      "bytes": 41158
+    },
+    {
+      "path": "fall-glide/native/118ee2e0.c",
+      "sha256": "dd4ef1fdc92066c42914579d5f76325ef907677a3f4ebbf09d55f500e522eb21",
+      "bytes": 2905
+    },
+    {
+      "path": "fall-glide/native/11b1cf0.c",
+      "sha256": "6a715d217e105656ec7aa7355add4623db273b044bf263b58d636de5e147c20d",
+      "bytes": 571
+    },
+    {
+      "path": "fall-glide/native/11b3a10.c",
+      "sha256": "a3608609bff5e3012cde8071f68b788401988dcd00e29534a8a42d31996a249f",
+      "bytes": 415
+    },
+    {
+      "path": "fall-glide/native/12fb06d0.c",
+      "sha256": "11bec24be0aef7942f0044de430b34e730017f2afc06a4e2c2c4c181170a725e",
+      "bytes": 2739
+    },
+    {
+      "path": "fall-glide/native/12fb0770.c",
+      "sha256": "80d616ea5be90cd305fb1ce09fbacfb850369cd368463f185cf717b4a9373095",
+      "bytes": 14161
+    },
+    {
+      "path": "fall-glide/native/13b6ab20.c",
+      "sha256": "c8a0a419ae735358c4b8a5766176c4d7986ce499bf97d45f80e1402a14f36298",
+      "bytes": 3497
+    },
+    {
+      "path": "fall-glide/native/14477f0.c",
+      "sha256": "450182c92eeb7d14654d5a52140c475833a4f1a667fa673c30e24d5661f1073b",
+      "bytes": 207
+    },
+    {
+      "path": "fall-glide/native/87b7100.c",
+      "sha256": "cdf4a7e5a4fe7298e86dd8b0e746f96f7930accc5284ce9d5ec207d6b49f8e3c",
+      "bytes": 1557
+    },
+    {
+      "path": "fall-glide/native/958d690.c",
+      "sha256": "4f92b7ebf425417a1349c8381fc90d26801cff293cb47f0870da7f586ceaf8a4",
+      "bytes": 32180
+    },
+    {
+      "path": "fall-glide/native/a4f8e20.c",
+      "sha256": "d863716ecbe7fcae366a780202ce375c5c8fad8f44ef6a12a38440103cc31b02",
+      "bytes": 3763
+    },
+    {
+      "path": "fall-glide/native/a4f8eb0.c",
+      "sha256": "de62bee0f982a50cd261c2041a5e77c94e4ba2b108a47294915c086392f2498a",
+      "bytes": 3763
+    },
+    {
+      "path": "fall-glide/native/ac18140.c",
+      "sha256": "66401384fc9293195166f7ff2fc3b93c062b0d533fd0c636712c8250f00e202d",
+      "bytes": 1656
+    },
+    {
+      "path": "fall-glide/native/ac181f0.c",
+      "sha256": "2af24b2ec79f73d78ce6e0f0862688d1d00b91c243dfeecd48bed27bce4d554c",
+      "bytes": 6300
+    },
+    {
+      "path": "fall-glide/native/ac18660.c",
+      "sha256": "90fc0794820735e475cffa8abebd62d79c4061943cb7083967f2d1a8c507d4df",
+      "bytes": 9423
+    },
+    {
+      "path": "fall-glide/native/ac186c0.c",
+      "sha256": "3715b62f234164d11528e698f651d8e15f02ed4228ef0342ffc9d573217b3961",
+      "bytes": 1726
+    },
+    {
+      "path": "fall-glide/native/ac18770.c",
+      "sha256": "f1b57df4847b2d5aabb2b5297b36315426d531dd3304c119d9beecfc64dc8d5f",
+      "bytes": 3768
+    },
+    {
+      "path": "fall-glide/native/ac187f0.c",
+      "sha256": "6b219506b1ec3425fc2d1db5d9b5d109d7870d941d3d9a2ab2e46896ed5938e5",
+      "bytes": 1397
+    },
+    {
+      "path": "fall-glide/native/ac24f30.c",
+      "sha256": "5fe8f2f91230d179503cb04f083368c9816698d38419cce215bcdb11b309b8c5",
+      "bytes": 5406
+    },
+    {
+      "path": "fall-glide/native/ac32530.c",
+      "sha256": "01de571a63b7c946bfe1ef070420feda25e487f6f0e1d9c51ec005089b348244",
+      "bytes": 4265
+    },
+    {
+      "path": "fall-glide/native/ac35f70.c",
+      "sha256": "2ff8918e6dfe02d73eb6de7271f577126156bd59285b57089147e91074658e77",
+      "bytes": 5860
+    },
+    {
+      "path": "fall-glide/native/cf88a30.c",
+      "sha256": "998d06e3f68a012a1358220249c4aef3110e3274755fd6c5c5d23f423ed007e5",
+      "bytes": 1352
+    },
+    {
+      "path": "fall-glide/native/ec425b0.c",
+      "sha256": "025391b73a5d03e471e4a3a4095edde72df731aebdea1acea4493cc1c20ccea7",
+      "bytes": 12900
+    },
+    {
+      "path": "fall-glide/native/ec4a330.c",
+      "sha256": "cf5ff4832be1ae94f357f8efa40534f4707c90148f61f58804f449ef2a7002dc",
+      "bytes": 6383
+    },
+    {
+      "path": "fall-glide/native/ec4aba0.c",
+      "sha256": "0214ff097b9734544392da8264a124d1dc6ad112533026befc600da980728d67",
+      "bytes": 30913
+    },
+    {
+      "path": "fall-glide/native/ec4b760.c",
+      "sha256": "9e284af5535a1b9c7924d3fa25b6df258c5e6ca893abce2317bd1c64c1f99854",
+      "bytes": 15777
+    },
+    {
+      "path": "fall-glide/native/ec4cc50.c",
+      "sha256": "c93aae2822beeb5e8746c5034c3e41faebc12f09dcf4725247fbeb48daa68097",
+      "bytes": 16026
+    },
+    {
+      "path": "fall-glide/native/ec4d820.c",
+      "sha256": "ed7db0aafdbff9e3ca2ab2c394444fa66b8fcb8a9098a68b0d4dd1f7020244c7",
+      "bytes": 10937
+    },
+    {
+      "path": "fall-glide/native/ec4f140.c",
+      "sha256": "37a1a3af9f958fc1bb3695b70c157f44788504d32fda9844d22da288f9754a37",
+      "bytes": 7971
+    },
+    {
+      "path": "fall-glide/native/ec50bb0.c",
+      "sha256": "94940b5b1d77cea1fa52b0ae6cf1d3094928c73af777cdd89143f99bcc74d882",
+      "bytes": 16112
+    },
+    {
+      "path": "fall-glide/native/ec52430.c",
+      "sha256": "82dcd19f50fcf67d3bb5880848c42f067bdf08426c5b19d033f6547d2ba9a6f1",
+      "bytes": 14012
+    },
+    {
+      "path": "fall-glide/stage-evidence.json",
+      "sha256": "13bc4895c44aafcbd9f4df99845f4e914fabbd6f96c6f7f64d8f85def874e7e9",
+      "bytes": 7989
+    },
+    {
+      "path": "fall-glide/state-ctor-callers.json",
+      "sha256": "7e0252eacd5c74ea2b173fd17a4d0e85140a9c3aa11f57c7b7df681156ac8300",
+      "bytes": 622
+    },
+    {
+      "path": "fall-glide/state-types.json",
+      "sha256": "7b07e57970abb1cf08c26eab6e446dfbbc42dff0352be629621279ec340119d9",
+      "bytes": 7067
+    },
+    {
+      "path": "ground-swim/actual-prefab-bindings.json",
+      "sha256": "287cfbcd48b103e14cf325455e33fa4a36b0ea3a9b25f3ec7f9d569f4ed0b8a1",
+      "bytes": 9456
+    },
+    {
+      "path": "ground-swim/anim-velocity-xrefs.json",
+      "sha256": "b5e3c977ed9931a038818c3bdd1e563f39339e6840fe02c726a5a92911681735",
+      "bytes": 14335
+    },
+    {
+      "path": "ground-swim/controller-projection.json",
+      "sha256": "f67ba12b152d557f5326901d76b86315a7ddc4a1ceb6e04d0f7d36700d576c70",
+      "bytes": 234662
+    },
+    {
+      "path": "ground-swim/decompiled/1284d410.c",
+      "sha256": "6a18cf7b8e6dc3d594c727a3cb014caac678f23cff42af1e011b23b825bdb226",
+      "bytes": 8378
+    },
+    {
+      "path": "ground-swim/decompiled/13b69680.c",
+      "sha256": "e1e6e167fb8e1fe1be4c7893922e7da83a15605f0de4563c57e87781dc8b2a11",
+      "bytes": 933
+    },
+    {
+      "path": "ground-swim/decompiled/13b6a480.c",
+      "sha256": "39784607fcf80fd504720fa5a6ceaffb26d13af9a5349879c163ced18160c959",
+      "bytes": 2155
+    },
+    {
+      "path": "ground-swim/decompiled/9853210.c",
+      "sha256": "1cfb7fc6dadf321c477e318936e8894df2b620a9a38ed54d643ba6751079f3dd",
+      "bytes": 3922
+    },
+    {
+      "path": "ground-swim/decompiled/9868e00.c",
+      "sha256": "4888c99c8775a466972f4fc69c31bc4e8838551891ddbddc957fd80345a3eacf",
+      "bytes": 7557
+    },
+    {
+      "path": "ground-swim/decompiled/ac3d5c0.c",
+      "sha256": "456e00685324f9d4e92d7b7fb67cef608f43bd7208d9495e0a016c80d832c1fc",
+      "bytes": 6643
+    },
+    {
+      "path": "ground-swim/decompiled/eb13040.c",
+      "sha256": "ea7a6ea03a1100c9350315f510beee1fe9a7ecb03f4b200f68258b681612cd54",
+      "bytes": 54238
+    },
+    {
+      "path": "ground-swim/decompiled/eb14dd0.c",
+      "sha256": "e13552ec49e3f5936f7766ac5d1f9216380d9d6c0569ec7b5b3246b6a23c63a7",
+      "bytes": 6076
+    },
+    {
+      "path": "ground-swim/decompiled/eb3c750.c",
+      "sha256": "d9ebd3b462c1be927e84b14535d61468d1d25c7720fa1c1698968495981f9333",
+      "bytes": 3223
+    },
+    {
+      "path": "ground-swim/evidence.json",
+      "sha256": "8cac6b614c1440519f949c1e0da4c91029d88c35033d12130c0ad2a38ea5b363",
+      "bytes": 7464
+    },
+    {
+      "path": "ground-swim/exporter/bin/Debug/net10.0/CNKeys.json",
+      "sha256": "26e646706ba5351041abae19adf76c9f4172636fe96156476493a5c3d1e7f521",
+      "bytes": 2448
+    },
+    {
+      "path": "ground-swim/exporter/bin/Debug/net10.0/GroundSwim.deps.json",
+      "sha256": "4c804e8b8d92c41c1ed9256ee7c77257c31f859aca43dbd04a3cacb6dbf03202",
+      "bytes": 3838
+    },
+    {
+      "path": "ground-swim/exporter/bin/Debug/net10.0/GroundSwim.runtimeconfig.json",
+      "sha256": "256dda2706e1151bb95987b6b5be610bf68d64e058285b19e7e958222fc90414",
+      "bytes": 270
+    },
+    {
+      "path": "ground-swim/exporter/obj/GroundSwim.csproj.nuget.dgspec.json",
+      "sha256": "735484bfc65be198b0a88da66e757d2d70af4c3be7214a26917fab7b854c12c0",
+      "bytes": 21686
+    },
+    {
+      "path": "ground-swim/exporter/obj/project.assets.json",
+      "sha256": "733689b11ed7253d29b11f6ac9381d219b0f941fd7f0effff2b1d20aa8062002",
+      "bytes": 20960
+    },
+    {
+      "path": "ground-swim/jump-controller-projection.json",
+      "sha256": "174d1089ec0b76e62f06c89655a90163428b6b3a906510d4f9f469cee18159b5",
+      "bytes": 21451
+    },
+    {
+      "path": "ground-swim/literal-xrefs.json",
+      "sha256": "6913bc87fe4efaf5fbefc119b0d6ef859644eaebcdd150dbe2b603bd1e5e126a",
+      "bytes": 5752
+    },
+    {
+      "path": "ground-swim/motion-config-types.json",
+      "sha256": "0362dc14366a2f531da71d341ac452dc0dbc1622e1577ec2b826d23bde29b93a",
+      "bytes": 29988
+    },
+    {
+      "path": "ground-swim/motion-types.json",
+      "sha256": "691055a478b355f29d3d40ddcdca7f616f8f400f985d2daf99d465ade9d46e04",
+      "bytes": 269260
+    },
+    {
+      "path": "ground-swim/parent-motion-types.json",
+      "sha256": "8884bd2063f47bbbfa9a10015252288c22d859c6da7221d1e4c4b7543df7b72a",
+      "bytes": 13805
+    },
+    {
+      "path": "ground-swim/report.md",
+      "sha256": "021c3c5e933c9c7ea9f531c125ba50e00e126c387c03d3924e71dffc7e0dedbe",
+      "bytes": 9414
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_ClimbU+Mirror.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_ClimbU+Mirror.decoded.json",
+      "sha256": "ec01e9bb1315c127e3e85fab8d3e54caff32948a62dd53bde6a2152962b84b4c",
+      "bytes": 405951
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_ClimbU.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_ClimbU.decoded.json",
+      "sha256": "2ebd302386d34878102229cf24513fc85fe4c67f7d732bb735c2a9639f5dddc4",
+      "bytes": 408537
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForRunL+Mirror.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForRunL+Mirror.decoded.json",
+      "sha256": "a5d6b13aeae789fd65f910106cf5dd3de98ca7e8ec81a00f5b24917cb2fae28d",
+      "bytes": 447204
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForRunL.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForRunL.decoded.json",
+      "sha256": "7d8246be905ade193944cf7d7ad3b26418c5332a0a55b78568f535675358433a",
+      "bytes": 445141
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForSprintL+Mirror.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForSprintL+Mirror.decoded.json",
+      "sha256": "f3ebc0f01753014e85668278148899c9e4f71932ee6c0c08d58de313760a6710",
+      "bytes": 458151
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForSprintL.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForSprintL.decoded.json",
+      "sha256": "4450c0160222d07ea61da25c02694ece17f0ece89fbdf472fc4b2a9ca146235c",
+      "bytes": 455612
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForWalkL+Mirror.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForWalkL+Mirror.decoded.json",
+      "sha256": "962add16cf3eb85bbf3f710b3c3394af53bca70f9a4e8417420f3091f663c3a2",
+      "bytes": 461568
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForWalkL.bindings.json",
+      "sha256": "430841df2a95550c92e508a8ced4dfc8ca225601b660faef435109ccfefe8d86",
+      "bytes": 35886
+    },
+    {
+      "path": "ground-swim/root-trajectories/Ani_Avatar_Girl_Sword_PlayerGirl_JumpForWalkL.decoded.json",
+      "sha256": "8d06657e2ac1d6ecd79ce66eed362af478d7e569b07ae20bf827032a6bbc3ccc",
+      "bytes": 462371
+    },
+    {
+      "path": "ground-swim/root-trajectories/ClimbU-root.csv",
+      "sha256": "e7337d7b79cb9ab892237f8b5b0012e5ff4e8594916ebd1a0433d57b53ca1213",
+      "bytes": 3418
+    },
+    {
+      "path": "ground-swim/root-trajectories/controller-links.json",
+      "sha256": "10a7dba90fd7bc5bbd2c8220a20e024df38bbbe5c09764a955de2b9f0eac7dbf",
+      "bytes": 3533
+    },
+    {
+      "path": "ground-swim/root-trajectories/JumpForRunL-root.csv",
+      "sha256": "369a6f5318ab16869302465e0b7e58bfa9218054fc4f184877826c9583a9be14",
+      "bytes": 5400
+    },
+    {
+      "path": "ground-swim/root-trajectories/JumpForSprintL-root.csv",
+      "sha256": "2c5bb8d9ad98bbda7c4e29db5fe4b70c20ae9333507718d1c1f0dd4bfac98a19",
+      "bytes": 5921
+    },
+    {
+      "path": "ground-swim/root-trajectories/JumpForWalkL-root.csv",
+      "sha256": "f2677bdb4da223fa110788ef2893146cb9956b8b317c45e99a30da157b6bb429",
+      "bytes": 5774
+    },
+    {
+      "path": "ground-swim/root-trajectories/trajectory-summary.json",
+      "sha256": "a1880c34a26f8fd096a9f282e7a43976feef7eebc6d3155d2c9ff4dc21b8183a",
+      "bytes": 5103
+    },
+    {
+      "path": "ground-swim/root-trajectories/validation.json",
+      "sha256": "b2f175f3b16296170dd14c1f24105109c4eec19d335a554485304a8335c51afe",
+      "bytes": 667
+    },
+    {
+      "path": "ground-swim/velocity-xrefs.json",
+      "sha256": "a68afd4ef4770580b0a010d2b0c47afeefe125724010a377d25a05f7171f3b3c",
+      "bytes": 169963
+    },
+    {
+      "path": "humanoid-state-fields.json",
+      "sha256": "2abbe6153a7d3bcd06a10e98f5d733bb1ca1b52b0d9aca96535e6bb09023157f",
+      "bytes": 14173
+    },
+    {
+      "path": "initial-brief.md",
+      "sha256": "e9fc8ad1b1c6e28ae5041839bfb6c921e8fc21b736d284c43b659f75814b15f5",
+      "bytes": 5754
+    },
+    {
+      "path": "movespeedratio-refs.json",
+      "sha256": "fb195e6ba3a05339d160d74a702e1189890be313f4d1eb63a580e8a22aad76d8",
+      "bytes": 2733
+    },
+    {
+      "path": "playergirl-prefab-candidates.json",
+      "sha256": "467c07cf2c5ca552d7fc346eb8d9930c89316de383b922486a6e1bc89c086eb8",
+      "bytes": 251383
+    },
+    {
+      "path": "speed-ratio-fields.json",
+      "sha256": "eb493a65e5894e1c2f2955dd96dfabbd6a6ee15d5c1f44af141cb2ee67060f7b",
+      "bytes": 1002
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "scope": "CN 7.2 static files only; female traveler standard locomotion; no business changes or runtime memory",
+  "exe_sha256": "8b014f64b5dc12fbc476e0c362b053abfdd7a1378cd282e4ad81057621dbd6b5",
+  "metadata_sha256": "45dc7a44dc9fc187146c52f6c33de57e2d1c1dcfec57f8736431553460f6ef2a",
+  "verified_consumers": [
+    {
+      "rva": "0x1059dfe0",
+      "method": "AKCCLHMGNDJ.PDHMGFPANLB",
+      "ordinary_formula": "raw = length(Animator.velocity); r = owner[0x28][0x4ac]; limit = specialConfig[0x14c] > 0 ? specialConfig[0x14c] : 9; frame_distance = min(raw / (r>0 ? r : 1),limit) * r * Time.deltaTime",
+      "outputs": {
+        "0x28c": "raw animation velocity magnitude",
+        "0x1e8": "per-frame travel distance"
+      },
+      "conditions": "special-climb flag owner+0x664 false; hotfix branch absent; stateData.longDelayMode (+0x428) applies x1.2 for internal state5 if not special-angle mode."
+    },
+    {
+      "rva": "0x105a55f0 / 0x105ad4e0",
+      "effect": "Climb XY direction is normalized before storing +0x3b8. These values are not raw animation displacement."
+    },
+    {
+      "rva": "0x1059ab40",
+      "effect": "Projects world up into wall tangent plane; LookRotation against wall normal; rotates +0x3b8 unit local direction and multiplies by supplied distance scalar; collision and reattachment checks follow."
+    }
+  ],
+  "unity_wrapper_proofs": [
+    {
+      "managed": "Animator.INTERNAL_get_velocity",
+      "managed_rva": "0x1a1fa320",
+      "instruction": "e9 cb 79 fb e6",
+      "target": "0x11b1cf0",
+      "native_vector_offsets": [
+        "0x35c",
+        "0x360",
+        "0x364"
+      ]
+    },
+    {
+      "managed": "Animator.get_speed",
+      "managed_rva": "0x1a1fbb90",
+      "instruction": "e9 7b 7e fb e6",
+      "target": "0x11b3a10",
+      "native_field": "0x3d4"
+    },
+    {
+      "managed": "Time.get_deltaTime",
+      "managed_rva": "0x1a211940",
+      "instruction": "e9 ab 5e 23 e7",
+      "target": "0x14477f0",
+      "native_field": "time singleton +0xb8"
+    }
+  ],
+  "controller": {
+    "file": "D:/MyProject/MyGI/artifacts/research/playergirl-controller.json",
+    "projection": "climb-controller-projection.json",
+    "speed": 1,
+    "speed_parameter": "MoveSpeedRatio",
+    "speed_parameter_default": 1,
+    "directions": "2D Simple Directional blend with cardinals (0,1),(0,-1),(1,0),(-1,0); separate mirror branch controlled by @ClimbMove0/1"
+  },
+  "clip_nominals": {
+    "up_mps": 0.84483176,
+    "down_mps": 0.8388461,
+    "left_mps": 0.56397617,
+    "right_mps": 0.5639762,
+    "active_motion_set": 2,
+    "exact_playergirl_ids": [
+      -3207894952892182060,
+      6596899128664939815,
+      -3842612777932172248,
+      -5784341084600565681
+    ],
+    "source": "00/04161624.blk",
+    "source_sha256": "1c63ea2b62324319a3e5c49bf6ff8ebe0ef5f3d90f400d352e0d6188b22f75ba",
+    "units": "normalized animation root units/second before Avatar human scale; old *_mps labels refer to clip nominal, not final world speed"
+  },
+  "remaining": "Steady cardinal nominal values now have controller/consumer chain under unit no-buff ratios. Diagonal: exact Unity 2D blending/root-velocity integration not reproduced. Entry/mantle/corner timings and sub-cycle phase are not complete.",
+  "speed_parameter_assignment": {
+    "rva": "0xac200d0",
+    "normal": "MoveSpeedRatio = 1 + ability[Animator_MoveSpeedRatio] if overrideMoveSpeedRatio==1; else overrideMoveSpeedRatio",
+    "literal": "0x5af4348 -> Animator_MoveSpeedRatio",
+    "override": "ActorUtils.SetAvatarEntityMoveRatio RVA0x13e6d660 writes owner+0x734 and animator parameter",
+    "parameter_hash": "cctor0x117211c0: instr0x1722742 stores StringToHash(MoveSpeedRatio) into RVA0x586fa08"
+  },
+  "global_animation_speed_assignment": {
+    "rva": "0x8d73570",
+    "formula": "Animator.speed = entity_ratio * (1+Animator_OverallSpeedRatio) * Animator_OverallSpeedRatioMultiplied",
+    "entity_ratio": "entity+0x4ac; initialized/refreshed via 0x8d733b0/0x8d8a960; multiplier collection seeded with 1 and global multiplier fallback1",
+    "caveat": "Ordinary no-buff/normal-timescale specialization requires zero additive and unit multiplicative properties; special skill/time effects excluded."
+  },
+  "avatar_scale": 0.92720217,
+  "human_scaled_cardinal_baseline_conditional": {
+    "up_mps": 0.7833298411569193,
+    "down_mps": 0.777779924216037,
+    "side_mps": 0.5229199564683541,
+    "condition": "actual Animator/Avatar/controller and unit ancestor scale verified; standard Humanoid retargeting multiplication not independently engine-reversed"
+  },
+  "actual_prefab_binding": "ground-swim/actual-prefab-bindings.json"
+}

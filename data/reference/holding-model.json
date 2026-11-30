@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "version": "CN 7.2 static extraction / inherited holding model",
+  "units": "metres, degrees, unitless ratios",
+  "status": "Existing approximation and extraction claims, not a verified game collider replica",
+  "provenance": [
+    {
+      "values": [
+        "height"
+      ],
+      "claim": "Female MoveHead root height 1.56 m"
+    },
+    {
+      "values": [
+        "radius"
+      ],
+      "claim": "Inherited source dimensions .125 * 1.53 m; current rounding policy belongs to config/holding-surfaces.toml"
+    },
+    {
+      "values": [
+        "stand_slope",
+        "climb_overhang",
+        "swim_height_ratio",
+        "stop_swim_height_ratio"
+      ],
+      "claim": "Inherited static-constructor defaults; exact evidence identity was not retained in the previous implementation"
+    }
+  ],
+  "body": {
+    "height": 1.56,
+    "radius": 0.19125,
+    "stand_slope": 52.5,
+    "climb_overhang": 125.0,
+    "swim_height_ratio": 0.76,
+    "stop_swim_height_ratio": 0.7
+  },
+  "climb_permission": {
+    "tags": [
+      20006,
+      20007,
+      20020
+    ],
+    "unknown": "Other tags may pass layer/actor overrides; unknown is not denial",
+    "source": "Native CN7.2 RVA 0x15534e0 cumulative triangle ends / 0x1554410 owner-tag fallback; whitelist inherited from prior static investigation"
+  }
+}

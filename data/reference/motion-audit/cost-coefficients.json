@@ -1,0 +1,80 @@
+{
+  "status": "conditional official static timing baseline; not runtime calibration",
+  "reference": "female traveler default W run; do not confuse with slow walk toggle",
+  "avatar_human_scale": 0.92720217,
+  "assumptions": [
+    "Actual Animator-to-matching-PlayerGirl Avatar and unit ancestor Transform scaling are verified; standard Humanoid root-translation humanScale application remains an explicit engine formula assumption.",
+    "Unit normal timescale and no additive/multiplicative Animator ability buffs",
+    "Steady motion cycles away from entry, turns, transitions and obstacles",
+    "Root motion average approximates integrated actual velocity; per-frame curve/phase validation is pending"
+  ],
+  "formula": "equivalent_run_metres = reference_run_mps * total_predicted_seconds + explicit_user_penalties_metres",
+  "modes": [
+    {
+      "mode": "walk",
+      "conditional_world_mps": 1.154249688736146,
+      "equivalent_run_metres_per_mode_metre": 4.548408280421679,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 1.2448738
+    },
+    {
+      "mode": "run",
+      "conditional_world_mps": 5.249998841921632,
+      "equivalent_run_metres_per_mode_metre": 1.0,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 5.6621943
+    },
+    {
+      "mode": "sprint_cycle",
+      "conditional_world_mps": 6.689183691592666,
+      "equivalent_run_metres_per_mode_metre": 0.7848489567598689,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 7.2143745
+    },
+    {
+      "mode": "swim",
+      "conditional_world_mps": 1.8000000109135141,
+      "equivalent_run_metres_per_mode_metre": 2.9166660056058644,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 1.9413242
+    },
+    {
+      "mode": "swim_dash",
+      "conditional_world_mps": 3.5999994655057264,
+      "equivalent_run_metres_per_mode_metre": 1.4583332281645531,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 3.8826478
+    },
+    {
+      "mode": "climb_up",
+      "conditional_world_mps": 0.7833298411569193,
+      "equivalent_run_metres_per_mode_metre": 6.702156060042061,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 0.84483176
+    },
+    {
+      "mode": "climb_down",
+      "conditional_world_mps": 0.777779924216037,
+      "equivalent_run_metres_per_mode_metre": 6.749979883079864,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 0.8388461
+    },
+    {
+      "mode": "climb_side",
+      "conditional_world_mps": 0.5229199564683541,
+      "equivalent_run_metres_per_mode_metre": 10.039775260019837,
+      "ratio_note": "Human scale cancels if same Avatar scale applies; playback multipliers still matter.",
+      "official_clip_nominal_root_units_per_second": 0.5639762
+    },
+    {
+      "mode": "ordinary_glide",
+      "official_horizontal_mps": 6,
+      "official_vertical_mps": -1.899999976,
+      "down_angle_degrees": 17.571258778,
+      "horizontal_range_per_drop": 3.157894737,
+      "conditional_equivalent_run_metres_per_horizontal_metre": 0.8749998069869386,
+      "timing": "horizontal_distance/6 only for deployed straight steady glide; deployment/turn/landing separate"
+    }
+  ],
+  "actual_prefab_binding": "ground-swim/actual-prefab-bindings.json"
+}

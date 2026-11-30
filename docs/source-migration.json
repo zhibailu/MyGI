@@ -1,0 +1,217 @@
+[
+  {
+    "source": "modules-base\\modules_base\\capture.py",
+    "target": "src\\mygi\\adapters\\windows\\capture.py",
+    "source_sha256": "995b01514679ab4e75d511c2f1738475d2646dfbf079340cd0d1c6f4ab048336"
+  },
+  {
+    "source": "modules-base\\modules_base\\window.py",
+    "target": "src\\mygi\\adapters\\windows\\window.py",
+    "source_sha256": "8b86141eaab70d9e29dc620fb2302272d5d95c94d2e336fc27deefe00538944c"
+  },
+  {
+    "source": "modules-base\\modules_base\\native_input.py",
+    "target": "src\\mygi\\adapters\\windows\\native_input.py",
+    "source_sha256": "35a8bb2a0d8072a76d04677a77ea0553b66d8863f333fb25ee22ca3ef05228e7"
+  },
+  {
+    "source": "modules-base\\modules_base\\keyboard.py",
+    "target": "src\\mygi\\adapters\\windows\\keyboard.py",
+    "source_sha256": "a3e278230975654ddf0858f6f919ffc85a803f5915d379b42e29411a2a1ce37b"
+  },
+  {
+    "source": "modules-base\\modules_base\\mouse.py",
+    "target": "src\\mygi\\adapters\\windows\\mouse.py",
+    "source_sha256": "0a7657d72fec22d1407a39671186648c3303cf8debef2f925882efb4a826e676"
+  },
+  {
+    "source": "modules-base\\modules_base\\camera_sector.py",
+    "target": "src\\mygi\\perception\\camera_sector.py",
+    "source_sha256": "f12d13dc859ae1086ac5dbe8455f75eb62ffa0498a003d1436e79a0ec7957779"
+  },
+  {
+    "source": "modules-base\\modules_base\\vision.py",
+    "target": "src\\mygi\\perception\\vision.py",
+    "source_sha256": "de9e1b9c13c4f1b8df119f3a27c0d06b929d160c3fa81ffeb69327ed84b5d7ac"
+  },
+  {
+    "source": "modules-base\\modules_base\\position.py",
+    "target": "src\\mygi\\perception\\position.py",
+    "source_sha256": "cb96240fddb22f1e4aa16f067fb148b35c27e7aa2a3cbd5f4ade84fc69a9566f"
+  },
+  {
+    "source": "modules-base\\modules_base\\flowers.py",
+    "target": "src\\mygi\\perception\\flowers.py",
+    "source_sha256": "1c324c1df5ef7c0562b9289188a1ec2eeb1258c4a5d0dfa51e1547cb79f817ce"
+  },
+  {
+    "source": "modules-base\\modules_base\\ocr.py",
+    "target": "src\\mygi\\perception\\ocr.py",
+    "source_sha256": "ae3f153f03122151acd650608d6a85af72ffc51897beaeedcaecc3a590e4df1a"
+  },
+  {
+    "source": "modules-base\\modules_base\\prompt.py",
+    "target": "src\\mygi\\perception\\prompt.py",
+    "source_sha256": "3a11ec0865f7dfb4f1847b007a6ee7117f5d05846ab09e6f9e5d7d288acb6e20"
+  },
+  {
+    "source": "modules-base\\modules_base\\movement.py",
+    "target": "src\\mygi\\control\\sustained.py",
+    "source_sha256": "f2146a892999fed9cb676bbc7d7e2b33ccca8ea26c33589230cc9ba49db9da04"
+  },
+  {
+    "source": "modules-base\\modules_base\\pickup.py",
+    "target": "src\\mygi\\control\\pickup.py",
+    "source_sha256": "9395da03444fe655c4c3be96317c912e3063cfd41c0c7610b2f0a89d754f587c"
+  },
+  {
+    "source": "modules-base\\modules_base\\teleport.py",
+    "target": "src\\mygi\\control\\teleport.py",
+    "source_sha256": "481692c2581a3681573b32cedd6c626969734eb272e4d7705ea550b13f57823b"
+  },
+  {
+    "source": "modules-base\\modules_base\\routing.py",
+    "target": "src\\mygi\\world\\landmarks.py",
+    "source_sha256": "5f419d4146cb64e7b7c0b9af4b884757ce6955ef12bde21017cf4a4058569fa8"
+  },
+  {
+    "source": "modules-base\\modules_base\\scene_catalog.py",
+    "target": "src\\mygi\\world\\catalog.py",
+    "source_sha256": "e5ff1d78702455a62454d022e9b2747ea2477bb2f892b49c1371b2a42d0974ef"
+  },
+  {
+    "source": "modules-base\\modules_base\\artifacts.py",
+    "target": "src\\mygi\\runtime\\files.py",
+    "source_sha256": "8d07f6d6ee5413d3c0c5c76efc4e407a27ba4c0125ca65c41027859cd04ce729"
+  },
+  {
+    "source": "modules-base\\modules_base\\visits.py",
+    "target": "src\\mygi\\tasks\\visits.py",
+    "source_sha256": "f8fb48730912dd0befce5b22d6c4e71243662ca4cd07da0aecc421504a93af8e"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\client_geometry.py",
+    "target": "src\\mygi\\world\\geometry.py",
+    "source_sha256": "8c0f9abe01fbffa2d8f83ec6e9bdc525dfb137cffff7d97065bb8b65402573f9"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\geometry.py",
+    "target": "src\\mygi\\world\\coordinates.py",
+    "source_sha256": "647fae1a2f80531e78d20295e6a1682db892c66c577229d459740fc45a9ba230"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\heightfield.py",
+    "target": "src\\mygi\\world\\heightfield.py",
+    "source_sha256": "6a9e831603723ba5adf1f9312744354fd51406939e0236bae373107d1528377c"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\water.py",
+    "target": "src\\mygi\\world\\water.py",
+    "source_sha256": "44ab89bce9784eba58475a04d8bfa2a49253c2a851c03d17960ab6253a8cf03c"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\scene_instances.py",
+    "target": "src\\mygi\\world\\instances.py",
+    "source_sha256": "a5e4319a87de145b33ce5b411187bf1a8818ee1b8a8efcae5e4cb14df7e8e493"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\scene_resources.py",
+    "target": "src\\mygi\\world\\resources.py",
+    "source_sha256": "a9830fc76920ff3bcdd6c1ea3d064315a4b35f49b514723bd10c7a9bd6460f1d"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\scene_registry.py",
+    "target": "src\\mygi\\world\\registry.py",
+    "source_sha256": "10dd532e833ad6fb0234d96d460214e6ca4f09f084d009f0c3ef5b82b6225537"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\navigation.py",
+    "target": "src\\mygi\\navigation\\ground.py",
+    "source_sha256": "70d365c9ec3a88f735d605099fcdaa6cf3eb1ea02cf3adc3d6f1403dcf06c0cb"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\climbing.py",
+    "target": "src\\mygi\\navigation\\climbing.py",
+    "source_sha256": "59338b52eb7b1113234f230b1ee0aeaa3b02ef8a4b30f9088c70790d2b51a72c"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\localization.py",
+    "target": "src\\mygi\\perception\\localization.py",
+    "source_sha256": "bc7b375ae4e86efbb630e75798a28543200f62247049758006197eb20a8123ad"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\motion.py",
+    "target": "src\\mygi\\perception\\motion.py",
+    "source_sha256": "8e536b0d4d46cda580f82a334a9ec024844f667f80e924def04f89319bfb3107"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\tracking.py",
+    "target": "src\\mygi\\perception\\tracking.py",
+    "source_sha256": "3a49ffe38c5c2a77d15fdef68659cb34dd5b4de9c20d4b6f74a776f2e52326c9"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\flower_vision.py",
+    "target": "src\\mygi\\perception\\flower_vision.py",
+    "source_sha256": "38d3e65d8759b0437d84df5adea308774d61c7a7efc4324124aeacde81ca55a6"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\plant_map.py",
+    "target": "src\\mygi\\perception\\plant_map.py",
+    "source_sha256": "ceb29ea0fdb29613c6fbbd5a711c193000f371d9a19c7852006bfab4da9d4e6c"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\cluster_visits.py",
+    "target": "src\\mygi\\tasks\\clusters.py",
+    "source_sha256": "50a8f8f36a39f0cc84e21638352cd227a8418a9f14a50aeea46640a5cee8db55"
+  },
+  {
+    "source": "terrain-lab\\terrain_lab\\assets.py",
+    "target": "src\\mygi\\world\\downloads.py",
+    "source_sha256": "ea7a7d81a996729a2268410a4e3f1a9293724e4cdb43c6cbf526197fc546f7d1"
+  },
+  {
+    "source": "terrain-lab/tools/extract_client_geometry.py",
+    "destination": "src/mygi/world/importers/extract_client_geometry.py",
+    "source_sha256": "4e10b417d59fc43e41a0ce872c318826766682f22127ab6ca0878d3f58e9bed0"
+  },
+  {
+    "source": "terrain-lab/tools/extract_client_sectors.py",
+    "destination": "src/mygi/world/importers/extract_client_sectors.py",
+    "source_sha256": "5b7a563643f8b29f626f14dcbb28fd0af970449828d71f9e4b22171b4ef87b46"
+  },
+  {
+    "source": "terrain-lab/tools/extract_legacy_references.py",
+    "destination": "src/mygi/world/importers/extract_legacy_references.py",
+    "source_sha256": "391dabbe22f9c4be0d5e197056602a0c7ac7d6e5c6d1b0258bb5d60bbf59c9d4"
+  },
+  {
+    "source": "terrain-lab/tools/index_client_assets.py",
+    "destination": "src/mygi/world/importers/index_client_assets.py",
+    "source_sha256": "a58678e2b5f41c9feda20b3d025c8b15970957112466669a2be95044be44a8e9"
+  },
+  {
+    "source": "terrain-lab/tools/inspect_client_lua.py",
+    "destination": "src/mygi/world/importers/inspect_client_lua.py",
+    "source_sha256": "8e0b5dd82fbe069c927ecb9dad53fc1ad9d86e042c792c586d5cc849a62de860"
+  },
+  {
+    "source": "terrain-lab/tools/scene_collision_probe.py",
+    "destination": "src/mygi/world/importers/scene_collision_probe.py",
+    "source_sha256": "966c50f338f8c4e95d542bc5ec896db7c575614acf90414c4fdeff3e2dbb72a9"
+  },
+  {
+    "source": "terrain-lab/tools/scene_instances_probe.py",
+    "destination": "src/mygi/world/importers/scene_instances_probe.py",
+    "source_sha256": "7a9a06e220455288c51d9b924f9596b15e9035b1c84afe4c1f68f20fcc150359"
+  },
+  {
+    "source": "terrain-lab/tools/scene_probe.py",
+    "destination": "src/mygi/world/importers/scene_probe.py",
+    "source_sha256": "de1f10a2e11ac6ad0fb034463e668b51ecfaefa80501c1d7862b36a881c7a106"
+  },
+  {
+    "source": "terrain-lab/tools/scene_resources_probe.py",
+    "destination": "src/mygi/world/importers/scene_resources_probe.py",
+    "source_sha256": "7cee805c24587b6a6dfbdbda19c054e16f8373ddf8ef207833b8a73b8c537cda"
+  }
+]

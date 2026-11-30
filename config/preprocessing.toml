@@ -1,0 +1,14 @@
+[mondstadt]
+country = "蒙德"
+excluded_region = "风息山"
+exclusion_confirmed = true
+boundary_policy = "exclude_new_region_targets_keep_complete_neighbor_geometry"
+block_size = 128.0
+block_overlap = 4.0
+
+[sources]
+catalog = "client-data/client-catalog-full/catalog.jsonl"
+sector_metadata = "client-data/springvale-sector-metadata-01/metadata"
+sector_exports = "client-data/mondstadt-sector-inputs-01"
+facts = "world-facts/mondstadt-01"
+water_exports = "client-data/mondstadt-water-01"

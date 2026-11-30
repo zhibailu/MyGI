@@ -1,0 +1,176 @@
+{
+  "scope": "Static CN 7.2 official client only. No runtime memory; no business source edits.",
+  "exe_sha256": "8b014f64b5dc12fbc476e0c362b053abfdd7a1378cd282e4ad81057621dbd6b5",
+  "metadata_sha256": "45dc7a44dc9fc187146c52f6c33de57e2d1c1dcfec57f8736431553460f6ef2a",
+  "ordinary_glide": {
+    "steady_default_horizontal_m_s": 6.0,
+    "default_vertical_limit_m_s": -1.9,
+    "derived_angle_below_horizontal_degrees": 17.571258778322424,
+    "derived_horizontal_range_per_height_drop": 3.1578947368421053,
+    "assignment": {
+      "ctor_rva": "0x1352b000",
+      "fields": {
+        "+0x234": 6,
+        "+0x254": 6,
+        "+0x2d8": -1.9,
+        "+0x2ec": 24
+      }
+    },
+    "consumer_rva": "0x13524a70",
+    "default_vertical_branch_conditions": [
+      "state+0x249 == 0",
+      "state+0x2e8 == 0"
+    ],
+    "vertical_recurrence": "state[0x22c] = max(state[0x2d8], state[0x22c] - owner[0x1e4]*owner[0x1e0]*state[0x2d0]*(*context)[0x2bc])",
+    "unresolved": [
+      "state+0x2d0 assignment and context+0x2bc provenance",
+      "24 is a vector-limiting coefficient, not yet a fully proved final acceleration in m/s^2",
+      "deployment and turning duration not finalized"
+    ]
+  },
+  "gravity": {
+    "base_class_type": 82552,
+    "base_class_name": "JBPHNKPGFLA",
+    "gravity_basis_assignment": {
+      "ctor_rva": "0x13b69680",
+      "offset": "0x1e0",
+      "bits": "411cf5c3",
+      "value_m_s2": 9.81
+    },
+    "scale_assignment": {
+      "rva": "0xac35f70",
+      "destination": "VCHumanoidMove+0x1e4",
+      "formula": "decoded global singleton(+0xc588)->+0x38, +0x34 plus Actor_AddGravityScale ability value unless exclusion branch"
+    },
+    "scale_ability_literal": "Actor_AddGravityScale at literal VA0x145b1c3a0",
+    "consumer_rva": "0xec4b760",
+    "consumer_conditions": [
+      "state+0x1e3 != 0",
+      "owner.applyGravityExternal +0x588 != 0",
+      "excluded TPS/strafe/config/ground branches"
+    ],
+    "recurrence": "velocity += gravity_direction * owner[0x1e0] * owner[0x1e4] * Unity.Time.fixedDeltaTime * entity_ratio",
+    "warning": "9.81 is the basis, not proved effective ordinary jump gravity. Ordinary jump disables this extra-gravity branch at entry."
+  },
+  "ordinary_jump": {
+    "physical_type_id": 26378,
+    "physical_type_name": "IPCJEDOFPLJ",
+    "base_type_id": 63226,
+    "entry": {
+      "rva": "0x115c30c0",
+      "calls": "0x115c4400(state,0,0,0,fromState)",
+      "effect": "callee sets state+0x1e3=0, disabling base extra gravity"
+    },
+    "velocity_consumer": {
+      "rva": "0x115c9500",
+      "normal_conditions": [
+        "owner.get_isTPSStrafe()==false",
+        "state+0x261==0"
+      ],
+      "horizontal": "Animator.velocity projected into local horizontal plane * VCHumanoidMoveData.jumpXZVelocityScale(+0x3c0) -> state+0x170 object+0x28",
+      "vertical": "Animator.velocity projected onto character up -> same state+0x170 object vector using 0x14ca9e90",
+      "TPS_branch": "preserves Animator.velocity.y explicitly in object+0x2c"
+    },
+    "animator_wrapper": {
+      "metadata_method": "UnityEngine.Animator.INTERNAL_get_velocity",
+      "stub_rva": "0x1a1fa320",
+      "jump_target_rva": "0x11b1cf0"
+    },
+    "scale_assignment": {
+      "rva": "0x115c4400",
+      "formula": "jumpXZVelocityScale = MoveData+0x1b4; JumpType=rounded MoveData+0x1b0; triggers Animator jump"
+    },
+    "controller": {
+      "source": "D:/MyProject/MyGI/artifacts/research/playergirl-controller.json",
+      "machine": 0,
+      "states": {
+        "18": "JumpForRun",
+        "19": "JumpForWalk",
+        "22": "JumpForSprint"
+      },
+      "tag": "AVATAR_JUMP",
+      "speed": 1,
+      "speed_parameter": "MoveSpeedRatio",
+      "loop": false,
+      "state_local_transitions": []
+    },
+    "timing": {
+      "behaviour_rva": "0xac181f0",
+      "behaviour_ctor_rva": "0xac187f0",
+      "end_normalized_threshold": 1.0,
+      "note": "Behaviour observes normalized time and calls current physical-state virtual+0x118 for motion Jump=8 at threshold; collision/input may interrupt earlier."
+    },
+    "root_curve_evidence": "../ground-swim/root-trajectories/trajectory-summary.json",
+    "conclusion": "Ordinary jump needs the official sampled root trajectory and playback scaling, not an assumed universal initial impulse and g. Do not use raw averageSpeed.Y as jump speed.",
+    "remaining": "Prove root-motion vector state+0x170 to rigidbody application and playback/retarget/scale assumptions end to end."
+  },
+  "fall_and_plunge": {
+    "status": "Not finalized. No official terminal speed or plunge-stage number claimed in this stage report.",
+    "next": "Identify Drop=9 class through state factory0x10961b80; inspect gravity-enabled entry and velocity limiter."
+  },
+  "metadata_parent_evidence": {
+    "formula": "typeRecord+0x00 parentTypeIndex=(u32+0xa0a35767)&0xffffffff",
+    "anchors": [
+      "Object parent -1",
+      "ValueType parent Object",
+      "Enum parent ValueType"
+    ],
+    "VCHumanoidMove_chain": [
+      36728,
+      82552,
+      57329,
+      27665,
+      371
+    ]
+  },
+  "files": [
+    "motion-fields.json",
+    "air-state-fields.json",
+    "move-data-fields.json",
+    "move-context-fields.json",
+    "state-types.json",
+    "jump-controller-transitions.json",
+    "native/115c9500.c",
+    "native/115c30c0.c",
+    "native/115c4400.c",
+    "native/ec4b760.c"
+  ],
+  "ordinary_drop_stage": {
+    "physical_state_enum": 9,
+    "type_id": 13286,
+    "type_name": "MMLOOPOEMBP",
+    "identification": "factory RVA 0x10961b80 constructs state 9 inline: zero vectors +0x218/+0x224 then calls base air ctor 0xec453c0. Exact constructor sequence matches type13286 ctor 0x118ee2e0.",
+    "entry_rva": "0x118ea150",
+    "normal_entry_call": "0xec4f140(state,1,1,1,fromState)",
+    "gravity_enabled_evidence": "0xec4f140 writes state+0x1e3=param2=1, +0x213=1, +0x1c7=1. Air base gravity consumers 0xec4b760/0xec4d820 gate on state+0x1e3. This differs from ordinary Jump entry (0).",
+    "gravity_base_m_s2": 9.81,
+    "effective_gravity": "9.81 times owner+0x1e4 global/ability scale, with time/entity ratio factors as branch-specific consumer specifies; global numeric default unresolved.",
+    "velocity_handoff": "Entry reads Rigidbody.velocity using 0x12d6ef0 and can add stored +0x224 vector before writing 0x12d6f40. Do not restart every drop at zero velocity. +0x236 animation branch in 0x118ec950 can copy Animator.velocity during handoff.",
+    "proven_mainline": "Jump root motion and Drop extra gravity are distinct stages. This establishes stage mechanics, not a complete jump/drop simulator.",
+    "unresolved": [
+      "Exact Jump-to-Drop transition condition/time and root-curve truncation on collision",
+      "Ordinary fall terminal speed/cap",
+      "Default global gravity scale",
+      "Final adapter/Rigidbody time-ratio chain for every jump/drop branch"
+    ],
+    "evidence_files": [
+      "native/10961b80.c",
+      "native/118ee2e0.c",
+      "native/118ea150.c",
+      "native/ec4f140.c",
+      "native/118ec950.c",
+      "native/118eb2b0.c",
+      "native/118ed720.c"
+    ]
+  },
+  "plunge_stage_status": {
+    "status": "No verified numeric stage durations, acceleration or terminal speed from this bounded investigation.",
+    "important_distinction": "CombatDive=13 and CombatAir=15 differ from ordinary Drop=9; ordinary Drop gravity findings do not prove plunge mechanics.",
+    "avoid_claims": [
+      "Do not assign ordinary glide vertical speed to fall/plunge",
+      "Do not fabricate a constant terminal fall speed",
+      "Do not treat a whole jump animation clip duration as same-height jump airtime"
+    ]
+  },
+  "delivery_status": "This bounded investigation finished. No active decompilation task remains. All exports are read-only static client evidence; no business source modified."
+}

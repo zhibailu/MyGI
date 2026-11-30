@@ -1,0 +1,26 @@
+{
+  "id": "01-combination",
+  "title": "清泉镇 · 跨地面攀爬（几何预览）",
+  "scene_id": "springvale-original",
+  "scene_geometry_sha256": "c072ec6855d80d49fd3124da2896c7a98b92ac40392fe2cdeaf65f09b772e46d",
+  "start": [
+    1747.73961,
+    234.00288,
+    -897.13725
+  ],
+  "goal": [
+    1746.51815,
+    234.93891,
+    -912.69189
+  ],
+  "modes": [
+    "walk",
+    "climb",
+    "glide"
+  ],
+  "expected_modes": [
+    "climb"
+  ],
+  "actor": "traveler-slot-1",
+  "acceptance": "conditional_geometry_preview; not game verified"
+}

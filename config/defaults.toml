@@ -1,0 +1,16 @@
+[paths]
+resources = "resources"
+data = "data"
+state = "state"
+runs = "artifacts/records"
+frontend = "frontend/dist"
+map_features = "resources/map-features"
+
+[server]
+host = "127.0.0.1"
+port = 8767
+
+[control]
+observation_max_age = 1.0
+movement_lease = 0.7
+heartbeat_timeout = 3.0

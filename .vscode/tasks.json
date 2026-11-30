@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "MyGI: Build",
+    "type": "process",
+    "command": "powershell",
+    "args": ["-NoProfile", "-File", "${workspaceFolder}/tools/Build-MyGI.ps1"],
+    "problemMatcher": [],
+    "group": {"kind": "build", "isDefault": true}
+  }, {
+    "label": "MyGI: Build surface demo",
+    "type": "process",
+    "command": "powershell",
+    "args": ["-NoProfile", "-File", "${workspaceFolder}/tools/Build-MyGI.ps1", "-FrontendOnly"],
+    "problemMatcher": []
+  }]
+}

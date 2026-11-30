@@ -1,0 +1,25 @@
+{
+  "id": "04-glide",
+  "title": "清泉镇 · 短程滑翔",
+  "scene_id": "springvale-original",
+  "scene_geometry_sha256": "c072ec6855d80d49fd3124da2896c7a98b92ac40392fe2cdeaf65f09b772e46d",
+  "start": [
+    1696.2887,
+    267.06433,
+    -882.92004
+  ],
+  "goal": [
+    1692.9438,
+    265.0294,
+    -882.6288
+  ],
+  "modes": [
+    "walk",
+    "glide"
+  ],
+  "expected_modes": [
+    "glide"
+  ],
+  "actor": "traveler-slot-1",
+  "acceptance": "conditional_geometry_preview; not game verified"
+}

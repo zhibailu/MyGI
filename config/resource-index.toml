@@ -1,0 +1,110 @@
+schema = 1
+
+# Independent offline surface viewer/query payload. Sources and active data
+# below are expanded from actual readers, without legacy scenes or NavProbe.
+[surface]
+files = [
+  "pyproject.toml", "uv.lock", "Start-Surface.ps1", "config/defaults.toml",
+  "config/preprocessing.toml", "config/holding-surfaces.toml",
+  "config/planning-resources.toml", "config/resource-index.toml",
+  "data/teleports.json", "data/reference/planning-motion-evidence.json",
+  "data/reference/motion-audit/cost-coefficients.json",
+]
+code_roots = ["mygi.surface_app"]
+trees = ["frontend/dist"]
+
+# Runtime payload is an allowlist. Scene assets and water dependencies are
+# expanded from config/scenes.toml and the bound build.json, not directory copies.
+[runtime]
+files = [
+  "README.md", "pyproject.toml", "uv.lock",
+  "config/defaults.toml", "config/scenes.toml", "config/stamina-visual.toml",
+  "config/traveler-motion-trial.toml", "config/planning-resources.toml", "config/resource-index.toml",
+  "data/reference/planning-motion-evidence.json",
+  "config/holding-surfaces.toml", "data/reference/holding-model.json",
+  "data/README.md", "data/materials.json", "data/teleports.json",
+  "docs/resources.md", "docs/development.md",
+  "resources/tools/dotnet-sdk10/dotnet.exe",
+  "resources/tools/dotnet-sdk10/LICENSE.txt",
+  "resources/tools/dotnet-sdk10/ThirdPartyNotices.txt",
+  "artifacts/tools/nav-builder/NavProbe.dll",
+  "artifacts/tools/nav-builder/NavProbe.deps.json",
+  "artifacts/tools/nav-builder/NavProbe.runtimeconfig.json",
+  "artifacts/tools/nav-builder/DotRecast.Core.dll",
+  "artifacts/tools/nav-builder/DotRecast.Recast.dll",
+  "artifacts/tools/nav-builder/DotRecast.Detour.dll",
+]
+trees = ["src/mygi", "frontend/dist", "scenarios"]
+optional = ["config/traveler-motion.toml"]
+
+[game]
+files = [
+  "resources/vision/paimon.png", "resources/vision/hud-instance-exit.png",
+  "resources/hud/key_x.png", "resources/hud/key_space.png",
+]
+optional = ["resources/hud/gliding.png"]
+map_features = [
+  "Teyvat_0_2048_SIFT.kp.bin", "Teyvat_0_2048_SIFT.mat.png",
+  "Teyvat_0_256_SIFT.kp.bin", "Teyvat_0_256_SIFT.mat.png",
+]
+ocr = [
+  "Rec/V4/PP-OCRv4_mobile_rec_infer/slim.onnx",
+  "Rec/V4/PP-OCRv4_mobile_rec_infer/inference.yml",
+  "Det/V4/PP-OCRv4_mobile_det_infer/slim.onnx",
+]
+
+# These roles describe ownership, not deletion permission.
+[[storage]]
+role = "source-build"
+paths = ["frontend/src", "frontend/package.json", "frontend/package-lock.json", "frontend/tsconfig.json", "frontend/index.html", "tools", "tests", ".vscode", "Start-MyGI.ps1"]
+purpose = "源码构建、测试与开发入口；Python/Node/.NET 依赖按锁文件安装，不分发本机环境。"
+
+[[storage]]
+role = "map-preparation"
+paths = ["config/preprocessing.toml", "resources/client-data", "resources/world-heightfields", "resources/geometry", "resources/world-facts", "resources/tools/AnimeStudio-official", "artifacts/tools/client-probe"]
+purpose = "地图制作与来源追溯；普通运行只取运行清单明确引用的文件，不整体携带。"
+
+[[storage]]
+role = "world-display"
+paths = ["resources/world-display"]
+purpose = "独立显示侧资料：按源组件和网格 SHA 保存 UV、材质、透明贴图及序列化显隐事实；不改变源几何和导航身份。由实际注册清单引用，不整目录纳入普通运行包。"
+
+[[storage]]
+role = "research"
+paths = ["artifacts/research", "artifacts/tools/native-analysis", "modules-base", "terrain-lab"]
+purpose = "逆向研究与冻结原型；不属于当前生产入口的资源包。原始成果不能按缓存删除。"
+
+[[storage]]
+role = "optional-capability"
+paths = ["resources/vision/models", "resources/vision/prompt_windwheel.png"]
+purpose = "采集检测模型与模板；当前导航/行走入口未装配，保留给对应能力使用。"
+
+[[storage]]
+role = "scene-candidates"
+paths = ["resources/scenes", "resources/navigation"]
+purpose = "已注册资源由运行清单展开；未注册版本需按用途另审，不因未注册就删除。"
+
+[[storage]]
+role = "user-state"
+paths = ["state", "config/local.toml"]
+purpose = "本机配置、账本、校准及缓存；新用户新建，不复制开发者状态。"
+
+[[storage]]
+role = "evidence"
+paths = ["artifacts/records", "artifacts/runs", "artifacts/verification", "artifacts/legacy", "artifacts/migration"]
+purpose = "历史实机与工程证据；不作为新用户运行前提。"
+
+[[storage]]
+role = "rebuildable-environment"
+paths = [".venv", "frontend/node_modules", "resources/tools/dotnet-sdk10/sdk", "resources/tools/dotnet-sdk10/packs", "resources/tools/dotnet-sdk10/templates"]
+purpose = "依赖环境与SDK；由锁文件或指定版本重装，不混入场景和导航产物。"
+
+[[storage]]
+role = "reference-data"
+paths = ["data/reference"]
+purpose = "独立保存的运动、身体与许可、旧视觉标定及原始曲线/证据归档；本轮只接入前两层Holding来源，运动与视觉消费代码冻结。运行包只带实际引用资料。"
+
+[[storage]]
+role = "retired-motion-reference"
+paths = ["artifacts/research/third-layer-2026-11-27"]
+purpose = "失败的第三层实验参考包：冻结源码、差异、动作图和诊断证据。已退出 src、前端构建与 data/navigation；不作为运行依赖或可用预处理产物。"

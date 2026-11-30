@@ -1,0 +1,3 @@
+# Preserve recovered source and data bytes, including original line endings.
+# Text files still use Git's normal text diff and merge heuristics.
+* -text

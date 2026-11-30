@@ -1,0 +1,3 @@
+# Copy to local.toml when configuring a different workstation.
+[paths]
+map_features = "E:/BetterGI/Assets/Map/Teyvat"

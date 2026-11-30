@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "version": "inherited BetterGI camera model / MyGI visual priors",
+  "status": "Legacy calibration, not independently remeasured in this refactor",
+  "source": "BetterGI inverse-alpha model used by existing implementation; exact upstream revision absent",
+  "units": "pixels, degrees, metres for orbit prior; depth coefficient is relative only",
+  "sector": {
+    "alpha_radii": [
+      18.632,
+      20.157,
+      24.093,
+      34.617,
+      38.566,
+      41.94,
+      47.654,
+      51.087,
+      58.561,
+      63.925,
+      67.759,
+      71.77,
+      75.214
+    ],
+    "alpha_base": 229.0,
+    "overlay_base": 137.0,
+    "overlay_slope": 1.43
+  },
+  "camera": {
+    "width": 1920.0,
+    "height": 1080.0,
+    "horizontal_fov": 73.0,
+    "rear_metres": 3.0,
+    "relative_height_depth": 850.0,
+    "ground_pitch": 35.0,
+    "ground_height": 5.2,
+    "foot_y": 820.0,
+    "census_heights": [
+      3.5,
+      4.5,
+      5.2,
+      6.0
+    ],
+    "census_pitch_min": 25,
+    "census_pitch_max": 65,
+    "census_pitch_step": 5
+  }
+}

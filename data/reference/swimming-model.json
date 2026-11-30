@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "scope": "Ordinary surface swimming; static planning baseline, no buffs or dash",
+  "status": "Conditional planning approximation; ordinary stamina cadence not runtime calibrated",
+  "native_defaults": {"start_swim_height_ratio": 0.8, "air_to_swim_height_ratio": 0.5, "sprint_height_ratio": 0.4},
+  "planning": {
+    "ordinary_charge": 4.0,
+    "ordinary_charge_interval_seconds": 1.6666667
+  },
+  "planning_basis": {
+    "ordinary": "Assume one charge per nominal female SwimF cycle; conditional 2.4/s, not a verified consumer frequency",
+    "native": "CN7.2 owner constructor RVA0xac3d5c0, start consumer0xeb3c540; fingerprinted evidence in docs/navigation-research.md"
+  },
+  "source": "https://raw.githubusercontent.com/DimbreathBot/AnimeGameData/a311cd77d7dafbd2bedc7d3cac4e986c6125b586/ExcelBinOutput/ConstValueExcelConfigData.json",
+  "source_sha256": "54637a73348835f93127e05bcb74abf4d5c95d7fb04811b873c1ca7f19993003",
+  "record": {"name": "CONST_VALUE_SWIM_COST_STAMINA", "value": ["4", "", "", "", "", ""]},
+  "speed_source": "data/reference/motion-audit/cost-coefficients.json: swim",
+  "assumptions": [
+    "Ordinary table value is a charge, not a per-second rate; one charge per nominal SwimF cycle is an explicit uncalibrated planning approximation",
+    "No stamina recovery while floating; supported standing uses the existing offline recovery approximation",
+    "Short entry/exit animations do not add time; entry stamina bonus is not used to refill the route budget"
+  ]
+}

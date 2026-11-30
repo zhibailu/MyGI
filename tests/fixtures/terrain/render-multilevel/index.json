@@ -1,0 +1,8028 @@
+{
+  "kind": "render_proxy",
+  "tiles": [
+    {
+      "tile": [
+        -7,
+        -5
+      ],
+      "file": "-7_-5.npz",
+      "bounds": [
+        [
+          -11264.013671875,
+          199.99993896484375,
+          -9216.013671875
+        ],
+        [
+          -6143.99658203125,
+          200.00003051757812,
+          -4096.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-7_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-a7afd306e6a0d63552692fd3f558c721",
+          "mesh_id": -942483424312838362,
+          "component_cab": "CAB-c1edef453329440e3a175a78dc150543",
+          "component_id": -847958344100155036,
+          "reference_offset": 12,
+          "triangles": 81
+        }
+      ]
+    },
+    {
+      "tile": [
+        -7,
+        -4
+      ],
+      "file": "-7_-4.npz",
+      "bounds": [
+        [
+          -7217.0,
+          69.69792175292969,
+          -4145.0
+        ],
+        [
+          -6094.59814453125,
+          211.62860107421875,
+          -3022.99560546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-7_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-47436f9001b7cab297084ba820b64ef8",
+          "mesh_id": 8516174820352501096,
+          "component_cab": "CAB-14ba494b5afef5c89cdaedd3b3151a18",
+          "component_id": 4221800473242399630,
+          "reference_offset": 12,
+          "triangles": 279
+        }
+      ]
+    },
+    {
+      "tile": [
+        -7,
+        -3
+      ],
+      "file": "-7_-3.npz",
+      "bounds": [
+        [
+          -7217.0,
+          57.0,
+          -3121.18896484375
+        ],
+        [
+          -6094.75,
+          399.4732666015625,
+          -1998.666259765625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-7_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f6a7a59d2173d2a9cc1507d184e54ab4",
+          "mesh_id": 7942331835883585887,
+          "component_cab": "CAB-48d9c01abff4c9efbef7f26769c805bf",
+          "component_id": -5030245424404644815,
+          "reference_offset": 12,
+          "triangles": 6653
+        }
+      ]
+    },
+    {
+      "tile": [
+        -6,
+        -4
+      ],
+      "file": "-6_-4.npz",
+      "bounds": [
+        [
+          -6193.43212890625,
+          71.72502136230469,
+          -4145.90185546875
+        ],
+        [
+          -5070.83056640625,
+          215.8287811279297,
+          -3022.79296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-6_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b6e65b1d11c5623827855fccb75aba97",
+          "mesh_id": 8073347062165048477,
+          "component_cab": "CAB-ec5b536e702e3b68087b21a7c1cf5248",
+          "component_id": 4237083926733077404,
+          "reference_offset": 12,
+          "triangles": 643
+        }
+      ]
+    },
+    {
+      "tile": [
+        -6,
+        -3
+      ],
+      "file": "-6_-3.npz",
+      "bounds": [
+        [
+          -6193.18603515625,
+          57.0,
+          -3121.4365234375
+        ],
+        [
+          -5071.0,
+          305.55963134765625,
+          -1997.1815185546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-6_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-226ebf39581b1504c7699825d58d4d4b",
+          "mesh_id": 4749706315958713727,
+          "component_cab": "CAB-dad4d90c9537be4a9cfe9598e3f24d48",
+          "component_id": -3237599126358443513,
+          "reference_offset": 12,
+          "triangles": 4466
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        -5
+      ],
+      "file": "-5_-5.npz",
+      "bounds": [
+        [
+          -5169.43212890625,
+          76.89727020263672,
+          -5169.0
+        ],
+        [
+          -4045.503662109375,
+          554.671875,
+          -4031.16015625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8b1146178c6e7798d3c8c4acb80528bf",
+          "mesh_id": 8043471565303122688,
+          "component_cab": "CAB-a73ca3281b499562e86bb5906e53e197",
+          "component_id": -7206797564723956485,
+          "reference_offset": 12,
+          "triangles": 4066
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        -4
+      ],
+      "file": "-5_-4.npz",
+      "bounds": [
+        [
+          -5169.3896484375,
+          69.41963958740234,
+          -4146.45458984375
+        ],
+        [
+          -4046.576416015625,
+          263.0580139160156,
+          -3018.68896484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6fb929bb3396f1cbf2f88999f6d32933",
+          "mesh_id": 5516913622723523696,
+          "component_cab": "CAB-134ee1e93ea0082ba044304fad27d272",
+          "component_id": -3283854382072056544,
+          "reference_offset": 12,
+          "triangles": 2940
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        -3
+      ],
+      "file": "-5_-3.npz",
+      "bounds": [
+        [
+          -5169.39404296875,
+          55.28554916381836,
+          -3121.4462890625
+        ],
+        [
+          -4046.887451171875,
+          260.5667419433594,
+          -1998.375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-a88ae518402544b439721d105a2b57a0",
+          "mesh_id": 4095420068568148924,
+          "component_cab": "CAB-7cab51a9e4f5f32e3467c6d5a885911a",
+          "component_id": 3405651714513579145,
+          "reference_offset": 12,
+          "triangles": 2682
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        -2
+      ],
+      "file": "-5_-2.npz",
+      "bounds": [
+        [
+          -5169.9892578125,
+          21.03101921081543,
+          -2100.13671875
+        ],
+        [
+          -4043.740966796875,
+          204.6022186279297,
+          -975.8522338867188
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fffa0c278d145ba33fbbbfa1756aaa72",
+          "mesh_id": 1223271049263350972,
+          "component_cab": "CAB-869185499665e3f86ce20c2030fea063",
+          "component_id": 1616796150581770185,
+          "reference_offset": 12,
+          "triangles": 239
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        -1
+      ],
+      "file": "-5_-1.npz",
+      "bounds": [
+        [
+          -5166.177734375,
+          -100.62125396728516,
+          -1079.5799560546875
+        ],
+        [
+          -4041.34423828125,
+          210.12481689453125,
+          50.215145111083984
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-44a999b205052df1b1238b686498315d",
+          "mesh_id": -6914418361463604781,
+          "component_cab": "CAB-b6acea44bab62b395c4ec2d1dc83f7d5",
+          "component_id": -8866723515371549671,
+          "reference_offset": 12,
+          "triangles": 395
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        10
+      ],
+      "file": "-5_10.npz",
+      "bounds": [
+        [
+          -5120.0,
+          200.0,
+          10240.0
+        ],
+        [
+          -4096.0,
+          200.0,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-25c7ec4e6a7fe16ded507bdce1a530ca",
+          "mesh_id": 7152530379275075822,
+          "component_cab": "CAB-370940cf3ada03621b650c0dfd420bee",
+          "component_id": 8887025565813625282,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        -5,
+        11
+      ],
+      "file": "-5_11.npz",
+      "bounds": [
+        [
+          -5120.0,
+          200.0,
+          11264.0
+        ],
+        [
+          -4096.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-5_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-300142bb1f1f7ad26f15d9eea7bebbad",
+          "mesh_id": -1814905414551090712,
+          "component_cab": "CAB-d552351762f8e17bad6b185968f66ef1",
+          "component_id": 5422398888245636608,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        -5
+      ],
+      "file": "-4_-5.npz",
+      "bounds": [
+        [
+          -4147.1982421875,
+          68.64886474609375,
+          -5171.19873046875
+        ],
+        [
+          -3020.791748046875,
+          307.724609375,
+          -4044.80029296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6e03c580928c3f9f8ba0a8398bfd9b44",
+          "mesh_id": 6126781397967005929,
+          "component_cab": "CAB-901780a74979a6f92aef1aac9e4053b3",
+          "component_id": 7832994919301049000,
+          "reference_offset": 12,
+          "triangles": 9070
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        -4
+      ],
+      "file": "-4_-4.npz",
+      "bounds": [
+        [
+          -4147.734375,
+          65.00350952148438,
+          -4149.87939453125
+        ],
+        [
+          -3019.95751953125,
+          365.4582214355469,
+          -3020.060546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1c6e5325c512d93fa5f5af562f495941",
+          "mesh_id": 1645400109849904974,
+          "component_cab": "CAB-8d130783dc2174ab45aa9c7db0e019bd",
+          "component_id": -7440212966828835437,
+          "reference_offset": 12,
+          "triangles": 5271
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        -3
+      ],
+      "file": "-4_-3.npz",
+      "bounds": [
+        [
+          -4147.0107421875,
+          56.89753723144531,
+          -3124.48779296875
+        ],
+        [
+          -3020.75390625,
+          362.6226501464844,
+          -1996.7064208984375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b89c6588e1eda0f5f195ad1114ba885d",
+          "mesh_id": 7278602678576894608,
+          "component_cab": "CAB-9093897699fb2393e2237594da282457",
+          "component_id": 7300771824313867728,
+          "reference_offset": 12,
+          "triangles": 23778
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        -2
+      ],
+      "file": "-4_-2.npz",
+      "bounds": [
+        [
+          -4146.5712890625,
+          15.300403594970703,
+          -2097.6982421875
+        ],
+        [
+          -3022.412109375,
+          249.6697235107422,
+          -974.1513671875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-a80f741aefae56ca679d7772c6dd10fc",
+          "mesh_id": 6500204244296489722,
+          "component_cab": "CAB-fa4299b2099a3dbe6b7203ed2908c8a0",
+          "component_id": 7885655401662298583,
+          "reference_offset": 12,
+          "triangles": 4418
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        -1
+      ],
+      "file": "-4_-1.npz",
+      "bounds": [
+        [
+          -4156.2255859375,
+          -10.11805534362793,
+          -1075.489990234375
+        ],
+        [
+          -3022.416748046875,
+          261.1262512207031,
+          49.21575927734375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c95272072ec66d1040e5721f6ed8216e",
+          "mesh_id": 4119098348734580234,
+          "component_cab": "CAB-48ba5f9da3ed06a3d35029231c1eb9b4",
+          "component_id": -3291539853607087143,
+          "reference_offset": 12,
+          "triangles": 4880
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        3
+      ],
+      "file": "-4_3.npz",
+      "bounds": [
+        [
+          -4146.4248046875,
+          -200.5231170654297,
+          3021.838623046875
+        ],
+        [
+          -3022.028564453125,
+          330.8923645019531,
+          4145.3662109375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-921096d011adf00f8d663bcd5b9eeade",
+          "mesh_id": 3406542884757591136,
+          "component_cab": "CAB-092b3963854adf27044fbb6b6a7dc5ae",
+          "component_id": 4224474274866733617,
+          "reference_offset": 12,
+          "triangles": 5451
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        4
+      ],
+      "file": "-4_4.npz",
+      "bounds": [
+        [
+          -4145.69580078125,
+          -168.4730987548828,
+          4046.53466796875
+        ],
+        [
+          -2958.384521484375,
+          388.9344787597656,
+          5169.1083984375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-27ccc696fbef6347da724be4ab78926f",
+          "mesh_id": 820787762533972122,
+          "component_cab": "CAB-1d592343d52b1d69ad2e2dd59d1ab96a",
+          "component_id": -7463780920695379002,
+          "reference_offset": 12,
+          "triangles": 11135
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        5
+      ],
+      "file": "-4_5.npz",
+      "bounds": [
+        [
+          -4096.0,
+          -41.47197341918945,
+          4850.4425048828125
+        ],
+        [
+          -2912.21630859375,
+          344.0565490722656,
+          6436.5911865234375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-20edff7e39ce36d68a4b1e2df8a39cd9",
+          "mesh_id": -8519598133691707977,
+          "component_cab": "CAB-50ed4679aaea82333377187c0f7baf6b",
+          "component_id": 8819515227886955367,
+          "reference_offset": 12,
+          "triangles": 1106
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        6
+      ],
+      "file": "-4_6.npz",
+      "bounds": [
+        [
+          -4096.0,
+          -32.14814376831055,
+          5819.1981201171875
+        ],
+        [
+          -3072.0,
+          291.0544128417969,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d969c175f85514fea4d9382b8ca9fc85",
+          "mesh_id": -1059000803780657465,
+          "component_cab": "CAB-6976286a1e834d699e63fea8c6fefdc8",
+          "component_id": 8571796322067330392,
+          "reference_offset": 12,
+          "triangles": 1233
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        7
+      ],
+      "file": "-4_7.npz",
+      "bounds": [
+        [
+          -4096.0,
+          -175.99295043945312,
+          7168.0
+        ],
+        [
+          -3072.0,
+          201.25331115722656,
+          8192.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-85b8f072b31810aa619952d7e18be7e2",
+          "mesh_id": -5629234983963262101,
+          "component_cab": "CAB-b0abf02417976458f794274993f64fd6",
+          "component_id": 8043607672130530770,
+          "reference_offset": 12,
+          "triangles": 1145
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        8
+      ],
+      "file": "-4_8.npz",
+      "bounds": [
+        [
+          -4096.0,
+          -191.27374267578125,
+          8192.0
+        ],
+        [
+          -3003.2940673828125,
+          327.2507629394531,
+          9216.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-de3c59a2e5d801cb0a1ac5b3092255f5",
+          "mesh_id": 2788999437153597923,
+          "component_cab": "CAB-15ae5df149b7ece3a49ca85cc038cdb1",
+          "component_id": 1434087615006802322,
+          "reference_offset": 12,
+          "triangles": 1230
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        9
+      ],
+      "file": "-4_9.npz",
+      "bounds": [
+        [
+          -4096.0,
+          95.72772979736328,
+          9216.0
+        ],
+        [
+          -3047.4808349609375,
+          420.1929931640625,
+          10270.851928710938
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-da2b3a8a08448b38a35cd779a4d691f6",
+          "mesh_id": -4708297656009718236,
+          "component_cab": "CAB-ede89b8959897987ed6d5e545519ee87",
+          "component_id": -8716904684920043311,
+          "reference_offset": 12,
+          "triangles": 2012
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        10
+      ],
+      "file": "-4_10.npz",
+      "bounds": [
+        [
+          -4096.0,
+          99.04035186767578,
+          10214.168785095215
+        ],
+        [
+          -3022.8221435546875,
+          603.0159301757812,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b4793f50f75db3160ca1326cda38608e",
+          "mesh_id": -5624113730071034111,
+          "component_cab": "CAB-3aab7fba07c74a772763d271b4b13acf",
+          "component_id": 966022739733203427,
+          "reference_offset": 12,
+          "triangles": 2529
+        }
+      ]
+    },
+    {
+      "tile": [
+        -4,
+        11
+      ],
+      "file": "-4_11.npz",
+      "bounds": [
+        [
+          -4096.0,
+          83.85215759277344,
+          11264.0
+        ],
+        [
+          -3072.0,
+          231.0780487060547,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-4_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8cbf82ff786a745bb40150f7569b6e4a",
+          "mesh_id": 5034120388316398091,
+          "component_cab": "CAB-616ce0975111d6dbeeb15092db394516",
+          "component_id": 8786510358650391793,
+          "reference_offset": 12,
+          "triangles": 1131
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        -5
+      ],
+      "file": "-3_-5.npz",
+      "bounds": [
+        [
+          -3125.19873046875,
+          68.962646484375,
+          -9216.001953125
+        ],
+        [
+          -1994.81396484375,
+          448.6670227050781,
+          -4044.729248046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7c8129fb70cbd7128f0e4a5061d08e7e",
+          "mesh_id": 2863274298579209612,
+          "component_cab": "CAB-6e015f6e47bfeffc217dfe1265dfcc8c",
+          "component_id": 9054034939083756672,
+          "reference_offset": 12,
+          "triangles": 12076
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        -4
+      ],
+      "file": "-3_-4.npz",
+      "bounds": [
+        [
+          -3125.224365234375,
+          65.37052154541016,
+          -4147.54248046875
+        ],
+        [
+          -1996.02587890625,
+          259.8141784667969,
+          -3020.799560546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9e62b6632a1c6891fe69f8ab345e0286",
+          "mesh_id": -4081510095049175294,
+          "component_cab": "CAB-0309d7b7a20937a857c509459ea3a481",
+          "component_id": -2531136155966398129,
+          "reference_offset": 12,
+          "triangles": 2332
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        -3
+      ],
+      "file": "-3_-3.npz",
+      "bounds": [
+        [
+          -3123.217041015625,
+          68.68708801269531,
+          -3123.1865234375
+        ],
+        [
+          -1996.80029296875,
+          172.97962951660156,
+          -1996.80029296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4aa80fddb45e06455562e81ba1eff8a5",
+          "mesh_id": -6885256873042115592,
+          "component_cab": "CAB-62dedb36c9ad05700570eb205ec43fdd",
+          "component_id": -5843179339998203959,
+          "reference_offset": 12,
+          "triangles": 33
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        0
+      ],
+      "file": "-3_0.npz",
+      "bounds": [
+        [
+          -3122.989990234375,
+          -201.0,
+          -50.67337417602539
+        ],
+        [
+          -1997.3829345703125,
+          2.83501935005188,
+          1074.9847412109375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-dbf58f490c16332ed507e3510ce8637e",
+          "mesh_id": -7951205200161805225,
+          "component_cab": "CAB-aa3a8e8fc16a667ede6bf8810944bbae",
+          "component_id": 5070579179227526049,
+          "reference_offset": 12,
+          "triangles": 10
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        1
+      ],
+      "file": "-3_1.npz",
+      "bounds": [
+        [
+          -3072.0,
+          -90.0,
+          1024.0
+        ],
+        [
+          -2048.0,
+          10.0,
+          2048.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-68cf95800da1fef5ca5ca56d7fea8f85",
+          "mesh_id": 2705781535095489688,
+          "component_cab": "CAB-0c1a09efaecdc601b032d78b26d779e7",
+          "component_id": -4459764122393853618,
+          "reference_offset": 12,
+          "triangles": 10
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        2
+      ],
+      "file": "-3_2.npz",
+      "bounds": [
+        [
+          -3140.517822265625,
+          -200.0714569091797,
+          1979.51806640625
+        ],
+        [
+          -1979.41552734375,
+          255.0352325439453,
+          3140.44970703125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-96d529fa528fdf423fbf3864090e523b",
+          "mesh_id": -4048656461331304268,
+          "component_cab": "CAB-09d3ae22a984594af280387356e32629",
+          "component_id": 5010023031913728312,
+          "reference_offset": 12,
+          "triangles": 3306
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        3
+      ],
+      "file": "-3_3.npz",
+      "bounds": [
+        [
+          -3121.72021484375,
+          -105.45076751708984,
+          3013.576416015625
+        ],
+        [
+          -1997.9844970703125,
+          488.16162109375,
+          4145.42529296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-34a6774c99dac661a9e36291795718d2",
+          "mesh_id": -499469516398997463,
+          "component_cab": "CAB-301e57d07e1dc52ecc97be8f8e1971a1",
+          "component_id": 6466816200776830753,
+          "reference_offset": 12,
+          "triangles": 11880
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        4
+      ],
+      "file": "-3_4.npz",
+      "bounds": [
+        [
+          -3122.864013671875,
+          -171.4642333984375,
+          4020.021240234375
+        ],
+        [
+          -1997.970703125,
+          387.2603759765625,
+          5169.3544921875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2644ba7e94565f06cebc774b4813a76d",
+          "mesh_id": 2426765106969080857,
+          "component_cab": "CAB-6fa293a8f0b773c8f9ac1fa23da3c4a8",
+          "component_id": 8285833206243561278,
+          "reference_offset": 12,
+          "triangles": 19304
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        5
+      ],
+      "file": "-3_5.npz",
+      "bounds": [
+        [
+          -3121.237060546875,
+          -62.7857666015625,
+          5059.42431640625
+        ],
+        [
+          -1998.7503662109375,
+          281.19573974609375,
+          6693.04150390625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c6d626c375a1b2254684d14d2cfe4f32",
+          "mesh_id": -3854443521383197232,
+          "component_cab": "CAB-558c00dc6779605ed0ba452b30a2eb39",
+          "component_id": -645036000881410169,
+          "reference_offset": 12,
+          "triangles": 4628
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        6
+      ],
+      "file": "-3_6.npz",
+      "bounds": [
+        [
+          -3072.0,
+          -46.24816131591797,
+          6048.707504272461
+        ],
+        [
+          -2048.0,
+          248.9359893798828,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7a59fa59e9d5b98fcb23a53b93108c08",
+          "mesh_id": -856976731917980851,
+          "component_cab": "CAB-98318149806266cba098c2fac08dc2da",
+          "component_id": -26411954916513592,
+          "reference_offset": 12,
+          "triangles": 640
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        7
+      ],
+      "file": "-3_7.npz",
+      "bounds": [
+        [
+          -3072.0,
+          -195.0,
+          7168.0
+        ],
+        [
+          -2001.526123046875,
+          361.3851013183594,
+          8236.388671875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-737908d0136374e157d6a7d0ae09b8e5",
+          "mesh_id": -7459903485428899408,
+          "component_cab": "CAB-af2eb4d7b732d35d4518c88e5567d14c",
+          "component_id": 7769089045870731775,
+          "reference_offset": 12,
+          "triangles": 8054
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        8
+      ],
+      "file": "-3_8.npz",
+      "bounds": [
+        [
+          -3101.825937271118,
+          -195.0,
+          8149.391250610352
+        ],
+        [
+          -2002.27001953125,
+          377.2934265136719,
+          9250.598754882812
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2ed8c775c1e28403044212d653ad1e3d",
+          "mesh_id": -3129712567754535989,
+          "component_cab": "CAB-582a48fada754f9ef435ca0bfbe56002",
+          "component_id": -8664693281382459657,
+          "reference_offset": 12,
+          "triangles": 11248
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        9
+      ],
+      "file": "-3_9.npz",
+      "bounds": [
+        [
+          -3117.9339141845703,
+          -43.71842575073242,
+          9162.774528503418
+        ],
+        [
+          -2011.2508544921875,
+          675.8829345703125,
+          10271.691528320312
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-afc9470e4896a738875d7dd88dc55121",
+          "mesh_id": -6884870924074356643,
+          "component_cab": "CAB-f159608b655fcf8b4e3d2fe816fa0c5a",
+          "component_id": -3430690848672864631,
+          "reference_offset": 12,
+          "triangles": 12003
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        10
+      ],
+      "file": "-3_10.npz",
+      "bounds": [
+        [
+          -3136.6971893310547,
+          111.82140350341797,
+          10203.284255981445
+        ],
+        [
+          -2048.0,
+          753.3720092773438,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2d8c2ded1a584e83cf731986fc8a7afd",
+          "mesh_id": 8628952760863523815,
+          "component_cab": "CAB-ec2a312b71c0700154e0cb93d69404ea",
+          "component_id": -8527678204322929083,
+          "reference_offset": 12,
+          "triangles": 5240
+        }
+      ]
+    },
+    {
+      "tile": [
+        -3,
+        11
+      ],
+      "file": "-3_11.npz",
+      "bounds": [
+        [
+          -3072.0,
+          -50.0,
+          11264.0
+        ],
+        [
+          -2048.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-3_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-874bd749eb14d062df6fb91d0441536c",
+          "mesh_id": -2811780090694624344,
+          "component_cab": "CAB-c3ca75c57d0f04a6d9b91bb00927dce0",
+          "component_id": 201323824771967739,
+          "reference_offset": 12,
+          "triangles": 1771
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        -5
+      ],
+      "file": "-2_-5.npz",
+      "bounds": [
+        [
+          -2097.09375,
+          90.06912231445312,
+          -5169.0
+        ],
+        [
+          -975.0,
+          233.48927307128906,
+          -4046.9765625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7b592d9d663417519d4208cc9d3031df",
+          "mesh_id": -8619482358186444428,
+          "component_cab": "CAB-6beabf260995aa969808d1e0e07456fe",
+          "component_id": 6558514648523005873,
+          "reference_offset": 12,
+          "triangles": 1069
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        -4
+      ],
+      "file": "-2_-4.npz",
+      "bounds": [
+        [
+          -2099.966064453125,
+          -99.15541076660156,
+          -4147.45947265625
+        ],
+        [
+          -972.7000732421875,
+          200.8181610107422,
+          -3835.28271484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e52036d1b0b54c3291b35c46d0909fc0",
+          "mesh_id": -8775444261914693159,
+          "component_cab": "CAB-ca45bbb96aab71ec574890aeb7c8afb7",
+          "component_id": -1712839970519247094,
+          "reference_offset": 12,
+          "triangles": 922
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        -3
+      ],
+      "file": "-2_-3.npz",
+      "bounds": [
+        [
+          -2099.199951171875,
+          -101.29999542236328,
+          -3123.199951171875
+        ],
+        [
+          -972.7999877929688,
+          -0.2999999523162842,
+          -1996.7999267578125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d1b38651d465f9ae17b0cd4f4daaf24d",
+          "mesh_id": 6094410243854960827,
+          "component_cab": "CAB-61a10dd8b0de0793390bd6a62924bbb1",
+          "component_id": -9119677309821146613,
+          "reference_offset": 12,
+          "triangles": 10
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        -1
+      ],
+      "file": "-2_-1.npz",
+      "bounds": [
+        [
+          -2099.1982421875,
+          -101.29999542236328,
+          -1075.199951171875
+        ],
+        [
+          -969.4948120117188,
+          1.2463831901550293,
+          51.212703704833984
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-503dfeed454aedad3497a064ede2a4db",
+          "mesh_id": -9130972452636156589,
+          "component_cab": "CAB-d32f3e346387db4ae5bbc96c0a312a1c",
+          "component_id": -649106410394415225,
+          "reference_offset": 12,
+          "triangles": 13
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        0
+      ],
+      "file": "-2_0.npz",
+      "bounds": [
+        [
+          -2292.740478515625,
+          -25.96673583984375,
+          -49.0
+        ],
+        [
+          -923.7032470703125,
+          347.86871337890625,
+          1265.384521484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ac5647a74898e46b32b1e9096def8c1a",
+          "mesh_id": -2113016071044173556,
+          "component_cab": "CAB-095d40408576fdcc3d0422f869a64cc4",
+          "component_id": -3791947096213506422,
+          "reference_offset": 12,
+          "triangles": 2789
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        1
+      ],
+      "file": "-2_1.npz",
+      "bounds": [
+        [
+          -2102.93359375,
+          -109.84375,
+          969.4691772460938
+        ],
+        [
+          -969.1326293945312,
+          440.777099609375,
+          2111.25146484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fc3ec1b118b5dec4056870e7bdf389f0",
+          "mesh_id": 5875208353118729455,
+          "component_cab": "CAB-2be7f67cb157567675b786c2cd18b00b",
+          "component_id": 5281542373672016948,
+          "reference_offset": 12,
+          "triangles": 8727
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        2
+      ],
+      "file": "-2_2.npz",
+      "bounds": [
+        [
+          -2097.28857421875,
+          -69.27205657958984,
+          1983.6033935546875
+        ],
+        [
+          -973.9557495117188,
+          528.0377807617188,
+          3121.58251953125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6cc939726bb79b3612676310ea7d2822",
+          "mesh_id": 4884262033608785686,
+          "component_cab": "CAB-b4a0baaa4d3f602124c5f0d10852f2ce",
+          "component_id": 4968189665256461248,
+          "reference_offset": 12,
+          "triangles": 10895
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        3
+      ],
+      "file": "-2_3.npz",
+      "bounds": [
+        [
+          -2124.9228515625,
+          -76.29179382324219,
+          3009.676513671875
+        ],
+        [
+          -974.462158203125,
+          507.4831237792969,
+          4145.673828125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-cad2b04adde8153152f140f8f4d4c56a",
+          "mesh_id": 4123555333929843128,
+          "component_cab": "CAB-321d87d1c6c9cc1bdb1f8c63347d840a",
+          "component_id": -5463132128846687772,
+          "reference_offset": 12,
+          "triangles": 13468
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        4
+      ],
+      "file": "-2_4.npz",
+      "bounds": [
+        [
+          -2095.09130859375,
+          -148.30430603027344,
+          4049.763916015625
+        ],
+        [
+          -975.1153564453125,
+          434.5914001464844,
+          5163.873046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1fa4dd61127a279cd645b89356f64a22",
+          "mesh_id": -334708501880671104,
+          "component_cab": "CAB-d8180ec7077a80eebd246057ddc54cd6",
+          "component_id": 4653921401120772020,
+          "reference_offset": 12,
+          "triangles": 13444
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        5
+      ],
+      "file": "-2_5.npz",
+      "bounds": [
+        [
+          -2155.46533203125,
+          -100.0,
+          5063.06494140625
+        ],
+        [
+          -953.6793823242188,
+          224.83485412597656,
+          6144.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b1192bb2375557b33e68a2329fa38308",
+          "mesh_id": 1888077689169294555,
+          "component_cab": "CAB-fec807bf5d45862c0dd5bfbc6cc7fd71",
+          "component_id": 7791706478745148292,
+          "reference_offset": 12,
+          "triangles": 15718
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        6
+      ],
+      "file": "-2_6.npz",
+      "bounds": [
+        [
+          -2168.014404296875,
+          72.2886962890625,
+          6060.091781616211
+        ],
+        [
+          -953.444580078125,
+          388.2486267089844,
+          7233.43212890625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-5be93f9bfe957c083722916c925916df",
+          "mesh_id": 179120691056895718,
+          "component_cab": "CAB-5e1d731c7b686644703e9f04894760dc",
+          "component_id": 4235829163668596853,
+          "reference_offset": 12,
+          "triangles": 5516
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        7
+      ],
+      "file": "-2_7.npz",
+      "bounds": [
+        [
+          -2103.7062492370605,
+          -195.275634765625,
+          7123.39750289917
+        ],
+        [
+          -954.45849609375,
+          365.6146545410156,
+          8244.141235351562
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ac1d2995a457cbbe4dd83eefdcef443a",
+          "mesh_id": -6276975721578866423,
+          "component_cab": "CAB-2fd3331b05862b6d32ad03ac761a030f",
+          "component_id": -3944930036435428390,
+          "reference_offset": 12,
+          "triangles": 10339
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        8
+      ],
+      "file": "-2_8.npz",
+      "bounds": [
+        [
+          -2103.739528656006,
+          -763.7799682617188,
+          8139.805000305176
+        ],
+        [
+          -967.7811279296875,
+          345.8521728515625,
+          9257.834350585938
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6827180842e2e2228b8388ef05c8b0be",
+          "mesh_id": 190805455477585523,
+          "component_cab": "CAB-20006456d9665e8c9ca0092e2015c18d",
+          "component_id": -5000656597328857313,
+          "reference_offset": 12,
+          "triangles": 10487
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        9
+      ],
+      "file": "-2_9.npz",
+      "bounds": [
+        [
+          -2104.639186859131,
+          -57.37356948852539,
+          9157.946491241455
+        ],
+        [
+          -1005.288818359375,
+          376.3923645019531,
+          10240.2099609375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3aa8d630a489379d17a523e9ea479305",
+          "mesh_id": 2522010821075107546,
+          "component_cab": "CAB-ec191b8f08004612bce0114f678134d0",
+          "component_id": -8714167653864294878,
+          "reference_offset": 12,
+          "triangles": 11757
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        11
+      ],
+      "file": "-2_11.npz",
+      "bounds": [
+        [
+          -2048.000000476837,
+          -4.76837158203125e-07,
+          11263.999999523163
+        ],
+        [
+          -1024.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ee4ec4589ba79a7c5c1739ab4f51ddce",
+          "mesh_id": -7980506864989061038,
+          "component_cab": "CAB-98276f556d017b1f9d9fbcb68a9a3d45",
+          "component_id": 3916542596290177164,
+          "reference_offset": 12,
+          "triangles": 1706
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        12
+      ],
+      "file": "-2_12.npz",
+      "bounds": [
+        [
+          -2048.0000002384186,
+          -4.76837158203125e-07,
+          12287.999999523163
+        ],
+        [
+          -1024.0,
+          200.0,
+          13312.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_12_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7c6cde8f8c3e9d73add3457c8b4374a4",
+          "mesh_id": -5595999150288874105,
+          "component_cab": "CAB-f296e8b15fe3bade21f59f6c4d5d2c92",
+          "component_id": 5798999866267163357,
+          "reference_offset": 12,
+          "triangles": 832
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        13
+      ],
+      "file": "-2_13.npz",
+      "bounds": [
+        [
+          -2048.0000002384186,
+          -4.76837158203125e-07,
+          13311.999999523163
+        ],
+        [
+          -1024.0,
+          200.0,
+          14336.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_13_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1ff2da2da46b3deffea93e1e8e387f56",
+          "mesh_id": 6592133401876321488,
+          "component_cab": "CAB-338b886d59a750a1b654ec0a2c26489f",
+          "component_id": 8973562855792021996,
+          "reference_offset": 12,
+          "triangles": 1070
+        }
+      ]
+    },
+    {
+      "tile": [
+        -2,
+        14
+      ],
+      "file": "-2_14.npz",
+      "bounds": [
+        [
+          -2048.0,
+          200.0,
+          14336.0
+        ],
+        [
+          -1024.0,
+          200.0,
+          15360.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-2_14_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-bf7e64b6271225079033c07f45b58e5f",
+          "mesh_id": -3396194591779059828,
+          "component_cab": "CAB-223452bc36ad3cb1b3aa8713596f681a",
+          "component_id": 5776382976715373956,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        -2
+      ],
+      "file": "-1_-2.npz",
+      "bounds": [
+        [
+          -1075.526611328125,
+          -99.98734283447266,
+          -2096.093994140625
+        ],
+        [
+          54.1549072265625,
+          269.08245849609375,
+          -972.0104370117188
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-cd352b69a3dd987ceb27bb330147d7c6",
+          "mesh_id": 5274530103056445872,
+          "component_cab": "CAB-9421c9a1ecea364038ea9741ff7844d4",
+          "component_id": 2408520834955016532,
+          "reference_offset": 12,
+          "triangles": 1375
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "file": "-1_-1.npz",
+      "bounds": [
+        [
+          -1074.0,
+          48.000267028808594,
+          -1074.0
+        ],
+        [
+          50.0,
+          323.78399658203125,
+          50.00001525878906
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-977eab6e90bd2552151be5d381dda6f1",
+          "mesh_id": 8564528151304597701,
+          "component_cab": "CAB-e5b4e5ab4ffd0eefad6d2dc4a7a94f0b",
+          "component_id": 1090583621674310043,
+          "reference_offset": 12,
+          "triangles": 10661
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        0
+      ],
+      "file": "-1_0.npz",
+      "bounds": [
+        [
+          -1074.0,
+          53.83218002319336,
+          -49.99999237060547
+        ],
+        [
+          50.0,
+          490.8092346191406,
+          1074.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ba4583b72bc1a45ff9938c1819d4f8d0",
+          "mesh_id": -1612365811783212365,
+          "component_cab": "CAB-4f65aaedffdaa9e96465ae1b8bd4ebff",
+          "component_id": 5335021344642604676,
+          "reference_offset": 12,
+          "triangles": 11057
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        1
+      ],
+      "file": "-1_1.npz",
+      "bounds": [
+        [
+          -1084.0484619140625,
+          -6.972419261932373,
+          951.068359375
+        ],
+        [
+          69.02169036865234,
+          371.4793701171875,
+          2130.0537109375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ee7a8c8119ac218e3baab61d2cded7a8",
+          "mesh_id": 8323755275114032189,
+          "component_cab": "CAB-46b4db2a07e00a0dee57ad4eb705b2a6",
+          "component_id": 1493906076098477092,
+          "reference_offset": 12,
+          "triangles": 6008
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        2
+      ],
+      "file": "-1_2.npz",
+      "bounds": [
+        [
+          -1073.231201171875,
+          -47.243045806884766,
+          1977.970947265625
+        ],
+        [
+          49.75634765625,
+          403.4559020996094,
+          3121.64306640625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-328f6da614100ac67115978753217f86",
+          "mesh_id": 3309188940594545604,
+          "component_cab": "CAB-dc4fed7c6a3b7f0efbe072c63f8e050d",
+          "component_id": -8536541269338526637,
+          "reference_offset": 12,
+          "triangles": 10894
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        3
+      ],
+      "file": "-1_3.npz",
+      "bounds": [
+        [
+          -1073.8505859375,
+          -63.37138366699219,
+          3022.667236328125
+        ],
+        [
+          79.95391082763672,
+          497.65179443359375,
+          4147.986328125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9f7941788dfda89a1acb0eeaee5e92ee",
+          "mesh_id": -3587567150734201845,
+          "component_cab": "CAB-ccd3f86da526455a537132bac4679c14",
+          "component_id": -6888866616273357092,
+          "reference_offset": 12,
+          "triangles": 10365
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        4
+      ],
+      "file": "-1_4.npz",
+      "bounds": [
+        [
+          -1082.1923828125,
+          -111.96192169189453,
+          4046.030517578125
+        ],
+        [
+          48.10885238647461,
+          382.7319030761719,
+          5181.80029296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2346eebd3e3121acde9532cf8a90ee75",
+          "mesh_id": -3016592469089800239,
+          "component_cab": "CAB-72a5ffdfe61f8ea2981ba2d0761e6c49",
+          "component_id": 3563240682282312908,
+          "reference_offset": 12,
+          "triangles": 13347
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        5
+      ],
+      "file": "-1_5.npz",
+      "bounds": [
+        [
+          -1209.830322265625,
+          -282.2073059082031,
+          5067.7822265625
+        ],
+        [
+          52.9693489074707,
+          329.9973449707031,
+          6170.98681640625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9e6f46fe85588877657ba41f5161d1d8",
+          "mesh_id": 99471048742652604,
+          "component_cab": "CAB-573248f71d99910a814658c3b4cdf05e",
+          "component_id": -1301729951725978894,
+          "reference_offset": 12,
+          "triangles": 12175
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        6
+      ],
+      "file": "-1_6.npz",
+      "bounds": [
+        [
+          -1056.4499206542969,
+          -86.04425811767578,
+          6114.361249923706
+        ],
+        [
+          22.7457275390625,
+          279.32342529296875,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-935180fd3e26e36200d79472b00cb991",
+          "mesh_id": -4873037736352422856,
+          "component_cab": "CAB-0e14edacee33863e5f9176a61d5ce7cb",
+          "component_id": -425884371298904812,
+          "reference_offset": 12,
+          "triangles": 2248
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        7
+      ],
+      "file": "-1_7.npz",
+      "bounds": [
+        [
+          -1082.26655960083,
+          -30.439178466796875,
+          7168.0
+        ],
+        [
+          0.0,
+          347.46099853515625,
+          8223.451171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0bdb83d35ebfc698449a72f7a50b9f21",
+          "mesh_id": -5919543368779061552,
+          "component_cab": "CAB-bf9f457156e31491cb7bfbfac742db4d",
+          "component_id": 7747423620429216166,
+          "reference_offset": 12,
+          "triangles": 1836
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        8
+      ],
+      "file": "-1_8.npz",
+      "bounds": [
+        [
+          -1077.4959449768066,
+          -22.872987747192383,
+          8152.111595153809
+        ],
+        [
+          0.0,
+          309.86761474609375,
+          9229.871826171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b4c20f5ca6eb4c831b8298e1e7c24257",
+          "mesh_id": -8623315992047123892,
+          "component_cab": "CAB-61e6c4c464127377bdc9859d144607d1",
+          "component_id": 8333420463009631695,
+          "reference_offset": 12,
+          "triangles": 4270
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        9
+      ],
+      "file": "-1_9.npz",
+      "bounds": [
+        [
+          -1052.582504272461,
+          -57.26999282836914,
+          9202.68869304657
+        ],
+        [
+          27.93212890625,
+          627.637939453125,
+          10268.418212890625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3b9620dc13398585a4858b35652730a3",
+          "mesh_id": -6960978214016476845,
+          "component_cab": "CAB-b848cac1671aba582297b4134e79c5bc",
+          "component_id": 1732677992967347058,
+          "reference_offset": 12,
+          "triangles": 8447
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        10
+      ],
+      "file": "-1_10.npz",
+      "bounds": [
+        [
+          -1024.0,
+          8.50583553314209,
+          10207.107734680176
+        ],
+        [
+          16.5946044921875,
+          400.8414306640625,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-aecb0060f36813006c05b6c544b520ec",
+          "mesh_id": 2284826952543273531,
+          "component_cab": "CAB-fb0691d9a6b0ec1146a17db3a9f509dc",
+          "component_id": 5726000064399140408,
+          "reference_offset": 12,
+          "triangles": 11947
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        11
+      ],
+      "file": "-1_11.npz",
+      "bounds": [
+        [
+          -1024.0000004768372,
+          -4.76837158203125e-07,
+          11263.999999523163
+        ],
+        [
+          0.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e957a2856f3c4e6c427ee0f579c71a20",
+          "mesh_id": -3662921398057466730,
+          "component_cab": "CAB-4981ecc142a0a92985ffd6a5d3a9ce5d",
+          "component_id": -5386081208256771284,
+          "reference_offset": 12,
+          "triangles": 1418
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        12
+      ],
+      "file": "-1_12.npz",
+      "bounds": [
+        [
+          -1024.0000004768372,
+          -4.76837158203125e-07,
+          12287.999999761581
+        ],
+        [
+          0.0,
+          200.0,
+          13312.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_12_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0bedeabf7670de5501764f2e6562f35d",
+          "mesh_id": -7247594131796359955,
+          "component_cab": "CAB-9d7a5fe494048016beaffe3afaa447f9",
+          "component_id": -7042225698659545272,
+          "reference_offset": 12,
+          "triangles": 1342
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        13
+      ],
+      "file": "-1_13.npz",
+      "bounds": [
+        [
+          -1024.0,
+          -5.373626708984375,
+          13311.999988076452
+        ],
+        [
+          18.5396728515625,
+          273.8326721191406,
+          14336.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_13_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-da22a264331f5ac4c3c8cc6e4ac20e02",
+          "mesh_id": 1210726293150122763,
+          "component_cab": "CAB-5bfaad9cd1d748276c9701776202ece7",
+          "component_id": -8016110676661882008,
+          "reference_offset": 12,
+          "triangles": 4161
+        }
+      ]
+    },
+    {
+      "tile": [
+        -1,
+        14
+      ],
+      "file": "-1_14.npz",
+      "bounds": [
+        [
+          -1024.5055404901505,
+          1.994793176651001,
+          14335.149081587791
+        ],
+        [
+          0.5296630859375,
+          200.0,
+          15360.374755859375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_-1_14_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2bb6448481c31dad81e4244d5ebab52e",
+          "mesh_id": -3423044678755027906,
+          "component_cab": "CAB-2b467b22c8f8e6ad587dee2d4c176435",
+          "component_id": 8847735842661038977,
+          "reference_offset": 12,
+          "triangles": 1984
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        -2
+      ],
+      "file": "0_-2.npz",
+      "bounds": [
+        [
+          -51.921443939208984,
+          15.482640266418457,
+          -2099.27392578125
+        ],
+        [
+          1076.2109375,
+          456.589599609375,
+          -971.7998046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-30fd467bd1630b3ab74988a2f5634ab4",
+          "mesh_id": 4542885337556720814,
+          "component_cab": "CAB-4eba4c28763f76221f3e4483651e9af0",
+          "component_id": 1975020962200996779,
+          "reference_offset": 12,
+          "triangles": 3994
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        -1
+      ],
+      "file": "0_-1.npz",
+      "bounds": [
+        [
+          -51.24920654296875,
+          53.15617370605469,
+          -1075.2396240234375
+        ],
+        [
+          1075.37109375,
+          639.0405883789062,
+          51.248172760009766
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6458b48b29cd847bb116bab3b22a6e22",
+          "mesh_id": 8713276006987774608,
+          "component_cab": "CAB-e66dd191ff6834946c1ed14543cee440",
+          "component_id": -7600484950402806836,
+          "reference_offset": 12,
+          "triangles": 10888
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        0
+      ],
+      "file": "0_0.npz",
+      "bounds": [
+        [
+          -51.2158203125,
+          89.20502471923828,
+          -51.39269256591797
+        ],
+        [
+          1075.36572265625,
+          315.2141418457031,
+          1075.313720703125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8ee5daf99c02da7e6af6eace7f6efac6",
+          "mesh_id": 7222805591314781332,
+          "component_cab": "CAB-79da1c9c5c3dc984e881884544e0d0c1",
+          "component_id": -4970042045808841361,
+          "reference_offset": 12,
+          "triangles": 8475
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        1
+      ],
+      "file": "0_1.npz",
+      "bounds": [
+        [
+          -31.438495635986328,
+          -7.12646484375,
+          990.1548461914062
+        ],
+        [
+          1079.8585205078125,
+          543.6359252929688,
+          2093.7611083984375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fb1aa0eb986f00549b8f882332d105cf",
+          "mesh_id": 1558564030902877358,
+          "component_cab": "CAB-99fff6f395f40a8079ce5cb8598dd19c",
+          "component_id": -3163509813645245853,
+          "reference_offset": 12,
+          "triangles": 9434
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        2
+      ],
+      "file": "0_2.npz",
+      "bounds": [
+        [
+          -61.92647171020508,
+          -46.77522277832031,
+          1996.6428146362305
+        ],
+        [
+          1052.0650634765625,
+          458.2257995605469,
+          3094.76220703125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0b873c3201f4dbf7b6efc9384f444b85",
+          "mesh_id": 3725325549370808138,
+          "component_cab": "CAB-637e20e073830a726ee1693002da3765",
+          "component_id": -2646304003357436828,
+          "reference_offset": 12,
+          "triangles": 9337
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        3
+      ],
+      "file": "0_3.npz",
+      "bounds": [
+        [
+          -57.46304702758789,
+          -130.142822265625,
+          3037.9296875
+        ],
+        [
+          1024.0,
+          586.8384399414062,
+          4156.250244140625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-dd5e91f3b35908c9fd793459699e0a87",
+          "mesh_id": -7916677090922676227,
+          "component_cab": "CAB-e33088eccd6fcbce5f4967243363abcc",
+          "component_id": 5386449767072241232,
+          "reference_offset": 12,
+          "triangles": 5927
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        4
+      ],
+      "file": "0_4.npz",
+      "bounds": [
+        [
+          -58.0694580078125,
+          -111.81654357910156,
+          4064.8331260681152
+        ],
+        [
+          1062.6031494140625,
+          410.11553955078125,
+          5194.735595703125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1052f1f8715843d4fe34f1436581a7a2",
+          "mesh_id": 4600016122721821656,
+          "component_cab": "CAB-8d6724e02524b600697c3a25a4c99d54",
+          "component_id": -8960798875066106866,
+          "reference_offset": 12,
+          "triangles": 5850
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        5
+      ],
+      "file": "0_5.npz",
+      "bounds": [
+        [
+          -50.923362731933594,
+          -125.3785629272461,
+          5066.872501373291
+        ],
+        [
+          1090.4154052734375,
+          572.9009399414062,
+          6187.3487548828125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-cfa80aec7c6e4e0ccebc5f4e7acd4ba6",
+          "mesh_id": -5624561119766606544,
+          "component_cab": "CAB-7efb656eb3b38927989c5cf8136beda0",
+          "component_id": 539004778033741742,
+          "reference_offset": 12,
+          "triangles": 10043
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        6
+      ],
+      "file": "0_6.npz",
+      "bounds": [
+        [
+          -27.206464767456055,
+          -13.749550819396973,
+          6095.758750915527
+        ],
+        [
+          1077.8883056640625,
+          507.4446716308594,
+          7211.3956298828125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-78eb32db558dc838ffe0a331d1728d87",
+          "mesh_id": -654944760960698747,
+          "component_cab": "CAB-a67e65763ca20f5e4502774cfcfdbcf4",
+          "component_id": -4153307113323471502,
+          "reference_offset": 12,
+          "triangles": 9848
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        7
+      ],
+      "file": "0_7.npz",
+      "bounds": [
+        [
+          0.0,
+          -194.83889770507812,
+          7121.802501678467
+        ],
+        [
+          1095.48193359375,
+          329.3254699707031,
+          8192.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e28b6233498583fb8257983e64a76a6a",
+          "mesh_id": 9020485959675362522,
+          "component_cab": "CAB-d22479cfb84187ef18c161b4978088ed",
+          "component_id": -7917779294313465259,
+          "reference_offset": 12,
+          "triangles": 1981
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        8
+      ],
+      "file": "0_8.npz",
+      "bounds": [
+        [
+          0.0,
+          200.0,
+          8192.0
+        ],
+        [
+          1024.0,
+          200.0,
+          9216.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c05253b85f91012e26c8d379bd6738d2",
+          "mesh_id": 8982566350308176811,
+          "component_cab": "CAB-94ab86c9bf33e0df6dfddcab495a7cb2",
+          "component_id": 8140544872372658058,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        9
+      ],
+      "file": "0_9.npz",
+      "bounds": [
+        [
+          -44.90835952758789,
+          -2.9999992847442627,
+          9216.0
+        ],
+        [
+          1024.0,
+          368.39459228515625,
+          10242.748046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-75a60820de8e639fb03f8f6a3060ec91",
+          "mesh_id": -5042570689678462049,
+          "component_cab": "CAB-d3ff1d3c3954c0222bc4c1eb9c98b328",
+          "component_id": -8066788746899246554,
+          "reference_offset": 12,
+          "triangles": 11423
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        11
+      ],
+      "file": "0_11.npz",
+      "bounds": [
+        [
+          -4.76837158203125e-07,
+          -4.76837158203125e-07,
+          11263.999999523163
+        ],
+        [
+          1024.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4433dd2a1d1823f2edfadf5f23e228ee",
+          "mesh_id": 2924037405284032923,
+          "component_cab": "CAB-fad2f892e0f4c3543f6719aded4f8c97",
+          "component_id": -3558779020139121838,
+          "reference_offset": 12,
+          "triangles": 1504
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        12
+      ],
+      "file": "0_12.npz",
+      "bounds": [
+        [
+          -4.76837158203125e-07,
+          -4.76837158203125e-07,
+          12287.999999761581
+        ],
+        [
+          1024.0,
+          200.0,
+          13312.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_12_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-18f5ab7851078b45259f1a98e609a74c",
+          "mesh_id": -5871633238391527520,
+          "component_cab": "CAB-90e7828db89ad3436e2e296f11248514",
+          "component_id": 3093790384904417378,
+          "reference_offset": 12,
+          "triangles": 1494
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        13
+      ],
+      "file": "0_13.npz",
+      "bounds": [
+        [
+          -43.82959747314453,
+          -8.495287895202637,
+          13311.999999999965
+        ],
+        [
+          1024.1900634765625,
+          317.2225341796875,
+          14357.332153320312
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_13_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6f27d735571eeba4b45d7fda951ddefe",
+          "mesh_id": 8432439001763091797,
+          "component_cab": "CAB-f4d784fa577cbff61cd5ee26b371c80a",
+          "component_id": -4826626522096523046,
+          "reference_offset": 12,
+          "triangles": 8530
+        }
+      ]
+    },
+    {
+      "tile": [
+        0,
+        14
+      ],
+      "file": "0_14.npz",
+      "bounds": [
+        [
+          0.0,
+          -4.046478271484375,
+          14316.977886199951
+        ],
+        [
+          1036.220458984375,
+          299.08233642578125,
+          15360.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_0_14_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2b8d0abe8c61c890396b5e4f8a32aaf9",
+          "mesh_id": -1898417997232723699,
+          "component_cab": "CAB-bdc8dc412f5cd409083289d3cdf90c77",
+          "component_id": 8148160543388039354,
+          "reference_offset": 12,
+          "triangles": 7253
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        -3
+      ],
+      "file": "1_-3.npz",
+      "bounds": [
+        [
+          1028.32470703125,
+          33.5625,
+          -3067.862548828125
+        ],
+        [
+          2043.3685302734375,
+          350.76715087890625,
+          -2008.9442138671875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e657cf2f14ef6ae05e9d2f98d1624e63",
+          "mesh_id": -2531010095939275405,
+          "component_cab": "CAB-cfdbc082a36157ccfffcac7c5139a8b2",
+          "component_id": -1608844203372202597,
+          "reference_offset": 12,
+          "triangles": 3502
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        -2
+      ],
+      "file": "1_-2.npz",
+      "bounds": [
+        [
+          971.7936401367188,
+          39.37748718261719,
+          -2099.23486328125
+        ],
+        [
+          2099.29931640625,
+          411.5362548828125,
+          -971.2192993164062
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-dfd64d1faadfa346028c05c8dd64faa2",
+          "mesh_id": -2660429163348253675,
+          "component_cab": "CAB-600f1e02bac968efaf990f8a7313064e",
+          "component_id": -3101290750613727508,
+          "reference_offset": 12,
+          "triangles": 7037
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        -1
+      ],
+      "file": "1_-1.npz",
+      "bounds": [
+        [
+          886.851318359375,
+          88.33566284179688,
+          -1075.184814453125
+        ],
+        [
+          2099.38232421875,
+          617.1218872070312,
+          51.472171783447266
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2657daa879d7f2c95b1b531816e5066a",
+          "mesh_id": -312460083179784080,
+          "component_cab": "CAB-17cbe99deba215d82546448a60a5c2ea",
+          "component_id": -4877117380928865077,
+          "reference_offset": 12,
+          "triangles": 13508
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "file": "1_0.npz",
+      "bounds": [
+        [
+          970.8110961914062,
+          82.40863037109375,
+          -51.51658630371094
+        ],
+        [
+          2099.508056640625,
+          421.1764221191406,
+          1076.1934814453125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3de3e1fefef4206b850f2e2612e18c63",
+          "mesh_id": -5488762824458564863,
+          "component_cab": "CAB-85611d7c07a03f5bea65bf24be2e3b84",
+          "component_id": -8830389548577100093,
+          "reference_offset": 12,
+          "triangles": 10244
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        1
+      ],
+      "file": "1_1.npz",
+      "bounds": [
+        [
+          991.0309371948242,
+          -18.24183464050293,
+          1010.7375783920288
+        ],
+        [
+          2099.82470703125,
+          449.632568359375,
+          2093.486572265625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-41cb38ef6f0adf5caa9f51b4b923ccef",
+          "mesh_id": 3973187330509986916,
+          "component_cab": "CAB-28488936641ea140382b724efc5dc8cf",
+          "component_id": 4274464688896370192,
+          "reference_offset": 12,
+          "triangles": 10687
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "file": "1_2.npz",
+      "bounds": [
+        [
+          988.958984375,
+          -51.0,
+          1999.368595123291
+        ],
+        [
+          2092.3331298828125,
+          559.720703125,
+          3072.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c32b92fb5dff503f08795e9898f27fd7",
+          "mesh_id": 5412597962661919645,
+          "component_cab": "CAB-1fa0dba6db6bf441f5bcf9ab6a259d7b",
+          "component_id": -1053088343224317445,
+          "reference_offset": 12,
+          "triangles": 8143
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        3
+      ],
+      "file": "1_3.npz",
+      "bounds": [
+        [
+          1024.0,
+          56.0,
+          3072.0
+        ],
+        [
+          2048.0,
+          280.0,
+          4096.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ac533315b7cf2000657e38e747b2c9f9",
+          "mesh_id": -283622848134728853,
+          "component_cab": "CAB-443b69c41d69c4b9041176f377f6ee9c",
+          "component_id": 594180344628137647,
+          "reference_offset": 12,
+          "triangles": 12
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        4
+      ],
+      "file": "1_4.npz",
+      "bounds": [
+        [
+          1014.5965623855591,
+          -12.448671340942383,
+          3999.5515670776367
+        ],
+        [
+          2195.4022216796875,
+          520.7664184570312,
+          5145.703369140625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-642e2c1a6bfdeb9ad071a4019a2ab864",
+          "mesh_id": 1278962909683898545,
+          "component_cab": "CAB-64ad995fccdb39d4f62001459be86dfb",
+          "component_id": -3800688926919666418,
+          "reference_offset": 12,
+          "triangles": 6564
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        5
+      ],
+      "file": "1_5.npz",
+      "bounds": [
+        [
+          935.3522644042969,
+          -184.537353515625,
+          5078.855312347412
+        ],
+        [
+          2134.4326171875,
+          682.7520751953125,
+          6246.592529296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-948bd312839ac73eb9cf3c3a97a5bf6b",
+          "mesh_id": -5157871573415463402,
+          "component_cab": "CAB-d90a7064098deaf6e83715dbd8c1e2a1",
+          "component_id": 864787477082565083,
+          "reference_offset": 12,
+          "triangles": 8452
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        6
+      ],
+      "file": "1_6.npz",
+      "bounds": [
+        [
+          956.8807830810547,
+          -100.0,
+          6052.488128662109
+        ],
+        [
+          2152.416748046875,
+          558.2670288085938,
+          7169.248779296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-273e5fb01e8736e267915fb1203dbe5b",
+          "mesh_id": 7682267350490311400,
+          "component_cab": "CAB-01521d56d2736ab2b127ece3dc8e223c",
+          "component_id": 1182604995980420021,
+          "reference_offset": 12,
+          "triangles": 6030
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        7
+      ],
+      "file": "1_7.npz",
+      "bounds": [
+        [
+          1023.9120483398438,
+          -8.000633239746094,
+          7168.0
+        ],
+        [
+          2048.0,
+          200.0,
+          8192.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-14123b886caa83e1f3fdbcfe035e32ac",
+          "mesh_id": 7888580910478536745,
+          "component_cab": "CAB-7651b7e1a7a505757cba72164489e834",
+          "component_id": 518426484811767629,
+          "reference_offset": 12,
+          "triangles": 288
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        8
+      ],
+      "file": "1_8.npz",
+      "bounds": [
+        [
+          1024.0,
+          91.48808288574219,
+          8192.0
+        ],
+        [
+          2067.217041015625,
+          279.7307434082031,
+          9243.134155273438
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2a3bb5b0de6b35e3ff2d1d3d936e4cbb",
+          "mesh_id": 2120127275395367946,
+          "component_cab": "CAB-4038d08842bc278aa35ca65fbd0ab520",
+          "component_id": 974044060278628683,
+          "reference_offset": 12,
+          "triangles": 2635
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        9
+      ],
+      "file": "1_9.npz",
+      "bounds": [
+        [
+          1024.0,
+          80.505615234375,
+          9176.503768920898
+        ],
+        [
+          2077.1640625,
+          307.0318908691406,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4e4b85b9e0d99107ec9c2612b4271c5c",
+          "mesh_id": -4122536039555435707,
+          "component_cab": "CAB-5d4661e3b6b5abbeae63aeac46732791",
+          "component_id": 8328078322726447427,
+          "reference_offset": 12,
+          "triangles": 7384
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        10
+      ],
+      "file": "1_10.npz",
+      "bounds": [
+        [
+          1023.9999999990687,
+          82.1820068359375,
+          10239.999999999069
+        ],
+        [
+          2105.9901123046875,
+          530.9038696289062,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6b1e80d9982ecc38fbb791962c59f3d4",
+          "mesh_id": -7258184913375342864,
+          "component_cab": "CAB-0ae43756c5594ea7049476d385cce691",
+          "component_id": 1255385921478543397,
+          "reference_offset": 12,
+          "triangles": 7988
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        11
+      ],
+      "file": "1_11.npz",
+      "bounds": [
+        [
+          1024.0,
+          0.9363632202148438,
+          11264.0
+        ],
+        [
+          2048.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d19ae485211b6f8df51cceeeae5a16a0",
+          "mesh_id": -7910552194322323562,
+          "component_cab": "CAB-bcd5e75284563a393e5497410a1eed81",
+          "component_id": -2030437244098288681,
+          "reference_offset": 12,
+          "triangles": 892
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        13
+      ],
+      "file": "1_13.npz",
+      "bounds": [
+        [
+          1023.0801006555557,
+          -30.003971099853516,
+          13311.496512651443
+        ],
+        [
+          2048.502197265625,
+          217.3068084716797,
+          14336.571655273438
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_13_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f6b1e6b6b4303cfa64141b912f6747a3",
+          "mesh_id": -7061099824534799918,
+          "component_cab": "CAB-8945058fc33dc5bd69f43947ade1895c",
+          "component_id": -5973578502301204610,
+          "reference_offset": 12,
+          "triangles": 1859
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        14
+      ],
+      "file": "1_14.npz",
+      "bounds": [
+        [
+          1023.031343460083,
+          135.13394165039062,
+          14336.0
+        ],
+        [
+          2048.0,
+          281.89593505859375,
+          15360.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_14_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e5783d197bbfb2b98cb263c437574f14",
+          "mesh_id": -4452759663461263202,
+          "component_cab": "CAB-e3936e5477e0948571d36569753ead6f",
+          "component_id": -2685635892189168414,
+          "reference_offset": 12,
+          "triangles": 3756
+        }
+      ]
+    },
+    {
+      "tile": [
+        1,
+        15
+      ],
+      "file": "1_15.npz",
+      "bounds": [
+        [
+          1024.0,
+          200.0,
+          15360.0
+        ],
+        [
+          2048.0,
+          200.0,
+          16384.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_1_15_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-bf1a57aaf64add8c3ab5ffd454059241",
+          "mesh_id": 152111987463209081,
+          "component_cab": "CAB-cc68d26e3ec4d34212fa33ce17009aa1",
+          "component_id": 6864663220455001805,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        -4
+      ],
+      "file": "2_-4.npz",
+      "bounds": [
+        [
+          2048.0,
+          149.9597930908203,
+          -4096.0
+        ],
+        [
+          3072.0,
+          160.49917602539062,
+          -3072.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-dd135083963d13c44baf4d71bd537611",
+          "mesh_id": -3407139619046306887,
+          "component_cab": "CAB-cd7f6eaadeaf1a100ae3f6a1ec118e5f",
+          "component_id": -8067799511335424163,
+          "reference_offset": 12,
+          "triangles": 63
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        -3
+      ],
+      "file": "2_-3.npz",
+      "bounds": [
+        [
+          2039.9965209960938,
+          102.7155532836914,
+          -3073.8264770507812
+        ],
+        [
+          3082.19140625,
+          204.01251220703125,
+          -2045.8094482421875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ad6f2e39a6c7cb5ce5116c1d451ae79b",
+          "mesh_id": -8242053727201065663,
+          "component_cab": "CAB-141127509e0da81d78c7be9d56f95e51",
+          "component_id": 1688602764979419245,
+          "reference_offset": 12,
+          "triangles": 2739
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        -2
+      ],
+      "file": "2_-2.npz",
+      "bounds": [
+        [
+          2029.171085357666,
+          57.16535949707031,
+          -2050.764434814453
+        ],
+        [
+          3095.187255859375,
+          383.4481506347656,
+          -1000.697021484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-257b5fe120d348f26e2d79655ab15aab",
+          "mesh_id": 3527149970840629421,
+          "component_cab": "CAB-180520c3b5480d9d5c71a1d4270ad14f",
+          "component_id": 814173896428351014,
+          "reference_offset": 12,
+          "triangles": 10413
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        -1
+      ],
+      "file": "2_-1.npz",
+      "bounds": [
+        [
+          2022.058843612671,
+          141.28184509277344,
+          -1050.370599746704
+        ],
+        [
+          3093.7352294921875,
+          323.4052734375,
+          30.1512451171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6529ebe6dac142d19bad2b64fb5a450a",
+          "mesh_id": -190858157877442271,
+          "component_cab": "CAB-1c0a003a3a2a077af56a6e5e2b68fa6c",
+          "component_id": -3091614271233153050,
+          "reference_offset": 12,
+          "triangles": 11949
+        },
+        {
+          "name": "Area_Mengde_City_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fdb1dd07737b77cda79714d3dc53cddb",
+          "mesh_id": -1573354422609120879,
+          "component_cab": "CAB-9ebf6eac4407bb79b5a8b293583366c2",
+          "component_id": -7783508018702613901,
+          "reference_offset": 12,
+          "triangles": 10277
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        0
+      ],
+      "file": "2_0.npz",
+      "bounds": [
+        [
+          2016.683126449585,
+          -18.242422103881836,
+          -24.315433502197266
+        ],
+        [
+          3100.564697265625,
+          365.7186279296875,
+          1218.0218505859375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fab876c602a32d94732327d885ca5ac9",
+          "mesh_id": -1453928190647338953,
+          "component_cab": "CAB-72509de8d9c69492eb90a938e319ebf5",
+          "component_id": 820644629257501029,
+          "reference_offset": 12,
+          "triangles": 8584
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "file": "2_1.npz",
+      "bounds": [
+        [
+          2002.3834381103516,
+          -18.24183464050293,
+          1024.0
+        ],
+        [
+          3144.8487548828125,
+          512.0243530273438,
+          2095.4158935546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-180dedfd7d2558d45850bce193ec99c8",
+          "mesh_id": 8605929594257616590,
+          "component_cab": "CAB-35b1c6c2402ea43e5e678a19d97015b1",
+          "component_id": 8334846620026439724,
+          "reference_offset": 12,
+          "triangles": 9040
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "file": "2_2.npz",
+      "bounds": [
+        [
+          1994.0656280517578,
+          35.03220748901367,
+          2005.7529678344727
+        ],
+        [
+          3163.2724609375,
+          590.943359375,
+          3179.021484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-dfcba399a2f1f68a7f5951fba8456696",
+          "mesh_id": -6143149573327768033,
+          "component_cab": "CAB-ea9680b5aa40324b25756daff71912ec",
+          "component_id": 6616815741485246974,
+          "reference_offset": 12,
+          "triangles": 9093
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "file": "2_3.npz",
+      "bounds": [
+        [
+          2048.0,
+          27.03822135925293,
+          3045.1978130340576
+        ],
+        [
+          3111.46875,
+          607.4336547851562,
+          4147.345947265625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b0995eded57159382e1e708d5c611554",
+          "mesh_id": 3894499950307447583,
+          "component_cab": "CAB-8a7c5d071427ea3365c6b12766fec059",
+          "component_id": 4340313774768704977,
+          "reference_offset": 12,
+          "triangles": 10148
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        4
+      ],
+      "file": "2_4.npz",
+      "bounds": [
+        [
+          2011.0325012207031,
+          -310.0,
+          4020.8353118896484
+        ],
+        [
+          3105.785888671875,
+          697.5787353515625,
+          5160.1556396484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4672418a6b1a535279dfb4c8ff9600ad",
+          "mesh_id": 441195674021032407,
+          "component_cab": "CAB-3e6ae0282ddedfbdb96963560eecb1e1",
+          "component_id": 199466123765545802,
+          "reference_offset": 12,
+          "triangles": 10225
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        5
+      ],
+      "file": "2_5.npz",
+      "bounds": [
+        [
+          1900.095947265625,
+          -179.69338989257812,
+          5067.714687347412
+        ],
+        [
+          3137.865234375,
+          592.765625,
+          6144.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-105fbe2bf88f0aed2e22a55592934229",
+          "mesh_id": 2564767991247072557,
+          "component_cab": "CAB-afb5e504c04b45c147b0180228a2bc85",
+          "component_id": -2307793872821860283,
+          "reference_offset": 12,
+          "triangles": 4701
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        6
+      ],
+      "file": "2_6.npz",
+      "bounds": [
+        [
+          1917.6565704345703,
+          -390.0001525878906,
+          6043.941253662109
+        ],
+        [
+          3140.640869140625,
+          440.0009765625,
+          7375.2930908203125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9717447eb190a19c519feaed2310c130",
+          "mesh_id": -7686652765254082497,
+          "component_cab": "CAB-09da9a77e173dd2f46031d399af5c285",
+          "component_id": 6249358041082488785,
+          "reference_offset": 12,
+          "triangles": 1963
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        8
+      ],
+      "file": "2_8.npz",
+      "bounds": [
+        [
+          2039.3330211639404,
+          157.24807739257812,
+          8191.999999999534
+        ],
+        [
+          3072.0,
+          467.50341796875,
+          9277.353271484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7297416479d614c18dd1e4e47d1ad71f",
+          "mesh_id": 5466394434562904256,
+          "component_cab": "CAB-864c6dd2ae469a4322d02f5a69713a5e",
+          "component_id": 6347981867890006887,
+          "reference_offset": 12,
+          "triangles": 7388
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        9
+      ],
+      "file": "2_9.npz",
+      "bounds": [
+        [
+          1988.5473403930664,
+          158.6131591796875,
+          9147.501983642578
+        ],
+        [
+          3087.044677734375,
+          424.2049560546875,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d481ea24575b0f9dbea4c11984fd752a",
+          "mesh_id": 9133854415234649291,
+          "component_cab": "CAB-5f6bb15666786a5bb898f621f2c08aa3",
+          "component_id": -7323503546674218463,
+          "reference_offset": 12,
+          "triangles": 5210
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        10
+      ],
+      "file": "2_10.npz",
+      "bounds": [
+        [
+          2008.8840942382812,
+          154.04766845703125,
+          10223.778858184814
+        ],
+        [
+          3084.405517578125,
+          530.9315185546875,
+          11270.10693359375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f28c036f1b7491150309dbbc0c640d69",
+          "mesh_id": 675618594649790203,
+          "component_cab": "CAB-e94f3a01c06b3f877965d5a896fd1e81",
+          "component_id": -7677309376523490253,
+          "reference_offset": 12,
+          "triangles": 7265
+        }
+      ]
+    },
+    {
+      "tile": [
+        2,
+        11
+      ],
+      "file": "2_11.npz",
+      "bounds": [
+        [
+          2048.0,
+          67.35018157958984,
+          11263.999999999534
+        ],
+        [
+          3072.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_2_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b4a1cd20c6780134f1537e2db0355d89",
+          "mesh_id": 7024095769927980225,
+          "component_cab": "CAB-6dddfd367253201190fb65ffd268886a",
+          "component_id": 4512595551771452232,
+          "reference_offset": 12,
+          "triangles": 300
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        -4
+      ],
+      "file": "3_-4.npz",
+      "bounds": [
+        [
+          3072.0,
+          0.0,
+          -4096.0
+        ],
+        [
+          4096.0,
+          159.4275360107422,
+          -3072.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3f4aa76c9d76184b4e6c769cc78735e7",
+          "mesh_id": -4424830444771398795,
+          "component_cab": "CAB-1a567cef1bf1762423342b4bfc0b559b",
+          "component_id": 8199894082581990022,
+          "reference_offset": 12,
+          "triangles": 359
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        -3
+      ],
+      "file": "3_-3.npz",
+      "bounds": [
+        [
+          3072.0,
+          0.0,
+          -3072.000000014901
+        ],
+        [
+          4333.4891357421875,
+          232.87362670898438,
+          -1945.28125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_-3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e2aef6416139d00671426c32fd9528d1",
+          "mesh_id": 6236490370668607957,
+          "component_cab": "CAB-583bd2a72227e7582ae609aba436a25a",
+          "component_id": 2889709443456784063,
+          "reference_offset": 12,
+          "triangles": 979
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        -2
+      ],
+      "file": "3_-2.npz",
+      "bounds": [
+        [
+          3034.218982696533,
+          91.44308471679688,
+          -2048.0
+        ],
+        [
+          4096.0,
+          236.0567169189453,
+          -996.217041015625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3e06816b9f55a66248797f07ae3cea87",
+          "mesh_id": 6446587391008039013,
+          "component_cab": "CAB-18a6ee6cb9abd37f916f64efa8064810",
+          "component_id": -1171209882016443949,
+          "reference_offset": 12,
+          "triangles": 1337
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        -1
+      ],
+      "file": "3_-1.npz",
+      "bounds": [
+        [
+          3028.052070617676,
+          48.55999755859375,
+          -1026.2930145263672
+        ],
+        [
+          4151.2825927734375,
+          462.69268798828125,
+          35.0845947265625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d240a68f9095bf2e40281286e5577957",
+          "mesh_id": 6356346731031467057,
+          "component_cab": "CAB-aa9e431fa4f3d422a12ac76a3b1fb269",
+          "component_id": -2120147779187675359,
+          "reference_offset": 12,
+          "triangles": 12669
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        0
+      ],
+      "file": "3_0.npz",
+      "bounds": [
+        [
+          2911.55859375,
+          0.0170745849609375,
+          -49.34491729736328
+        ],
+        [
+          4341.06201171875,
+          380.4407043457031,
+          1230.35302734375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4951aa30dad74d1cc779dd3be09f0202",
+          "mesh_id": -752182887556031946,
+          "component_cab": "CAB-7972fa203238418e753ee77edcc4f58e",
+          "component_id": -7693970367509117096,
+          "reference_offset": 12,
+          "triangles": 4563
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "file": "3_1.npz",
+      "bounds": [
+        [
+          2969.754837036133,
+          77.29574584960938,
+          940.3909454345703
+        ],
+        [
+          4555.81201171875,
+          486.0340270996094,
+          2215.4642333984375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ce9a5d3537abc71671c4a01b805bc2b9",
+          "mesh_id": -8125386364468210162,
+          "component_cab": "CAB-2135a8ecc9f3a6c362f85fdfadd05113",
+          "component_id": -3967910226326014485,
+          "reference_offset": 12,
+          "triangles": 3851
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        2
+      ],
+      "file": "3_2.npz",
+      "bounds": [
+        [
+          3039.3637504577637,
+          -189.07809448242188,
+          1866.197509765625
+        ],
+        [
+          4241.0811767578125,
+          540.52001953125,
+          3122.4403076171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1f42538634fcd631f6e0867ebd365348",
+          "mesh_id": -4071178168047953138,
+          "component_cab": "CAB-04ecc0e8f6c34a5da36eab377d88d4cf",
+          "component_id": 1330172049612105935,
+          "reference_offset": 12,
+          "triangles": 9036
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "file": "3_3.npz",
+      "bounds": [
+        [
+          3019.8784370422363,
+          161.26487731933594,
+          3029.8578147888184
+        ],
+        [
+          4145.6444091796875,
+          697.1690673828125,
+          4141.99560546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b9ef96eff03b2f992676596c96518314",
+          "mesh_id": 3944169155253799912,
+          "component_cab": "CAB-8127600bb92f4bad6e77dd6e10ac6d9e",
+          "component_id": -5252790583982811802,
+          "reference_offset": 12,
+          "triangles": 8985
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        4
+      ],
+      "file": "3_4.npz",
+      "bounds": [
+        [
+          3038.5959396362305,
+          -568.8300170898438,
+          4029.382499694824
+        ],
+        [
+          4153.1512451171875,
+          638.6819458007812,
+          5184.2359619140625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b95ebe9de297f00737f880d5ab55a54c",
+          "mesh_id": -8859834168827499676,
+          "component_cab": "CAB-c7f29a0786ba47fce8d2f655fa2d6820",
+          "component_id": 4133798467680046016,
+          "reference_offset": 12,
+          "triangles": 11149
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        5
+      ],
+      "file": "3_5.npz",
+      "bounds": [
+        [
+          3039.4590644836426,
+          51.23679733276367,
+          5062.831562042236
+        ],
+        [
+          4222.6343994140625,
+          852.2860107421875,
+          6247.810546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-cde990132cbd782cf7bf21cd3005c164",
+          "mesh_id": 47630057563289242,
+          "component_cab": "CAB-4b90247e0e3f96cac1ac0bd835210929",
+          "component_id": 3063690009935703769,
+          "reference_offset": 12,
+          "triangles": 2964
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        6
+      ],
+      "file": "3_6.npz",
+      "bounds": [
+        [
+          2931.189453125,
+          -24.660839080810547,
+          5956.193466186523
+        ],
+        [
+          4235.9930419921875,
+          534.4593505859375,
+          7345.8953857421875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fe373c882b4d341e3424a304feeeb234",
+          "mesh_id": -8154233425671817788,
+          "component_cab": "CAB-5332b7239f60add6a94e9a424f806032",
+          "component_id": -7238389852002525559,
+          "reference_offset": 12,
+          "triangles": 3228
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        7
+      ],
+      "file": "3_7.npz",
+      "bounds": [
+        [
+          3072.0,
+          -8.004260063171387,
+          7168.0
+        ],
+        [
+          4096.0,
+          200.0,
+          8192.388549804688
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0e92367d6fb57763a218f90779136643",
+          "mesh_id": 7293550777549295862,
+          "component_cab": "CAB-507769564101d278d2febe999b96c751",
+          "component_id": -7459403595691555775,
+          "reference_offset": 12,
+          "triangles": 80
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        8
+      ],
+      "file": "3_8.npz",
+      "bounds": [
+        [
+          3072.0,
+          145.8724365234375,
+          8192.0
+        ],
+        [
+          4096.0,
+          248.36288452148438,
+          9247.578857421875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3d6d017f6f216fbbd8f414cf9aa0b1e0",
+          "mesh_id": 1421798841386774211,
+          "component_cab": "CAB-344d82d5187ce7e6cf58147b7ac11f1a",
+          "component_id": 8488323133826800627,
+          "reference_offset": 12,
+          "triangles": 568
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        9
+      ],
+      "file": "3_9.npz",
+      "bounds": [
+        [
+          3002.460906982422,
+          158.94357299804688,
+          9208.091466903687
+        ],
+        [
+          4116.19873046875,
+          634.2972412109375,
+          10340.6591796875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d62ed6d3fff7715433ca11aca687df7d",
+          "mesh_id": -602534673796064970,
+          "component_cab": "CAB-4cf4988871c4e201d47bca623eae0634",
+          "component_id": -8572992948740899667,
+          "reference_offset": 12,
+          "triangles": 10943
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        10
+      ],
+      "file": "3_10.npz",
+      "bounds": [
+        [
+          3051.524200439453,
+          151.93966674804688,
+          10207.544528961182
+        ],
+        [
+          4096.0,
+          395.5123291015625,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-dea13dc906bd5023fa22def5631d7d39",
+          "mesh_id": -8797260147092936335,
+          "component_cab": "CAB-1b193ca2685007badf7a599c21b9ecfa",
+          "component_id": 1722927469518935997,
+          "reference_offset": 12,
+          "triangles": 1894
+        }
+      ]
+    },
+    {
+      "tile": [
+        3,
+        11
+      ],
+      "file": "3_11.npz",
+      "bounds": [
+        [
+          3072.0,
+          200.0,
+          11264.0
+        ],
+        [
+          4096.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_3_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c8830a1a966d7589b97c50bb102c73bf",
+          "mesh_id": -8409966867643260435,
+          "component_cab": "CAB-e16abfe5fe52c487f3c707df29f86f4e",
+          "component_id": -5880238119121467353,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        -4
+      ],
+      "file": "4_-4.npz",
+      "bounds": [
+        [
+          4005.791961669922,
+          183.51739501953125,
+          -3597.4288330078125
+        ],
+        [
+          4600.945770263672,
+          267.92840576171875,
+          -3030.570068359375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_-4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-a517483bb2ff7ecd439df04273d36baf",
+          "mesh_id": 6397775090902373512,
+          "component_cab": "CAB-b3696b10133b51142b0fa6ffbb7ec618",
+          "component_id": -9195841670629713833,
+          "reference_offset": 12,
+          "triangles": 581
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        -2
+      ],
+      "file": "4_-2.npz",
+      "bounds": [
+        [
+          4094.6936645507812,
+          121.8691177368164,
+          -2049.320343017578
+        ],
+        [
+          5126.1439208984375,
+          202.39999389648438,
+          -1022.9906005859375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f33a4ed2541fcfd9c2135c468c97bcf8",
+          "mesh_id": -2180378510626867210,
+          "component_cab": "CAB-528663539f4ec8868a9349e50b5c597b",
+          "component_id": 2639031272960755349,
+          "reference_offset": 12,
+          "triangles": 82
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        -1
+      ],
+      "file": "4_-1.npz",
+      "bounds": [
+        [
+          4058.5588607788086,
+          35.86122131347656,
+          -1024.3817749023438
+        ],
+        [
+          5122.559814453125,
+          259.951904296875,
+          0.93408203125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-35d195308ad9f25a9c3761e3bfaa2b4f",
+          "mesh_id": 5363731173743312699,
+          "component_cab": "CAB-30b3d8fd4d8acf514a16ee48cdd911b6",
+          "component_id": -1609297281350790650,
+          "reference_offset": 12,
+          "triangles": 2574
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        0
+      ],
+      "file": "4_0.npz",
+      "bounds": [
+        [
+          4086.4161682128906,
+          116.32711791992188,
+          -2.6322021484375
+        ],
+        [
+          5434.56591796875,
+          305.07586669921875,
+          1024.8787841796875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6f49a10382e8372ab6ab48f741c410af",
+          "mesh_id": 7543823465321334443,
+          "component_cab": "CAB-99c34c20a1c2abd5e8f184e8388366de",
+          "component_id": -7161780323398088264,
+          "reference_offset": 12,
+          "triangles": 326
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        1
+      ],
+      "file": "4_1.npz",
+      "bounds": [
+        [
+          4009.6329498291016,
+          -11.552734375,
+          1021.3811645507812
+        ],
+        [
+          5179.211669921875,
+          405.92913818359375,
+          2394.530029296875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-47bae997c718cc931cba13535aef4b92",
+          "mesh_id": -3315487564810730518,
+          "component_cab": "CAB-69341aecdf5b27f25c520817ab3a1238",
+          "component_id": 3300901425011473221,
+          "reference_offset": 12,
+          "triangles": 1805
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        2
+      ],
+      "file": "4_2.npz",
+      "bounds": [
+        [
+          4073.425048828125,
+          -25.82904052734375,
+          1895.768798828125
+        ],
+        [
+          5139.587646484375,
+          530.112548828125,
+          3100.27978515625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2aadffdfec44277f567f20f02fb9d8d2",
+          "mesh_id": 7769711105371757256,
+          "component_cab": "CAB-49d6fa8c028b13bfeff76aa45247c0b1",
+          "component_id": -6997032463599511758,
+          "reference_offset": 12,
+          "triangles": 8347
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        3
+      ],
+      "file": "4_3.npz",
+      "bounds": [
+        [
+          4046.4121894836426,
+          -194.7525177001953,
+          2952.3475036621094
+        ],
+        [
+          5267.8487548828125,
+          781.7131958007812,
+          4146.3446044921875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ac78e786e27a120a8329283a072aac9b",
+          "mesh_id": 8258487666265961210,
+          "component_cab": "CAB-74078cd7462d963cf1cd6bcc9f6e9b6e",
+          "component_id": 1897369541399125506,
+          "reference_offset": 12,
+          "triangles": 11125
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        4
+      ],
+      "file": "4_4.npz",
+      "bounds": [
+        [
+          4045.8462524414062,
+          155.0564422607422,
+          4034.4437522888184
+        ],
+        [
+          5174.629638671875,
+          766.2838134765625,
+          5168.7259521484375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-219affc0555ac90d3b7e07e1c45f7746",
+          "mesh_id": 1707533262370624617,
+          "component_cab": "CAB-e60ce44abac117f01482d853064d9363",
+          "component_id": -6239136245746684487,
+          "reference_offset": 12,
+          "triangles": 9853
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        5
+      ],
+      "file": "4_5.npz",
+      "bounds": [
+        [
+          3736.3763427734375,
+          228.75930786132812,
+          5048.739936828613
+        ],
+        [
+          5239.6138916015625,
+          1092.281982421875,
+          6585.34326171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e043506b9effbe670aa118b18f5e54d4",
+          "mesh_id": -5972712025378139083,
+          "component_cab": "CAB-0335d534eb0eb69ff6895f5898c59a2f",
+          "component_id": -7231077502138779238,
+          "reference_offset": 12,
+          "triangles": 9678
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        6
+      ],
+      "file": "4_6.npz",
+      "bounds": [
+        [
+          3213.4832763671875,
+          16.498382568359375,
+          5843.6474609375
+        ],
+        [
+          5527.2552490234375,
+          441.8326416015625,
+          7995.1171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c931a222dc29898c7ee0c9673d390c54",
+          "mesh_id": 911765043012446712,
+          "component_cab": "CAB-c1ccc71c5fd779605726aac0e61dbda1",
+          "component_id": -5861725387117020548,
+          "reference_offset": 12,
+          "triangles": 3714
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        7
+      ],
+      "file": "4_7.npz",
+      "bounds": [
+        [
+          4096.0,
+          200.0,
+          7168.0
+        ],
+        [
+          5120.0,
+          200.0,
+          8192.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e1daa68b82483b44a2528d419dafc35e",
+          "mesh_id": -8821313811991011984,
+          "component_cab": "CAB-28a3953b53e9ad9f87c47829d99b4283",
+          "component_id": 4014290979860872019,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        8
+      ],
+      "file": "4_8.npz",
+      "bounds": [
+        [
+          4096.0,
+          163.931396484375,
+          8191.999999985099
+        ],
+        [
+          5120.0,
+          210.1505584716797,
+          9244.462036132812
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-54691494862038cb67937111219ed420",
+          "mesh_id": -2120734394054959054,
+          "component_cab": "CAB-5c8cd394c6bcc0c27632d2b1aff5d5d2",
+          "component_id": -7974148273080638,
+          "reference_offset": 12,
+          "triangles": 70
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        9
+      ],
+      "file": "4_9.npz",
+      "bounds": [
+        [
+          4096.0,
+          146.18272399902344,
+          9216.0
+        ],
+        [
+          5141.5570068359375,
+          271.097412109375,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f3ffead7d5d3a5151ebfd14dd587a581",
+          "mesh_id": 7791445832262789411,
+          "component_cab": "CAB-be761cbce7ee51847cebf5818d45547c",
+          "component_id": -898618786177711543,
+          "reference_offset": 12,
+          "triangles": 679
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        10
+      ],
+      "file": "4_10.npz",
+      "bounds": [
+        [
+          4096.0,
+          164.6764373779297,
+          10240.0
+        ],
+        [
+          5120.0,
+          200.0,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0be3aa310862c04693927d077400daa2",
+          "mesh_id": 7472483637303696718,
+          "component_cab": "CAB-c447f04f518b644e280745d8f85883cb",
+          "component_id": 7327512237926227281,
+          "reference_offset": 12,
+          "triangles": 27
+        }
+      ]
+    },
+    {
+      "tile": [
+        4,
+        14
+      ],
+      "file": "4_14.npz",
+      "bounds": [
+        [
+          4486.207092285156,
+          130.14227294921875,
+          13893.899780273438
+        ],
+        [
+          5696.7216796875,
+          348.3409423828125,
+          15033.840454101562
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_4_14_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-cbc12e6fc29f6f8422cb77e5e9193bfa",
+          "mesh_id": -856102845840049349,
+          "component_cab": "CAB-0d80844e02924bb647cfb944feb2e534",
+          "component_id": 1296997084491088831,
+          "reference_offset": 12,
+          "triangles": 272
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        -2
+      ],
+      "file": "5_-2.npz",
+      "bounds": [
+        [
+          5120.0,
+          200.0,
+          -2048.0
+        ],
+        [
+          6144.0,
+          200.0,
+          -1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-5533d833dd1f3bc822e9c4e491d3a49f",
+          "mesh_id": 5129252938080369001,
+          "component_cab": "CAB-a8b7bdf71a230367ea1a155afe979432",
+          "component_id": 7595001185687451506,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        -1
+      ],
+      "file": "5_-1.npz",
+      "bounds": [
+        [
+          5120.0,
+          200.0,
+          -1024.0
+        ],
+        [
+          6144.0,
+          200.0,
+          0.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-48456a3df2dfcc4970b9170978a9e3e1",
+          "mesh_id": -2828249271390734498,
+          "component_cab": "CAB-57888387672888b6c1292083a9b71eaf",
+          "component_id": 6810247765171721612,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        0
+      ],
+      "file": "5_0.npz",
+      "bounds": [
+        [
+          5120.0,
+          200.0,
+          0.0
+        ],
+        [
+          6144.0,
+          200.0,
+          1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-60453344bf47e6b013ac6ab5e32b9e9b",
+          "mesh_id": -1709665474083781655,
+          "component_cab": "CAB-64684225015fba83fea212f5722c75a2",
+          "component_id": 783473763221614265,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        1
+      ],
+      "file": "5_1.npz",
+      "bounds": [
+        [
+          5119.986022949219,
+          -32.416542053222656,
+          1024.0
+        ],
+        [
+          6144.0,
+          200.0,
+          2048.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0af28901b182018103d144375137c911",
+          "mesh_id": -1697880187725056930,
+          "component_cab": "CAB-f4d980dcb95c97e787ef6ddacc7f7296",
+          "component_id": 6372408849744302217,
+          "reference_offset": 12,
+          "triangles": 60
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        2
+      ],
+      "file": "5_2.npz",
+      "bounds": [
+        [
+          4398.2808837890625,
+          -20.16615104675293,
+          1217.672607421875
+        ],
+        [
+          6144.0,
+          526.5887451171875,
+          3121.177001953125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6dc6054df50121ebf72067d84a0f4d8c",
+          "mesh_id": 1451332216195862910,
+          "component_cab": "CAB-378ffcc2d01ea13dc4e8aec179e0ab46",
+          "component_id": -5409136246110339949,
+          "reference_offset": 12,
+          "triangles": 2276
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        3
+      ],
+      "file": "5_3.npz",
+      "bounds": [
+        [
+          5082.802074432373,
+          -82.44466400146484,
+          3072.0
+        ],
+        [
+          6144.0,
+          582.5791015625,
+          4174.0614013671875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9b2bff5487e1014ccd333674c2f4a699",
+          "mesh_id": -6732499216972758909,
+          "component_cab": "CAB-7ce91e19fa3924413bc5dffc4a815263",
+          "component_id": -5754254819367506131,
+          "reference_offset": 12,
+          "triangles": 1787
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        4
+      ],
+      "file": "5_4.npz",
+      "bounds": [
+        [
+          5078.019004821777,
+          -49.099754333496094,
+          4059.847385406494
+        ],
+        [
+          6144.007568359375,
+          668.4012451171875,
+          5156.9747314453125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f5190d7c0e3d4d2ef5d91c0040e7dca7",
+          "mesh_id": -7319884230408551563,
+          "component_cab": "CAB-d520be01beee92a0e56d01b104b26ff3",
+          "component_id": 3832481818177800707,
+          "reference_offset": 12,
+          "triangles": 4440
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        5
+      ],
+      "file": "5_5.npz",
+      "bounds": [
+        [
+          4982.210632324219,
+          -48.837005615234375,
+          5079.707702636719
+        ],
+        [
+          6144.0,
+          535.2232055664062,
+          6314.02099609375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e1993ef64ec277e5e786bab807543b3a",
+          "mesh_id": 5863715531165037160,
+          "component_cab": "CAB-a34e459b583bc641925b3aa13c85ce09",
+          "component_id": -3700439109823557895,
+          "reference_offset": 12,
+          "triangles": 3219
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        6
+      ],
+      "file": "5_6.npz",
+      "bounds": [
+        [
+          5033.0450439453125,
+          189.93173217773438,
+          6070.187225341797
+        ],
+        [
+          6144.0,
+          440.08062744140625,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-43d728ea4615f582b0d0884bd9ea6ce5",
+          "mesh_id": -3059546761178706196,
+          "component_cab": "CAB-03960825738d6d5b1d4fc914277a84c5",
+          "component_id": -6834805674432751374,
+          "reference_offset": 12,
+          "triangles": 721
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        7
+      ],
+      "file": "5_7.npz",
+      "bounds": [
+        [
+          5120.0,
+          -2.9802322387695312e-08,
+          7168.0
+        ],
+        [
+          6144.0,
+          200.0,
+          8192.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-14c5cf104b1fd3f7753f4cf52b6faa48",
+          "mesh_id": 8241895336948607510,
+          "component_cab": "CAB-a72a91513c40fac8750ee10fc22f4b71",
+          "component_id": 4257447096913932173,
+          "reference_offset": 12,
+          "triangles": 105
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        8
+      ],
+      "file": "5_8.npz",
+      "bounds": [
+        [
+          5551.919921875,
+          -152.5,
+          8419.349609375
+        ],
+        [
+          5785.259765625,
+          91.89998626708984,
+          8641.6201171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fe0044e9306b238c7b400e8d0e6c9f09",
+          "mesh_id": 6813357569957688619,
+          "component_cab": "CAB-9c53f3af46b7b6daa87721e2f12cbf69",
+          "component_id": 213071020652291754,
+          "reference_offset": 12,
+          "triangles": 5
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        9
+      ],
+      "file": "5_9.npz",
+      "bounds": [
+        [
+          5099.818950653076,
+          125.69313049316406,
+          9186.335794448853
+        ],
+        [
+          6177.2406005859375,
+          371.3087463378906,
+          10260.852416992188
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e892142b0b1c8d32c7f745afda8ac981",
+          "mesh_id": -9205317378143931399,
+          "component_cab": "CAB-c2b0926b8b7e5ddaddbdce07b3a02b96",
+          "component_id": -465984287758676219,
+          "reference_offset": 12,
+          "triangles": 12607
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        10
+      ],
+      "file": "5_10.npz",
+      "bounds": [
+        [
+          5119.999999970198,
+          148.0539093017578,
+          10239.999999985099
+        ],
+        [
+          6144.0,
+          225.13197326660156,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-eda73e36aa7a9d0227ad3e6c0eefeb17",
+          "mesh_id": -4674227118740851399,
+          "component_cab": "CAB-61ada2f97f71b204ba814b3aa36cf69c",
+          "component_id": 4833086455777679956,
+          "reference_offset": 12,
+          "triangles": 2392
+        }
+      ]
+    },
+    {
+      "tile": [
+        5,
+        14
+      ],
+      "file": "5_14.npz",
+      "bounds": [
+        [
+          4878.437286376953,
+          90.74432373046875,
+          13844.53286743164
+        ],
+        [
+          6267.208251953125,
+          434.6724853515625,
+          15478.753051757812
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_5_14_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d97ae34341e3510fbcdbcd3d823ff171",
+          "mesh_id": -6844382518312662660,
+          "component_cab": "CAB-bfef65a6832860da0004f9151877ce7e",
+          "component_id": 73400247677063134,
+          "reference_offset": 12,
+          "triangles": 546
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        -5
+      ],
+      "file": "6_-5.npz",
+      "bounds": [
+        [
+          6194.855770111084,
+          158.62496948242188,
+          -4888.784423828125
+        ],
+        [
+          7213.3590087890625,
+          260.7998962402344,
+          -3903.490966796875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-115ffa39f869a19f8e2c128b1d844dc4",
+          "mesh_id": -5758974092415411005,
+          "component_cab": "CAB-054c83600f8aab03ca5f4f5af42d755d",
+          "component_id": 1722408530275328462,
+          "reference_offset": 12,
+          "triangles": 278
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        -2
+      ],
+      "file": "6_-2.npz",
+      "bounds": [
+        [
+          6144.0,
+          200.0,
+          -2048.0
+        ],
+        [
+          7168.0,
+          200.0,
+          -1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-abeaa2afcace72404798ad6445a8151c",
+          "mesh_id": 2569719613963757531,
+          "component_cab": "CAB-1964bb4d096b97c3aa3b3c3aca9d70d1",
+          "component_id": -8836018147366655621,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        -1
+      ],
+      "file": "6_-1.npz",
+      "bounds": [
+        [
+          6144.0,
+          200.0,
+          -1024.0
+        ],
+        [
+          7168.0,
+          200.0,
+          0.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8d56b1ac985effffba9825537985698b",
+          "mesh_id": -3486419255865437699,
+          "component_cab": "CAB-d9819df8734ef99a34ff7648eb83d8d3",
+          "component_id": 1491564668574016785,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        0
+      ],
+      "file": "6_0.npz",
+      "bounds": [
+        [
+          6144.0,
+          200.0,
+          0.0
+        ],
+        [
+          7168.0,
+          200.0,
+          1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0cd47892036aa9f00ff06d67ecc9de66",
+          "mesh_id": 4094206740247708142,
+          "component_cab": "CAB-b3ce0400e2bf3a9511b257e1a4fcc9d1",
+          "component_id": -330993392364289348,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        1
+      ],
+      "file": "6_1.npz",
+      "bounds": [
+        [
+          6144.0,
+          -35.95155334472656,
+          1024.0
+        ],
+        [
+          7168.0,
+          200.0,
+          2048.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9e1a201bf05b80ab7fad74c1d157ca43",
+          "mesh_id": 5028938499918648282,
+          "component_cab": "CAB-8d7e3f5e178403ba22a1806a3709f5f0",
+          "component_id": 7360100906725407218,
+          "reference_offset": 12,
+          "triangles": 486
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        2
+      ],
+      "file": "6_2.npz",
+      "bounds": [
+        [
+          6144.0,
+          -32.396705627441406,
+          2048.0
+        ],
+        [
+          7168.0,
+          200.0,
+          3072.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-49f4412b04da165ba5d95c364c072992",
+          "mesh_id": -3780425097018272711,
+          "component_cab": "CAB-29f021c6b1c945d01461d88da9b57d5a",
+          "component_id": -6559194599328298725,
+          "reference_offset": 12,
+          "triangles": 404
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        3
+      ],
+      "file": "6_3.npz",
+      "bounds": [
+        [
+          6144.0,
+          -31.482126235961914,
+          3072.0
+        ],
+        [
+          7168.0,
+          200.0,
+          4096.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-5d9adc3cd7260ed1572c1d6f42b892bc",
+          "mesh_id": -2293611440867407429,
+          "component_cab": "CAB-8e00a42a42c451a1fd0f5a7b572a674e",
+          "component_id": -8429131080875605807,
+          "reference_offset": 12,
+          "triangles": 147
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        4
+      ],
+      "file": "6_4.npz",
+      "bounds": [
+        [
+          6144.0,
+          -33.77920150756836,
+          4096.0
+        ],
+        [
+          7168.0,
+          200.0,
+          5120.0445556640625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4ab4bb62bdae18d46aef7f490127b7cc",
+          "mesh_id": 8590246253877537304,
+          "component_cab": "CAB-6b5aff85ec29b1679fb308d6fd286577",
+          "component_id": -1886617903262772718,
+          "reference_offset": 12,
+          "triangles": 100
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        5
+      ],
+      "file": "6_5.npz",
+      "bounds": [
+        [
+          6144.0,
+          200.0,
+          5120.0
+        ],
+        [
+          7168.0,
+          200.0,
+          6144.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-75c2b004726b20d82d1571aa29f1253f",
+          "mesh_id": -8432795821644759085,
+          "component_cab": "CAB-58af720631fde1431769fff3b5103c30",
+          "component_id": -4076935740489233789,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        6
+      ],
+      "file": "6_6.npz",
+      "bounds": [
+        [
+          6144.0,
+          200.0,
+          6144.0
+        ],
+        [
+          7168.0,
+          200.0,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9d6b855011159c7d55ddd3f2667664ef",
+          "mesh_id": 6773302596669899733,
+          "component_cab": "CAB-1dd38c3ad1e2e043ce5a77621d6a914b",
+          "component_id": -2881722509573102216,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        7
+      ],
+      "file": "6_7.npz",
+      "bounds": [
+        [
+          6144.0,
+          66.97216796875,
+          7168.0
+        ],
+        [
+          7217.4871826171875,
+          244.99960327148438,
+          8203.114379882812
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8caac7d46c8d894da1511759cf4ceb21",
+          "mesh_id": -7874948606670121406,
+          "component_cab": "CAB-552536d7ac3052f4f62d2eebbfe07933",
+          "component_id": 7559992912059515767,
+          "reference_offset": 12,
+          "triangles": 510
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        8
+      ],
+      "file": "6_8.npz",
+      "bounds": [
+        [
+          6144.0,
+          104.87738800048828,
+          8192.0
+        ],
+        [
+          7195.0306396484375,
+          310.13909912109375,
+          9307.097778320312
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-340d3aa51818c712c2db3b2330eabb08",
+          "mesh_id": 8923247518305847988,
+          "component_cab": "CAB-e84cb5892bbe888710819a90218f441a",
+          "component_id": 542328079194374155,
+          "reference_offset": 12,
+          "triangles": 1888
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        9
+      ],
+      "file": "6_9.npz",
+      "bounds": [
+        [
+          6103.616771697998,
+          84.28569030761719,
+          9194.60659790039
+        ],
+        [
+          7243.92236328125,
+          540.0043334960938,
+          10309.859375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c67b5766e49029077fc4cd9ed682348f",
+          "mesh_id": 2086076402767391197,
+          "component_cab": "CAB-db39ac3e4290641ec7e309c5f9c41278",
+          "component_id": -688740672730852536,
+          "reference_offset": 12,
+          "triangles": 9077
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        10
+      ],
+      "file": "6_10.npz",
+      "bounds": [
+        [
+          6143.999999998137,
+          152.6739044189453,
+          10184.278591156006
+        ],
+        [
+          7168.0,
+          259.30145263671875,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d3be261637a53138f76fcac63f26ba39",
+          "mesh_id": 5793831475739808638,
+          "component_cab": "CAB-1deba2d612cfb1f99d36a4e07ccd16ba",
+          "component_id": -9144759249472510513,
+          "reference_offset": 12,
+          "triangles": 986
+        }
+      ]
+    },
+    {
+      "tile": [
+        6,
+        11
+      ],
+      "file": "6_11.npz",
+      "bounds": [
+        [
+          6144.0,
+          200.0,
+          11264.0
+        ],
+        [
+          7168.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_6_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0406282f27b4da2e110e4b4d6dbabcd6",
+          "mesh_id": -3995410942884840136,
+          "component_cab": "CAB-72175b55aa159bb0184be7941f27f06f",
+          "component_id": -1221194888581447208,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        -5
+      ],
+      "file": "7_-5.npz",
+      "bounds": [
+        [
+          6236.4764404296875,
+          128.26573181152344,
+          -5109.8929443359375
+        ],
+        [
+          7902.091247558594,
+          332.5543212890625,
+          -3565.0115966796875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_-5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1d4c486d0bb4a1b508c3123a70f7c98b",
+          "mesh_id": 5551125519874155968,
+          "component_cab": "CAB-9445ef828c54838700d3b3f3b1a87cb7",
+          "component_id": -3692101530423215173,
+          "reference_offset": 12,
+          "triangles": 278
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        -2
+      ],
+      "file": "7_-2.npz",
+      "bounds": [
+        [
+          4095.729736328125,
+          62.78031539916992,
+          -4096.7001953125
+        ],
+        [
+          8192.0,
+          200.00027465820312,
+          -1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-71ed51847f8bb420931167bfed12ab15",
+          "mesh_id": 1708368368265980351,
+          "component_cab": "CAB-87e617d6da73251e2bae3bd5671fc091",
+          "component_id": -7655669261788069169,
+          "reference_offset": 12,
+          "triangles": 58
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        -1
+      ],
+      "file": "7_-1.npz",
+      "bounds": [
+        [
+          7168.0,
+          200.0,
+          -1024.0
+        ],
+        [
+          8192.0,
+          200.0,
+          0.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0bf9f7c9949f0db1aa07aedd988f9145",
+          "mesh_id": -9171134370708967715,
+          "component_cab": "CAB-91a43cbc9ea8e0abb12e266026ce5b29",
+          "component_id": 630023011467475689,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        0
+      ],
+      "file": "7_0.npz",
+      "bounds": [
+        [
+          7168.0,
+          -34.12297439575195,
+          0.0
+        ],
+        [
+          8192.0,
+          200.0,
+          1024.4482421875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f08629356491cc733efae44db2870c8d",
+          "mesh_id": 5903166235713520965,
+          "component_cab": "CAB-3ef713bc40c3a64c862afb7fa8319c9c",
+          "component_id": -1556233910919432392,
+          "reference_offset": 12,
+          "triangles": 54
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        1
+      ],
+      "file": "7_1.npz",
+      "bounds": [
+        [
+          7167.9429931640625,
+          -32.527801513671875,
+          1024.0
+        ],
+        [
+          8192.057006835938,
+          200.0,
+          2048.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-6285a18c9e57c4c4261d08db2797c42f",
+          "mesh_id": 4752477374548257536,
+          "component_cab": "CAB-2379ed8d4eb268e43317e6054a9bfcb4",
+          "component_id": -7771939541395139779,
+          "reference_offset": 12,
+          "triangles": 64
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        2
+      ],
+      "file": "7_2.npz",
+      "bounds": [
+        [
+          7167.59814453125,
+          -32.43829345703125,
+          2048.0
+        ],
+        [
+          8192.0,
+          200.0,
+          3072.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-080c5940820a607820f0e79bda646ee8",
+          "mesh_id": -29735605791716895,
+          "component_cab": "CAB-61f4c8d48cb57dd09bfea97f55c49f5a",
+          "component_id": -4827583239791378631,
+          "reference_offset": 12,
+          "triangles": 72
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        3
+      ],
+      "file": "7_3.npz",
+      "bounds": [
+        [
+          7167.7728271484375,
+          -35.4119873046875,
+          3072.0
+        ],
+        [
+          8192.0,
+          200.0,
+          4096.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-0a1036bb4a8ebe4fcb7c0f047e4a3cac",
+          "mesh_id": 8615403879585945702,
+          "component_cab": "CAB-a8fa6b1fc1adbca83fb4e00a7a38257e",
+          "component_id": -4377607597816490395,
+          "reference_offset": 12,
+          "triangles": 39
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        4
+      ],
+      "file": "7_4.npz",
+      "bounds": [
+        [
+          7167.7821044921875,
+          -28.75594139099121,
+          4096.0
+        ],
+        [
+          8192.0,
+          200.0,
+          5120.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8b18b4aa3691b735f7550914f19e50c8",
+          "mesh_id": -2815572523235926253,
+          "component_cab": "CAB-2f52f3267943690d13f7aa5b6290b790",
+          "component_id": -131983824246735409,
+          "reference_offset": 12,
+          "triangles": 40
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        5
+      ],
+      "file": "7_5.npz",
+      "bounds": [
+        [
+          7168.0,
+          -39.47784423828125,
+          5120.0
+        ],
+        [
+          8284.234497070312,
+          892.7819213867188,
+          6180.2196044921875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-58d9e09d7ebabfda7e3402d220981cab",
+          "mesh_id": -2254928388512777291,
+          "component_cab": "CAB-8b24f6dc6c5f9f4e11c6887c192e3868",
+          "component_id": 5097936659886094950,
+          "reference_offset": 12,
+          "triangles": 13371
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        6
+      ],
+      "file": "7_6.npz",
+      "bounds": [
+        [
+          7168.0,
+          13.034839630126953,
+          6095.870758056641
+        ],
+        [
+          8255.780151367188,
+          692.8189086914062,
+          7225.7056884765625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-81277ec47b8740cec5fd5499cdadf5b5",
+          "mesh_id": 3002167187319727965,
+          "component_cab": "CAB-4e19463688940caa2277643aff3174cc",
+          "component_id": 2686302006418532591,
+          "reference_offset": 12,
+          "triangles": 10652
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        7
+      ],
+      "file": "7_7.npz",
+      "bounds": [
+        [
+          7103.9212646484375,
+          79.64799499511719,
+          7122.844127655029
+        ],
+        [
+          8258.266235351562,
+          363.7311706542969,
+          8262.385620117188
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-789bb69764f681de8bf939cc32bd86c3",
+          "mesh_id": -4085614953672324103,
+          "component_cab": "CAB-b1f2dc01016f8319d270c7863dd07242",
+          "component_id": 3134429745587086871,
+          "reference_offset": 12,
+          "triangles": 6491
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        8
+      ],
+      "file": "7_8.npz",
+      "bounds": [
+        [
+          7112.442115783691,
+          0.0,
+          8110.522674560547
+        ],
+        [
+          8245.639404296875,
+          350.1560363769531,
+          9216.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9fbe829ea491b8775dd3c1fd4c48e38e",
+          "mesh_id": 997482717277250999,
+          "component_cab": "CAB-bb4f848531273fb9665e4b3c1358fa50",
+          "component_id": -4362537081673286079,
+          "reference_offset": 12,
+          "triangles": 15561
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        9
+      ],
+      "file": "7_9.npz",
+      "bounds": [
+        [
+          7101.990234375,
+          0.0,
+          9216.0
+        ],
+        [
+          8192.0,
+          300.09344482421875,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7eb827bbcc13f22e0c9aace0f0c8e669",
+          "mesh_id": -464841302824731673,
+          "component_cab": "CAB-a69748421c203d6ac89f1dc2fabe9776",
+          "component_id": 1446172183088480561,
+          "reference_offset": 12,
+          "triangles": 719
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        10
+      ],
+      "file": "7_10.npz",
+      "bounds": [
+        [
+          7168.0,
+          200.0,
+          10240.0
+        ],
+        [
+          8192.0,
+          200.0,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fe6b70cbc7d426937a4217bf13418c18",
+          "mesh_id": -7477256863085522300,
+          "component_cab": "CAB-eda2fa1e23f36a315f3d7a59b93c93ff",
+          "component_id": -6804298289435323795,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        7,
+        11
+      ],
+      "file": "7_11.npz",
+      "bounds": [
+        [
+          7168.0,
+          0.0,
+          11263.999999970198
+        ],
+        [
+          8192.0,
+          200.0,
+          12288.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_7_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-bf368fa626111f36f4aca54f4aa9ab85",
+          "mesh_id": 8589029771155727414,
+          "component_cab": "CAB-e3e6d9e5b4569b60e617cd3bcbc27b37",
+          "component_id": -6868730827604887825,
+          "reference_offset": 12,
+          "triangles": 6
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        -2
+      ],
+      "file": "8_-2.npz",
+      "bounds": [
+        [
+          8192.0,
+          -50.120872497558594,
+          -2048.0
+        ],
+        [
+          11272.47021484375,
+          200.00027465820312,
+          0.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8f3c0d424fc6085dd1606fe96f1964f6",
+          "mesh_id": 8863055545779967820,
+          "component_cab": "CAB-613540f641a52ae3f9170ed0689f8acb",
+          "component_id": 3392489928788858236,
+          "reference_offset": 12,
+          "triangles": 731
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        0
+      ],
+      "file": "8_0.npz",
+      "bounds": [
+        [
+          8192.0,
+          -33.94729995727539,
+          0.0
+        ],
+        [
+          9216.0,
+          200.0,
+          1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-a69a17f336a24e889038e00a4541d4f5",
+          "mesh_id": 5054911571315854373,
+          "component_cab": "CAB-1e9f20746ae747c6846fd4991f9d73bb",
+          "component_id": 5702164472864078403,
+          "reference_offset": 12,
+          "triangles": 18
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        1
+      ],
+      "file": "8_1.npz",
+      "bounds": [
+        [
+          8192.0,
+          -27.233287811279297,
+          1024.0
+        ],
+        [
+          9386.161743164062,
+          483.6849060058594,
+          2187.2830810546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2883e7141fdb7d238dba130bbde8735f",
+          "mesh_id": -3146907371750042870,
+          "component_cab": "CAB-b39ef0b452ebfe8dac4f23f5471b5d8f",
+          "component_id": 3763074551505647013,
+          "reference_offset": 12,
+          "triangles": 3076
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        2
+      ],
+      "file": "8_2.npz",
+      "bounds": [
+        [
+          8192.0,
+          27.122509002685547,
+          1988.0158805847168
+        ],
+        [
+          9313.121948242188,
+          501.25299072265625,
+          3124.5576171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-33e44bc666571bc75b23e7fada18c230",
+          "mesh_id": 288172224775388488,
+          "component_cab": "CAB-b18b66fd76b11b00f58841b740220592",
+          "component_id": -2438419534293547303,
+          "reference_offset": 12,
+          "triangles": 5123
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        3
+      ],
+      "file": "8_3.npz",
+      "bounds": [
+        [
+          8192.0,
+          -29.278305053710938,
+          3048.4940185546875
+        ],
+        [
+          9271.089721679688,
+          298.3955993652344,
+          4122.760498046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-10add0fac859426952e6c0e6fedf7625",
+          "mesh_id": -247733146054497870,
+          "component_cab": "CAB-3092a23ae255bebdfa0273a724eed662",
+          "component_id": -157480031411903426,
+          "reference_offset": 12,
+          "triangles": 3175
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        4
+      ],
+      "file": "8_4.npz",
+      "bounds": [
+        [
+          8192.0,
+          -25.879623413085938,
+          4043.337188720703
+        ],
+        [
+          9277.822143554688,
+          307.7486877441406,
+          5149.9913330078125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b171f42549ea23870bb7adb3aa6a1d9f",
+          "mesh_id": 7452196078509729805,
+          "component_cab": "CAB-e45c8c3c63cd49feaf3ca853e58ed264",
+          "component_id": -2800991135044221465,
+          "reference_offset": 12,
+          "triangles": 2065
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        5
+      ],
+      "file": "8_5.npz",
+      "bounds": [
+        [
+          8149.115386962891,
+          -45.770408630371094,
+          5119.5009765625
+        ],
+        [
+          9233.411254882812,
+          647.373291015625,
+          6221.1258544921875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d7c4e11f660eb8e5971c8c1877e0dbb0",
+          "mesh_id": 1058015586262193830,
+          "component_cab": "CAB-b7f96eaa6f8e4760a289741b50e15062",
+          "component_id": 4761609559043528928,
+          "reference_offset": 12,
+          "triangles": 9659
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        6
+      ],
+      "file": "8_6.npz",
+      "bounds": [
+        [
+          8158.0262451171875,
+          22.931747436523438,
+          6082.10986328125
+        ],
+        [
+          9257.088989257812,
+          572.7385864257812,
+          7194.7252197265625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8b14ea745f14e1c3727416cff801036c",
+          "mesh_id": -246538901285730138,
+          "component_cab": "CAB-292359d2cfde439ec58f62125a093bad",
+          "component_id": 3857977392230104941,
+          "reference_offset": 12,
+          "triangles": 24336
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        7
+      ],
+      "file": "8_7.npz",
+      "bounds": [
+        [
+          8157.464782714844,
+          0.0,
+          7090.882049560547
+        ],
+        [
+          9251.907470703125,
+          437.2740173339844,
+          8252.99365234375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-632e59abd4fcac0ea8bf38053d6c2134",
+          "mesh_id": 2638729406470421287,
+          "component_cab": "CAB-ffc4633d330ffaf911d4417ff9a363e3",
+          "component_id": -3202525695572347313,
+          "reference_offset": 12,
+          "triangles": 10693
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        8
+      ],
+      "file": "8_8.npz",
+      "bounds": [
+        [
+          8094.941780090332,
+          27.894821166992188,
+          8129.4287757873535
+        ],
+        [
+          9258.114379882812,
+          524.4329223632812,
+          9264.012451171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f00fb23f98fdcf0db067050b3a5df4e3",
+          "mesh_id": -7002838474956288642,
+          "component_cab": "CAB-ebd393150833b8248e4120651a07233a",
+          "component_id": -1904401789861756083,
+          "reference_offset": 12,
+          "triangles": 13250
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        9
+      ],
+      "file": "8_9.npz",
+      "bounds": [
+        [
+          8192.0,
+          0.0,
+          9216.0
+        ],
+        [
+          9216.0,
+          200.0,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-011ad512c287b7ee6ea10da46e2e0751",
+          "mesh_id": -5646514662503249018,
+          "component_cab": "CAB-37001626adf0cc1a6ce1361d5506e0c0",
+          "component_id": 9068498933133386895,
+          "reference_offset": 12,
+          "triangles": 91
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        10
+      ],
+      "file": "8_10.npz",
+      "bounds": [
+        [
+          8192.0,
+          200.0,
+          10240.0
+        ],
+        [
+          9216.0,
+          200.0,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ac33dfbef21e3f63eed3fcfacef6fd1f",
+          "mesh_id": 6863119064256431212,
+          "component_cab": "CAB-6fce6878cd68ba913190b1359a362dd9",
+          "component_id": 6796542880926634218,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        11
+      ],
+      "file": "8_11.npz",
+      "bounds": [
+        [
+          8087.927619934082,
+          131.9943084716797,
+          11264.0
+        ],
+        [
+          9351.927490234375,
+          368.5227355957031,
+          12750.273681640625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-1c9164525c5aa47ede2406ea9a1f51cd",
+          "mesh_id": 6997064161816882330,
+          "component_cab": "CAB-1f8bc84fd2332929dd99b3cb2b649b62",
+          "component_id": 1156650899954597776,
+          "reference_offset": 12,
+          "triangles": 686
+        }
+      ]
+    },
+    {
+      "tile": [
+        8,
+        12
+      ],
+      "file": "8_12.npz",
+      "bounds": [
+        [
+          7976.402938842773,
+          153.447509765625,
+          12476.936477661133
+        ],
+        [
+          8498.274719238281,
+          253.35519409179688,
+          13044.960693359375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_8_12_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-4b001da6c080032dad3d793d201c1aab",
+          "mesh_id": -6496030676284333701,
+          "component_cab": "CAB-3b6f8dadd9248b407d628b2988e00b71",
+          "component_id": 6832152812714281030,
+          "reference_offset": 12,
+          "triangles": 124
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        0
+      ],
+      "file": "9_0.npz",
+      "bounds": [
+        [
+          9216.0,
+          200.0,
+          0.0
+        ],
+        [
+          10240.0,
+          200.0,
+          1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b1ef738231ba93a3c779492c3dd06adb",
+          "mesh_id": 8341232305211796683,
+          "component_cab": "CAB-92ba1e7446a31afd06bb1ca5c0d10c91",
+          "component_id": 7796226121283229062,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        1
+      ],
+      "file": "9_1.npz",
+      "bounds": [
+        [
+          9116.237678527832,
+          -27.254150390625,
+          1024.0
+        ],
+        [
+          10471.203125,
+          690.8792724609375,
+          2247.1727294921875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-5d3600ea6e6f42d692ee30c9d752e74d",
+          "mesh_id": 8613834097955715126,
+          "component_cab": "CAB-2eada4335be61c6c7e2fa56edc79ec69",
+          "component_id": -1531864790696565000,
+          "reference_offset": 12,
+          "triangles": 5539
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        2
+      ],
+      "file": "9_2.npz",
+      "bounds": [
+        [
+          9150.574523925781,
+          -22.93438720703125,
+          1983.2334594726562
+        ],
+        [
+          10419.66162109375,
+          701.9751586914062,
+          3129.665283203125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f6d7e7f1bf7432cc542f07ee94769685",
+          "mesh_id": -3284794369725079741,
+          "component_cab": "CAB-b6358d4060822008a00fbd636438a6ae",
+          "component_id": 2992595657934880309,
+          "reference_offset": 12,
+          "triangles": 8059
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        3
+      ],
+      "file": "9_3.npz",
+      "bounds": [
+        [
+          9150.955871582031,
+          -305.6839599609375,
+          2989.998908996582
+        ],
+        [
+          10317.906982421875,
+          317.02197265625,
+          4164.515380859375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-493830480ebe1ea6ca12983686ad2c0d",
+          "mesh_id": -7757513580775994538,
+          "component_cab": "CAB-f359e978a7e6b31b8dca0e03ca7a65be",
+          "component_id": 628415429278695857,
+          "reference_offset": 12,
+          "triangles": 8842
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        4
+      ],
+      "file": "9_4.npz",
+      "bounds": [
+        [
+          9140.474311828613,
+          -523.6348876953125,
+          4045.289981842041
+        ],
+        [
+          10460.03466796875,
+          541.8917236328125,
+          5183.41162109375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-cea7aff6f626ca8b848c7ca2235f80b2",
+          "mesh_id": 6620497393985213559,
+          "component_cab": "CAB-3926b1a7180734eb283f2a6a88df2305",
+          "component_id": -3227350205092242494,
+          "reference_offset": 12,
+          "triangles": 8916
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        5
+      ],
+      "file": "9_5.npz",
+      "bounds": [
+        [
+          9160.722717285156,
+          137.64962768554688,
+          5040.296844482422
+        ],
+        [
+          10296.072265625,
+          725.325439453125,
+          6214.5543212890625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-8cfe596f601fcc9e23945c99357f0396",
+          "mesh_id": -4656915456899116667,
+          "component_cab": "CAB-db331f4463b30fd565bcb46fcf0a20ac",
+          "component_id": 1818443158495885321,
+          "reference_offset": 12,
+          "triangles": 10817
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        6
+      ],
+      "file": "9_6.npz",
+      "bounds": [
+        [
+          9175.177307128906,
+          34.4813232421875,
+          6103.723655700684
+        ],
+        [
+          10303.966674804688,
+          641.7598876953125,
+          7231.5078125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-7a1708be0e0960a420db909b3a3b70fe",
+          "mesh_id": -1343403193973180165,
+          "component_cab": "CAB-15b1930fb79184f2f7e9bffa492147c7",
+          "component_id": 5706592610939594194,
+          "reference_offset": 12,
+          "triangles": 9909
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        7
+      ],
+      "file": "9_7.npz",
+      "bounds": [
+        [
+          9133.892547607422,
+          0.0,
+          7122.265930175781
+        ],
+        [
+          10240.0,
+          361.8776550292969,
+          8234.79833984375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f6e39ca192ec93e0e561bbf6d300f74e",
+          "mesh_id": -1855373631119167892,
+          "component_cab": "CAB-70504f80fc8008d825f6fee913af7fe2",
+          "component_id": 7851151437056183044,
+          "reference_offset": 12,
+          "triangles": 5632
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        8
+      ],
+      "file": "9_8.npz",
+      "bounds": [
+        [
+          9148.82650756836,
+          -63.712791442871094,
+          8145.928199768066
+        ],
+        [
+          10240.0,
+          365.7440185546875,
+          9216.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e133e78df59a199b290af62641a2cb3f",
+          "mesh_id": 607943398526401133,
+          "component_cab": "CAB-173e7ad7bfe161e9eab52fb4cc461336",
+          "component_id": -82357177865117891,
+          "reference_offset": 12,
+          "triangles": 3470
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        9
+      ],
+      "file": "9_9.npz",
+      "bounds": [
+        [
+          9216.0,
+          0.0,
+          9091.574172973633
+        ],
+        [
+          10240.0,
+          241.7835693359375,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c26c6fa63605e074f87a31f4b654bc0b",
+          "mesh_id": 5258553128431847048,
+          "component_cab": "CAB-195e29121eed8cca74d2cce99661e7b1",
+          "component_id": -2796763365276042948,
+          "reference_offset": 12,
+          "triangles": 195
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        10
+      ],
+      "file": "9_10.npz",
+      "bounds": [
+        [
+          9216.0,
+          199.99954223632812,
+          10240.0
+        ],
+        [
+          11264.009521484375,
+          200.00013732910156,
+          16383.98974609375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f55cb0a5c2593634897c2e1705e8b8d7",
+          "mesh_id": -6970765994915371001,
+          "component_cab": "CAB-555f58377d69d0927a7d5cfc15e5b1e6",
+          "component_id": 4308437799180240067,
+          "reference_offset": 12,
+          "triangles": 4
+        }
+      ]
+    },
+    {
+      "tile": [
+        9,
+        11
+      ],
+      "file": "9_11.npz",
+      "bounds": [
+        [
+          8936.575866699219,
+          106.0325927734375,
+          11525.07275390625
+        ],
+        [
+          9517.929748535156,
+          311.27154541015625,
+          12113.546691894531
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_9_11_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-f84d39694c30d6efcd4ecf08543aab49",
+          "mesh_id": -1369577083859518755,
+          "component_cab": "CAB-644084626ee1472402662415bc710e04",
+          "component_id": -1981135451857942908,
+          "reference_offset": 12,
+          "triangles": 145
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        -1
+      ],
+      "file": "10_-1.npz",
+      "bounds": [
+        [
+          11258.30029296875,
+          199.99957275390625,
+          -4095.974853515625
+        ],
+        [
+          16258.30419921875,
+          200.00027465820312,
+          -1015.5
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_-1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d76674066dae05437b94bbae9b29ebbb",
+          "mesh_id": 2545558982724304614,
+          "component_cab": "CAB-be6301e13b50701b0b7ccd4b7f62cb71",
+          "component_id": 8364075710621025819,
+          "reference_offset": 12,
+          "triangles": 32
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        0
+      ],
+      "file": "10_0.npz",
+      "bounds": [
+        [
+          10240.0,
+          200.0,
+          0.0
+        ],
+        [
+          11264.0,
+          200.0,
+          1024.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_0_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-a56b9a13d3a603a852cabb85b34e007f",
+          "mesh_id": 2333759766809631403,
+          "component_cab": "CAB-72292fbee24b38e5913a761f19684ef2",
+          "component_id": -7463014545016225442,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        1
+      ],
+      "file": "10_1.npz",
+      "bounds": [
+        [
+          10058.046661376953,
+          -168.86985778808594,
+          1024.0
+        ],
+        [
+          11360.51220703125,
+          497.3529968261719,
+          2169.583740234375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_1_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-abfe6c65ed7b6dbbd1165a166c53391b",
+          "mesh_id": -3579799784330567094,
+          "component_cab": "CAB-acf972d581262fca328bdbd66df02513",
+          "component_id": -1937428953346604195,
+          "reference_offset": 12,
+          "triangles": 2004
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        2
+      ],
+      "file": "10_2.npz",
+      "bounds": [
+        [
+          10160.874603271484,
+          -127.19005584716797,
+          1716.4671630859375
+        ],
+        [
+          11264.0,
+          596.2935791015625,
+          3072.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c21bb63359793743a1ce83f89f06304b",
+          "mesh_id": 392476678876529543,
+          "component_cab": "CAB-63e6a05d74e0c4f273414896cf14c146",
+          "component_id": -5145441006983625673,
+          "reference_offset": 12,
+          "triangles": 2501
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        3
+      ],
+      "file": "10_3.npz",
+      "bounds": [
+        [
+          10167.283401489258,
+          -93.0,
+          3072.0
+        ],
+        [
+          11264.0,
+          305.8119201660156,
+          4115.18701171875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c720d0c0f6bf6dc09ff12f6d791c8b8e",
+          "mesh_id": 40298356384426820,
+          "component_cab": "CAB-fb4ce53989866dff87cb79c80b1f1aa3",
+          "component_id": -1111246589963137123,
+          "reference_offset": 12,
+          "triangles": 2273
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        4
+      ],
+      "file": "10_4.npz",
+      "bounds": [
+        [
+          10116.098663330078,
+          -108.4999771118164,
+          4056.36279296875
+        ],
+        [
+          11264.0,
+          335.31573486328125,
+          5197.8497314453125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-759caff1c3b53880dd95ef5b23f52077",
+          "mesh_id": 3105018007956538284,
+          "component_cab": "CAB-30198c919c84d18230bf6b42e5dd15e5",
+          "component_id": -3060985610974788888,
+          "reference_offset": 12,
+          "triangles": 1729
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        5
+      ],
+      "file": "10_5.npz",
+      "bounds": [
+        [
+          10213.689432144165,
+          -55.38154602050781,
+          5041.9051513671875
+        ],
+        [
+          11264.0,
+          473.29156494140625,
+          6224.6448974609375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-2b60c63a6dc17e30010f907c261e9b05",
+          "mesh_id": -7607773090649543554,
+          "component_cab": "CAB-abc2963cc5abce0f127f049750d2337a",
+          "component_id": -3473666219645761428,
+          "reference_offset": 12,
+          "triangles": 3387
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        6
+      ],
+      "file": "10_6.npz",
+      "bounds": [
+        [
+          10195.427978515625,
+          29.654203414916992,
+          6054.428596496582
+        ],
+        [
+          11305.734008789062,
+          471.5660400390625,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-07f8a5099b54d5611467f7c56f712672",
+          "mesh_id": 7297632288693760646,
+          "component_cab": "CAB-a000badb1dc76d76c0c033f8602c7e87",
+          "component_id": -1331463739736111744,
+          "reference_offset": 12,
+          "triangles": 4140
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        7
+      ],
+      "file": "10_7.npz",
+      "bounds": [
+        [
+          10240.0,
+          0.0,
+          7168.0
+        ],
+        [
+          11313.22314453125,
+          269.7379150390625,
+          8233.94873046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-03f05a6ffee21af498a64388965e1200",
+          "mesh_id": 4973571229675626204,
+          "component_cab": "CAB-18979bc6b55eeb857ee8a3f12feeee57",
+          "component_id": -5253131878286115565,
+          "reference_offset": 12,
+          "triangles": 1317
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        8
+      ],
+      "file": "10_8.npz",
+      "bounds": [
+        [
+          10000.871551513672,
+          -11.509490966796875,
+          8047.299987792969
+        ],
+        [
+          11394.312255859375,
+          357.3511657714844,
+          9286.829467773438
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-790bf3e3c0137182ccfd483659332ee8",
+          "mesh_id": -5617504960922876561,
+          "component_cab": "CAB-4e8af5d71cc658697504cda9a067bf91",
+          "component_id": 2451699481992230875,
+          "reference_offset": 12,
+          "triangles": 6117
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        9
+      ],
+      "file": "10_9.npz",
+      "bounds": [
+        [
+          10240.0,
+          -27.142284393310547,
+          8989.76449584961
+        ],
+        [
+          11264.0,
+          310.06475830078125,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b5ee2b30413e0bb1fce64c0490edd8e7",
+          "mesh_id": -6226108041466593976,
+          "component_cab": "CAB-f76b74c88a068c670f67fc70198ca227",
+          "component_id": -4572285845328850682,
+          "reference_offset": 12,
+          "triangles": 466
+        }
+      ]
+    },
+    {
+      "tile": [
+        10,
+        10
+      ],
+      "file": "10_10.npz",
+      "bounds": [
+        [
+          10240.0,
+          200.0,
+          10240.0
+        ],
+        [
+          11264.0,
+          200.0,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_10_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-3666ae5041b10d772d0a5ba704e5e5e7",
+          "mesh_id": 1185745607823012957,
+          "component_cab": "CAB-5904e188f3d599ba32a9be747f459e30",
+          "component_id": 2115165446805571974,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        -2
+      ],
+      "file": "11_-2.npz",
+      "bounds": [
+        [
+          7168.31005859375,
+          199.99981689453125,
+          -4096.079833984375
+        ],
+        [
+          11264.41015625,
+          200.00038146972656,
+          -2046.8798828125
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_-2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9044eaf2c50d46a7c176036cb04773a7",
+          "mesh_id": 2433603772647048760,
+          "component_cab": "CAB-bed05d9a7cf3b20972314da2175e4c4b",
+          "component_id": -8889548905545495392,
+          "reference_offset": 12,
+          "triangles": 32
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        2
+      ],
+      "file": "11_2.npz",
+      "bounds": [
+        [
+          11264.0009765625,
+          199.99954223632812,
+          -1024.003662109375
+        ],
+        [
+          16384.0029296875,
+          200.00030517578125,
+          3071.998046875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-c2edccf5ab7edbe7ad7d073061b2ce8b",
+          "mesh_id": -5858634477295655272,
+          "component_cab": "CAB-0fd9e785691f45ff8eeca98d48c174fb",
+          "component_id": -7190167677157490897,
+          "reference_offset": 12,
+          "triangles": 32
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        3
+      ],
+      "file": "11_3.npz",
+      "bounds": [
+        [
+          11264.0,
+          200.0,
+          3072.0
+        ],
+        [
+          12288.0,
+          200.0,
+          4096.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-70677567466ed28e2c567f94aa04d6c2",
+          "mesh_id": 462762502952209377,
+          "component_cab": "CAB-328bd557703f6b318fac08f8b3551545",
+          "component_id": 6748113247801572825,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        4
+      ],
+      "file": "11_4.npz",
+      "bounds": [
+        [
+          11264.0,
+          200.0,
+          4096.0
+        ],
+        [
+          12288.0,
+          200.0,
+          5120.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-aaa8cf71a35e4ada34eb432b65401be5",
+          "mesh_id": 6012726193656594745,
+          "component_cab": "CAB-3b0e260e6ea356caf4db38fc871307d2",
+          "component_id": -3331021312814089336,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        5
+      ],
+      "file": "11_5.npz",
+      "bounds": [
+        [
+          11263.999999970198,
+          0.0,
+          5120.0
+        ],
+        [
+          12288.0,
+          201.56076049804688,
+          6144.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-e33f481c82d21570e82faa21bd188cd7",
+          "mesh_id": -5983746863645762374,
+          "component_cab": "CAB-5cd1f93a8cb1bffc7e792c4fff0bb45b",
+          "component_id": -6803084694325616221,
+          "reference_offset": 12,
+          "triangles": 81
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        6
+      ],
+      "file": "11_6.npz",
+      "bounds": [
+        [
+          11133.856750488281,
+          -13.874176025390625,
+          6039.7353439331055
+        ],
+        [
+          12309.203002929688,
+          378.8890686035156,
+          7268.0477294921875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b4d4efe59588241ef5c116c79fd21c40",
+          "mesh_id": -8539080015173435101,
+          "component_cab": "CAB-b671dd1945188d9a94ee3865e24b028d",
+          "component_id": 1192164085067043228,
+          "reference_offset": 12,
+          "triangles": 2590
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        7
+      ],
+      "file": "11_7.npz",
+      "bounds": [
+        [
+          11264.0,
+          -19.295761108398438,
+          7087.927925109863
+        ],
+        [
+          12385.458740234375,
+          331.9830322265625,
+          8192.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-628f7af57d48a42d80aa8633ce5e22b9",
+          "mesh_id": -89565505300472408,
+          "component_cab": "CAB-1af3237576adb88393dd3fbe1b91315a",
+          "component_id": -3916093179276961065,
+          "reference_offset": 12,
+          "triangles": 953
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        8
+      ],
+      "file": "11_8.npz",
+      "bounds": [
+        [
+          11264.0,
+          0.0,
+          8192.0
+        ],
+        [
+          12288.0,
+          272.5020751953125,
+          9216.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-88201eb528badd7007429331a297ae3e",
+          "mesh_id": 4402744055030808748,
+          "component_cab": "CAB-1416edb737104e74950cf5176218896b",
+          "component_id": -7179797629599087980,
+          "reference_offset": 12,
+          "triangles": 1173
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        9
+      ],
+      "file": "11_9.npz",
+      "bounds": [
+        [
+          11264.0,
+          200.0,
+          9216.0
+        ],
+        [
+          12288.0,
+          200.0,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fd32517f5b2cc98cb93af4e010edae2a",
+          "mesh_id": 8305579871277934456,
+          "component_cab": "CAB-38e496d83a4c5b22d5359e4881fc5b92",
+          "component_id": -6528512991203109983,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        11,
+        10
+      ],
+      "file": "11_10.npz",
+      "bounds": [
+        [
+          11264.0,
+          199.99954223632812,
+          10240.0
+        ],
+        [
+          13312.009521484375,
+          200.00013732910156,
+          16383.98974609375
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_11_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ded315bbe5f4d7e947b4d912c27b08c6",
+          "mesh_id": -7426949227810418424,
+          "component_cab": "CAB-45faa248c12cdb51f2e8b76c031b3510",
+          "component_id": -3994886217334800578,
+          "reference_offset": 12,
+          "triangles": 4
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        2
+      ],
+      "file": "12_2.npz",
+      "bounds": [
+        [
+          13263.0,
+          199.99981689453125,
+          3053.0
+        ],
+        [
+          16385.2119140625,
+          200.00030517578125,
+          5122.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_2_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-af3fdb8afe0031a3056b4ede10743f87",
+          "mesh_id": -3742737813518817817,
+          "component_cab": "CAB-489affa2422c3aeab1faf40037b444ca",
+          "component_id": -7969460332027376109,
+          "reference_offset": 12,
+          "triangles": 32
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        3
+      ],
+      "file": "12_3.npz",
+      "bounds": [
+        [
+          12206.088569641113,
+          -13.11651611328125,
+          3047.1834716796875
+        ],
+        [
+          13321.030395507812,
+          375.3518981933594,
+          4210.393310546875
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_3_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-fdf545b27493ed8b93563997a2dd469e",
+          "mesh_id": 5269484504184072057,
+          "component_cab": "CAB-4b4819a9e67978cc68bfce88a40d2066",
+          "component_id": 7990544832279463766,
+          "reference_offset": 12,
+          "triangles": 3897
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        4
+      ],
+      "file": "12_4.npz",
+      "bounds": [
+        [
+          12288.0,
+          200.0,
+          4096.0
+        ],
+        [
+          13312.0,
+          200.0,
+          5120.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_4_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-20baf88e8b87f5ca0ed7d7bb4d9a0351",
+          "mesh_id": -8615610311226466460,
+          "component_cab": "CAB-11be6f50150b58a2ba1ce07876056e17",
+          "component_id": -8126354468865986088,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        5
+      ],
+      "file": "12_5.npz",
+      "bounds": [
+        [
+          12288.0,
+          199.9994354248047,
+          5120.0
+        ],
+        [
+          16383.990234375,
+          200.00030517578125,
+          11264.009765625
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_5_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-d077dc7776810778cad51570d5a81eda",
+          "mesh_id": -948249874814622169,
+          "component_cab": "CAB-a18a3875a24cad003288ff890cafcea0",
+          "component_id": -1893100391642880496,
+          "reference_offset": 12,
+          "triangles": 4
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        6
+      ],
+      "file": "12_6.npz",
+      "bounds": [
+        [
+          12288.0,
+          200.0,
+          6144.0
+        ],
+        [
+          13312.0,
+          200.0,
+          7168.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_6_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-5236661219e3755a59f3ab809f78374a",
+          "mesh_id": -6263852871975687055,
+          "component_cab": "CAB-e82d2661702b5a4388073f5e74dfc744",
+          "component_id": -2985078618340757033,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        7
+      ],
+      "file": "12_7.npz",
+      "bounds": [
+        [
+          12274.398574829102,
+          28.173919677734375,
+          7168.0
+        ],
+        [
+          13312.0,
+          237.36358642578125,
+          8212.118530273438
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_7_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-9813239dbdaf976cd45bd13d40eb7da6",
+          "mesh_id": -1076695704413418649,
+          "component_cab": "CAB-8247f5756671d1538df14112ed9d6534",
+          "component_id": -5461120470860159193,
+          "reference_offset": 12,
+          "triangles": 562
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        8
+      ],
+      "file": "12_8.npz",
+      "bounds": [
+        [
+          12288.0,
+          111.51619720458984,
+          8192.0
+        ],
+        [
+          13312.0,
+          237.47889709472656,
+          9216.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_8_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-37f00d6001a36a17ba598f4f037b5da6",
+          "mesh_id": -6104695143505487019,
+          "component_cab": "CAB-0423535ee9243e8db72e46e35c5b8765",
+          "component_id": 6567695655042419309,
+          "reference_offset": 12,
+          "triangles": 104
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        9
+      ],
+      "file": "12_9.npz",
+      "bounds": [
+        [
+          12288.0,
+          200.0,
+          9216.0
+        ],
+        [
+          13312.0,
+          200.0,
+          10240.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_9_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-b4810c6dc25b51d33328021f9f268a2e",
+          "mesh_id": -3677395939216553416,
+          "component_cab": "CAB-0a57e771a687bd7c117e6e8a5cefe244",
+          "component_id": -8293945531572142721,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    },
+    {
+      "tile": [
+        12,
+        10
+      ],
+      "file": "12_10.npz",
+      "bounds": [
+        [
+          12288.0,
+          200.0,
+          10240.0
+        ],
+        [
+          13312.0,
+          200.0,
+          11264.0
+        ]
+      ],
+      "pieces": [
+        {
+          "name": "BigWorld_12_10_Constant_HLOD_Lod0",
+          "mesh_cab": "cab-ca30bc33cf09cc07fbf1b0471a9c27a6",
+          "mesh_id": -7037987160212976662,
+          "component_cab": "CAB-d26f25943f2a1aaf7feacc7775c95f2f",
+          "component_id": 6130830101643795850,
+          "reference_offset": 12,
+          "triangles": 2
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "cab": "cab-4439e82d02c36493c6a88e3a927babc9",
+      "name": "BigWorld_-7_-2_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-7_-2_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-6e177870f112fb369cffe5603fb704f1",
+      "name": "BigWorld_-7_-1_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-7_-1_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-c0e652dfd8e45e4ea3152994f9bcc126",
+      "name": "BigWorld_-6_-5_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-6_-5_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-3f9e4979d6523ae4abafbe9d887a8bbe",
+      "name": "BigWorld_-6_-2_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-6_-2_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-899c170836d0754d404897cf42af927b",
+      "name": "BigWorld_-6_-1_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-6_-1_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-e94608841fa6775c33c24afade3c491d",
+      "name": "BigWorld_-5_12_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-5_12_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-b4826402a3a24f7f5491c24263163ce3",
+      "name": "BigWorld_-4_0_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-4_0_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-5e744155f2ba0d490935089ffd17cd45",
+      "name": "BigWorld_-4_1_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-4_1_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-b255c29a32e88f7739530db5ab244e2b",
+      "name": "BigWorld_-4_2_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-4_2_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-bd805148c728882ab25d2ff93e477fec",
+      "name": "BigWorld_-4_12_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-4_12_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-e6b5d292275cf5e8f127e62f911c2599",
+      "name": "BigWorld_-3_-2_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-3_-2_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-31c3cd2f70146575b87f85829d9651d2",
+      "name": "BigWorld_-3_-1_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-3_-1_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-b8db31fe736de8e6a96f504b5b198b1e",
+      "name": "BigWorld_-3_12_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-3_12_Constant_HLOD_Lod0: expected one actual mesh PPtr, got []"
+    },
+    {
+      "cab": "cab-b38ab494fa7eb37d717af02dd939b231",
+      "name": "BigWorld_-2_-2_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-2_-2_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-d5836078919d13fd1ec2cf25e993a09a",
+      "name": "BigWorld_-2_10_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-2_10_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-548ccbd6624be568e40a0d624c2ba208",
+      "name": "BigWorld_-1_-4_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-1_-4_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-06b0939395ee764717e43dcd9e361043",
+      "name": "BigWorld_-1_-3_Constant_HLOD_Lod0",
+      "reason": "BigWorld_-1_-3_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-ded0aa16216726b2cf4ef3d7171f2a80",
+      "name": "BigWorld_0_-4_Constant_HLOD_Lod0",
+      "reason": "BigWorld_0_-4_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-fd6ab7c0ba2727492de44abc22fbc533",
+      "name": "BigWorld_0_-3_Constant_HLOD_Lod0",
+      "reason": "BigWorld_0_-3_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-ca3950f01e53a5bbcca76cf0d5d39e8e",
+      "name": "BigWorld_0_10_Constant_HLOD_Lod0",
+      "reason": "BigWorld_0_10_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-6830bfb3a167c6c27699bbef299bd485",
+      "name": "BigWorld_1_-4_Constant_HLOD_Lod0",
+      "reason": "BigWorld_1_-4_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-e8219cc96b9ea03df38176b760e33748",
+      "name": "BigWorld_2_7_Constant_HLOD_Lod0",
+      "reason": "BigWorld_2_7_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-80ada297351f7f07b130ceeefd16dcbc",
+      "name": "BigWorld_4_11_Constant_HLOD_Lod0",
+      "reason": "BigWorld_4_11_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-975b5673245cba27b386e10485e8e69f",
+      "name": "BigWorld_5_11_Constant_HLOD_Lod0",
+      "reason": "BigWorld_5_11_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-9615ac0ac65dd3498280498c5d83cef2",
+      "name": "BigWorld_6_14_Constant_HLOD_Lod0",
+      "reason": "BigWorld_6_14_Constant_HLOD_Lod0: expected one MeshFilter, got 0"
+    },
+    {
+      "cab": "cab-26cb29d7fd1779ad889f815c5878cb15",
+      "name": "BigWorld_7_12_Constant_HLOD_Lod0",
+      "reason": "BigWorld_7_12_Constant_HLOD_Lod0: expected one actual mesh PPtr, got []"
+    },
+    {
+      "cab": "cab-4f3dbe5d80d74944161e0894a1efc4a8",
+      "name": "BigWorld_7_13_Constant_HLOD_Lod0",
+      "reason": "BigWorld_7_13_Constant_HLOD_Lod0: expected one actual mesh PPtr, got []"
+    },
+    {
+      "cab": "cab-4ca15a60355039ff55f804d999468001",
+      "name": "BigWorld_8_-1_Constant_HLOD_Lod0",
+      "reason": "BigWorld_8_-1_Constant_HLOD_Lod0: expected one actual mesh PPtr, got []"
+    }
+  ],
+  "sources": [
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\02032498.blk",
+      "sha256": "caaa364d8d827e620ed5cfdd2440c4ac10d8b29e48edd870b768e46021a07ce0",
+      "directory": "02032498"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\02094476.blk",
+      "sha256": "401bf3b15fcd8687e0a1ed4ac97798577e557c7d95496fb1fcd16e10d57f2a8d",
+      "directory": "02094476"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\02725072.blk",
+      "sha256": "3623624070eedae7ac29dedf269f053d7692ca00f61bf0767daf9dedb26dbd74",
+      "directory": "02725072"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\02904563.blk",
+      "sha256": "2d145edf1c635846de036f33d97ad491152caf156be42672f2cdc49fa50cd286",
+      "directory": "02904563"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\03214986.blk",
+      "sha256": "10eea49e6b568e5f67acdbb1ef43611e5e39e10bf6ac7d33b8937ddb54f122db",
+      "directory": "03214986"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\03389443.blk",
+      "sha256": "644c2d4fa0b62bdc533f5a04fbb91ccbcef3320ac573cd3b81e120dc60eb65e5",
+      "directory": "03389443"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\03983187.blk",
+      "sha256": "8bf7c42826bab349f43ce11916e36a08b26624afc08da8632a891690b98633d2",
+      "directory": "03983187"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04102899.blk",
+      "sha256": "60ff2c8bf343e95152d8e034650d2a455daefb7c8dfb219735f2e69f696b36de",
+      "directory": "04102899"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\04973743.blk",
+      "sha256": "2b4fcd81357a3e9613266d89b86d6732127d5570804bafb207ca74ef2862ff10",
+      "directory": "04973743"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\05497902.blk",
+      "sha256": "aadae2664e77cbc4c851695f93b60ae7650e1f7d939f05d9a4c5cc42403a1047",
+      "directory": "05497902"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\05754431.blk",
+      "sha256": "3f0c6cbea4867fcd0b535e1dd935011e6e5e9f57676ba7e761a56306eb6eaf2b",
+      "directory": "05754431"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\05851740.blk",
+      "sha256": "4ac60b26f788893fec284d11924a65aba51a2ea49f03fc4383f85a66d6ae1586",
+      "directory": "05851740"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\05967180.blk",
+      "sha256": "95a1031494c62124eec66759be79bf6b65dc168a2c6b2c430a3f9be69c4797c4",
+      "directory": "05967180"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\06518469.blk",
+      "sha256": "057d31dcf819897703aba71679562ceaef9aa665efc09ebf31029477503d56ed",
+      "directory": "06518469"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\06703886.blk",
+      "sha256": "9eda0f470a1d5dea2006a91467f1da0a0a5f4ad945ad6ee5a97728a1e533f102",
+      "directory": "06703886"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\08609329.blk",
+      "sha256": "132bc6c235c979f7d4a3de221632afb25b83439c13fe362845e56a7871a4d8a8",
+      "directory": "08609329"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\08701331.blk",
+      "sha256": "b1d207daaad21b5e3af9a18f5ff225eeb13d5e2e49f7736aec23dac6497bf4bf",
+      "directory": "08701331"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\09167763.blk",
+      "sha256": "8948d12ca4fd4351601aff2ca92a9535c7dd8f275565da7eb5bfcfd3d13c7e31",
+      "directory": "09167763"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\10608896.blk",
+      "sha256": "eb5b0f29daa4910bda357156507488a044060bddea79ada5d64fd0dea0a1a934",
+      "directory": "10608896"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\10867523.blk",
+      "sha256": "8591dbe22f4defdc16bad2f6b9a49aeee0d0ac3322c4acf3440a25639c173372",
+      "directory": "10867523"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\11206375.blk",
+      "sha256": "fc073b567d3b71edcc21c9653b84126836225052427db307f082a643d04e9c79",
+      "directory": "11206375"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\11557121.blk",
+      "sha256": "35a52a988b97abe952e7a5d60287ac0d6b54a6875184aef95633f05b7e705b01",
+      "directory": "11557121"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\13343891.blk",
+      "sha256": "02c8731179fc42e699dc0c63ac5058699d34edb71661e483772b0c5d0edbec4c",
+      "directory": "13343891"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\14455883.blk",
+      "sha256": "6a8367dfb4d743b3dd92cbb079a1305834b461791bf4f79edf54db66d710d576",
+      "directory": "14455883"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\14688771.blk",
+      "sha256": "1fd2fe616559fa86c69bf79a06663a3c401156d2ced3d352fcbf598ea0f489a5",
+      "directory": "14688771"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\15245858.blk",
+      "sha256": "5da394723fbfdc317c24f63cf078c851643ad6427dc5b85205b9d94466b8304f",
+      "directory": "15245858"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\15621601.blk",
+      "sha256": "6ee520a78c38277c861853c6e433a52624079d6badbfb960737adbe95bf81a92",
+      "directory": "15621601"
+    },
+    {
+      "source": "E:\\MHY\\miHoYo Launcher\\games\\Genshin Impact Game\\YuanShen_Data\\StreamingAssets\\AssetBundles\\blocks\\00\\16187642.blk",
+      "sha256": "f12a65a506ae2c7708ad5f885ff9e36c4c5dee343cb924fac8e65ade5191a4a8",
+      "directory": "16187642"
+    }
+  ],
+  "extra_sources": [
+    {
+      "directory": "D:\\MyProject\\MyGI\\terrain-lab\\runs\\client-mondstadt-city-prefab-01",
+      "source": "D:\\MyProject\\MyGI\\terrain-lab\\assets\\client-sample\\06703886.blk",
+      "sha256": "9eda0f470a1d5dea2006a91467f1da0a0a5f4ad945ad6ee5a97728a1e533f102"
+    },
+    {
+      "directory": "D:\\MyProject\\MyGI\\terrain-lab\\runs\\client-mondstadt-city-01",
+      "source": "D:\\MyProject\\MyGI\\terrain-lab\\assets\\client-sample\\08480638.blk",
+      "sha256": "4bc6ab201dd09c643006ff7628c2e2485b2ac0205e8ced76c396b21ad315dbfa"
+    }
+  ],
+  "coordinate_frame": "Unity Teyvat world XYZ; original HLOD vertices and prefab transforms",
+  "limitations": [
+    "Simplified client HLOD render proxy, NOT physical collision",
+    "All vertical intersections retained; no runtime layer or avatar altitude selected",
+    "MeshFilter references parsed; HLOD excludes some small objects and states"
+  ],
+  "accepted_pieces": 258,
+  "triangles": 1105205
+}

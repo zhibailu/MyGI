@@ -1,0 +1,50 @@
+[
+  {
+    "rva": "0x866d7e0",
+    "role": "EntityReplayBehaviour 中的攀爬横纵参数引用",
+    "evidence": "解码后的所属类型明文为 MoleMole.EntityReplayBehaviour；引用 ClimbHor、ClimbVer。",
+    "scope": "回放行为；不能据此推断实时角色控制算法。"
+  },
+  {
+    "rva": "0x117211c0",
+    "role": "攀爬相关名称的静态初始化",
+    "evidence": "所属方法为 .cctor；集中引用 Climb、ClimbHor、ClimbVer、ClimbMoveState。",
+    "scope": "名称与参数索引入口；不是墙面运动函数。"
+  },
+  {
+    "rva": "0x105b2980",
+    "role": "包含攀爬角度参数的构造函数",
+    "evidence": "所属方法为 .ctor；引用 ClimbAngle、ClimbTurnAngle。",
+    "scope": "可追踪参数消费者；构造字段不证明实际碰撞规则。"
+  },
+  {
+    "rva": "0x12ed8650",
+    "role": "读取 ClimbHor、ClimbVer 并产生状态位的函数",
+    "evidence": "从同一对象读取两个命名浮点参数，比较阈值后写入 this+0x1bc；原生指令可复查。",
+    "scope": "已观察到参数消费；所属状态的原始名称、运动位移与碰撞职责待进一步追踪。"
+  },
+  {
+    "rva": "0x1059ab40",
+    "role": "Climbing wall-frame transform and collision probes",
+    "evidence": "AKCCLHMGNDJ.DHGNNBBDKJI (method 555682): this+0x1a8 is the contact normal; projects Vector3.up onto its plane, calls engine LookRotation at 0x1458930 with -normal, rotates local motion this+0x3b8; subsequent reacquisition rays use -normal including Y. Vector3.get_up 0x1a203160 confirms the up constant.",
+    "scope": "Ported frame/local-motion transform and motion-direction-first, then full-normal reacquisition probe order/directions. Animation-provided local motion, corner fallback, configured distances/slope thresholds, transition and mantle conditions are not fully ported; no claim of whole-controller equivalence."
+  },
+  {
+    "rva": "0x10582710",
+    "role": "Climb input direction approaches target with configuration-dependent acceleration",
+    "evidence": "Current 2D input this+0x35c approaches target this+0x1e0 by a bounded vector step. Step size uses config+0x284, config+0xa0, direction dot product, context scale and frame delta.",
+    "scope": "Preserved for offline follow-up. Configuration field identities and input/animation call chain need validation before runtime adoption; no invented acceleration constant."
+  },
+  {
+    "rva": "0xac3b7f0",
+    "role": "VCHumanoidMove.get_maxClimbSlope",
+    "evidence": "Reads config+0x10c from the active override (this+0x968) or the global movement configuration. Controller call sites compare the surface angle to this value.",
+    "scope": "Getter recovered, value not recovered. Do not hard-code a universal climbing angle."
+  },
+  {
+    "rva": "0x983c0b0",
+    "role": "Surface angle relative to actor-transformed world up",
+    "evidence": "Normalizes the supplied vector and the transformed up vector, clamps their dot product to [-1,1], then acos times radians-to-degrees.",
+    "scope": "Angle helper used by climb slope tests; not sufficient by itself to prove attachment or mantle reachability."
+  }
+]
