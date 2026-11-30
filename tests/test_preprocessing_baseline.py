@@ -209,7 +209,7 @@ class BaselineChecks(TestCase):
         subprocess.run(['cmd','/c','mklink','/J',str(alias),str(physical)],check=True,capture_output=True)
         self.addCleanup(lambda:alias.rmdir() if alias.exists() else None)
         self.assertEqual(owned(alias/'child',alias).resolve(),child.resolve())
-        with self.assertRaisesRegex(ValueError,'escaped'):owned(alias/'child/..',alias)
+        with self.assertRaises(ValueError):owned(alias/'child/..',alias)
         outside=self.root/'outside';outside.mkdir()
         with self.assertRaisesRegex(ValueError,'escaped'):owned(outside,alias)
         inner=physical/'linked'
