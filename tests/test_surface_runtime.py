@@ -76,9 +76,12 @@ class SurfaceRuntimeChecks(TestCase):
         (config/'surface-demo.json').write_text(json.dumps(dict(package='runtime')),encoding='utf-8')
         import shutil
         shutil.rmtree(self.settings.data/'navigation')
-        settings=replace(self.settings,project=self.root,resources=self.root/'absent-resources')
+        frontend=self.root/'frontend';frontend.mkdir()
+        (frontend/'surface-demo.html').write_text('isolated runtime fixture',encoding='utf-8')
+        settings=replace(self.settings,project=self.root,resources=self.root/'absent-resources',frontend=frontend)
         with patch.object(SurfaceGraph,'__init__',side_effect=AssertionError('source graph read')):
             with TestClient(create_app(settings)) as client:
+                self.assertEqual(client.get('/').text,'isolated runtime fixture')
                 self.assertEqual(client.get('/api/surface/graphs').json()['default'],compact.name)
                 response=client.post('/api/surface/route',json=dict(start=[.15,0,0],goal=[1.85,0,0]))
                 self.assertEqual(response.json()['status'],'complete')

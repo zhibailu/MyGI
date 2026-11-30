@@ -9,8 +9,8 @@ jobs:
   cpu:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           version: "0.11.26"
           enable-cache: true
@@ -24,7 +24,7 @@ jobs:
           test_preprocessing test_preprocessing_baseline test_preprocessing_swimming
           test_resource_index
           test_runtime_restore
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: "22"
           cache: npm
