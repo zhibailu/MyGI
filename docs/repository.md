@@ -1,6 +1,6 @@
 # 仓库与成品交付
 
-Git 保存业务源码、测试、必要的测试夹具、配置、运动参数及其依据。根 README 由作者人工维护。Python 依赖由 `pyproject.toml` 与 `uv.lock` 管理；前端和 C# 工具各自保留锁文件。
+Git 保存业务源码、测试、必要的测试夹具、配置、运动参数及其依据。GitHub 首页由根 `README.md` 提供，作者人工维护的需求与设计笔记保存在 [DEVELOPER_README.md](../DEVELOPER_README.md)。Python 依赖由 `pyproject.toml` 与 `uv.lock` 管理；前端和 C# 工具各自保留锁文件。
 
 不提交本机 Python/Node/CUDA 环境、第三方 SDK、原始解包资源、制作候选和认证缓存、运行记录或个人配置。CUDA 后端源码和可选依赖声明属于源码，不能随环境文件一起排除。现有真实场景测试夹具用于回归验证，保留在测试目录。
 

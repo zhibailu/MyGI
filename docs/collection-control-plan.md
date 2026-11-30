@@ -1,6 +1,6 @@
 # 采集与控制约定
 
-根 README 为人工维护的需求依据；本文件只记录采集职责。运动规则统一见[导航设计](navigation-scene-plan.md)，运行与输入占用见[工程架构](project-architecture.md)。
+[DEVELOPER_README.md](../DEVELOPER_README.md) 为人工维护的需求依据；本文件只记录采集职责。运动规则统一见[导航设计](navigation-scene-plan.md)，运行与输入占用见[工程架构](project-architecture.md)。
 
 1. 流程为规划、传送落地定位、宏观导航、近点识别、F/OCR 交互、结果确认、记录。相关素材 F 已亮起时立即交互，不继续视觉对准。
 2. 远处按坐标导航，近处用目标识别接近；坐标 ID、视觉目标与采摘记录明确关联。已处理目标不重复追逐。

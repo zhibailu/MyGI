@@ -6,7 +6,7 @@
 
 | 部分 | 必需内容与取得方式 |
 | --- | --- |
-| 源码与配置 | Git 中的 `src/`、`config/`、`data/` 中的坐标与参数来源、`scenarios/`、前端及工具源码、依赖锁文件。`data/navigation/` 是制作侧预处理资源，`data/runtime/` 是编译后的发行资源，均不入 Git。根 README 与既有 data 原件只读；新增 `data/reference/` 保留独立来源资料。不要带开发者的 `config/local.toml`。 |
+| 源码与配置 | Git 中的 `src/`、`config/`、`data/` 中的坐标与参数来源、`scenarios/`、前端及工具源码、依赖锁文件。`data/navigation/` 是制作侧预处理资源，`data/runtime/` 是编译后的发行资源，均不入 Git。人工维护的 `DEVELOPER_README.md` 与既有 data 原件只读；新增 `data/reference/` 保留独立来源资料。不要带开发者的 `config/local.toml`。 |
 | Python 环境 | 按根 `pyproject.toml`、`uv.lock` 安装；不复制 `.venv`。完整实机依赖含 CUDA 库；独立导航使用navigation依赖组与.venv-navigation，不安装GPU/识别环境。不能把开发环境大小当作地图大小。 |
 | 网页 | 从 `frontend/` 的锁文件构建 `frontend/dist/`，运行只需要 dist，不需要 node_modules。 |
 | 原始场景与导航 | 只取 `config/scenes.toml` 注册的包及其绑定导航；清单继续展开 mesh、chunk、物体表和实际引用的水域文件。已有包另行提供，不在源码 Git 中；无需整个 client-data。 |

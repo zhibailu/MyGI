@@ -67,7 +67,7 @@ surface-build记录标准制作根中的自包含维护基线；活动包独立�
 | 历史证据 | `artifacts/runs/<id>/`、`artifacts/verification/`、`artifacts/legacy/`；原件保留 |
 | 迁移身份与映射 | `artifacts/migration/resources.jsonl`、`docs/resource-migration.json`、`docs/source-migration.json`、`docs/resource-locations.json` |
 
-根 README 人工维护，AI 只读；权威 data 与解包原件保留。场景包使用新版本目录，不覆盖出处。新机器需另行准备资源和 SDK，源码克隆不包含本机大资源或真实状态。`config/local.toml` 存放不入 Git 的本机配置；当前 SIFT 和 OCR 资源分别位于 `E:/BetterGI/Assets/Map/Teyvat`、`E:/BetterGI/Assets/Model/PaddleOCR`。
+`DEVELOPER_README.md` 人工维护，AI 只读；权威 data 与解包原件保留。场景包使用新版本目录，不覆盖出处。新机器需另行准备资源和 SDK，源码克隆不包含本机大资源或真实状态。`config/local.toml` 存放不入 Git 的本机配置；当前 SIFT 和 OCR 资源分别位于 `E:/BetterGI/Assets/Map/Teyvat`、`E:/BetterGI/Assets/Model/PaddleOCR`。
 
 ## 依赖与离线工具
 

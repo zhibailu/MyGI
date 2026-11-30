@@ -17,7 +17,7 @@ trees = ["frontend/dist"]
 # expanded from config/scenes.toml and the bound build.json, not directory copies.
 [runtime]
 files = [
-  "README.md", "pyproject.toml", "uv.lock",
+  "README.md", "DEVELOPER_README.md", "pyproject.toml", "uv.lock",
   "config/defaults.toml", "config/scenes.toml", "config/stamina-visual.toml",
   "config/traveler-motion-trial.toml", "config/planning-resources.toml", "config/resource-index.toml",
   "data/reference/planning-motion-evidence.json",

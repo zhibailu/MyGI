@@ -1,6 +1,6 @@
 # MyGI 工程架构
 
-目标是精确定位问题，让下一次修改集中于一个能力及其明确契约。本地网页控制台统一模型、规划、执行与回放；根 README 为人工维护的需求依据，AI 只读。
+目标是精确定位问题，让下一次修改集中于一个能力及其明确契约。本地网页控制台统一模型、规划、执行与回放；[DEVELOPER_README.md](../DEVELOPER_README.md) 为人工维护的需求依据，AI 只读。
 
 资源的使用者交付边界以[资源索引](resources.md)为准：运行清单追踪注册场景及其传递依赖，地图制作、研究、环境和个人证据不整体进入运行包；未列入运行包不等于可删除。
 
@@ -127,7 +127,7 @@ artifacts/                       # 证据、恢复点及隔离研究，不进入
 - 查询不导入构建器、旧Planner或执行器；正式src不反向导入tools。旧入口文件移除，不保留转发模块。旧navigation/surface.py与新包同名，因此仅将旧文件改名ground_surface.py并更新neighborhood的引用，旧算法不变。
 - 图内连接的认证与否决归离线构建，运行图只读，不验证或写回连接。graph共用结果描述与并行边索引；并行边按时间竞争，不能被CSR重复项相加。滑翔与攻击下降输出为独立动作，连续体力不因折点恢复。旧六点来源兼容仅在构建读取器。
 - storage统一读写三个预处理阶段。生成坐标采用1厘米网格、区块原点及共享点索引；精确残差恢复接触位置，避免舍入把胶囊推入地面或墙面。查询拿到的坐标与原计算结果一致；原几何、法线、计时和体力不量化。已有全精度图仍可读取。不能将厘米编码误解为允许碰撞判定穿透1厘米。
-- query保留任意点接入、Dijkstra和非支配时间/体力标签；只验证端点局部接入，不现场补图。所有动作随时竞争、可以重复；默认以时间换算等效地面路程，不增加动作配额。人工 README 新增的可调系数及局部偏好按 mondstadt-preprocessing 的成本视图方案实施，几何认证与真实耗时独立保留。运行近似仅在离线编译实施，尺度与验收见navigation-scene-plan。
+- query保留任意点接入、Dijkstra和非支配时间/体力标签；只验证端点局部接入，不现场补图。所有动作随时竞争、可以重复；默认以时间换算等效地面路程，不增加动作配额。人工 `DEVELOPER_README.md` 新增的可调系数及局部偏好按 mondstadt-preprocessing 的成本视图方案实施，几何认证与真实耗时独立保留。运行近似仅在离线编译实施，尺度与验收见navigation-scene-plan。
 - timing从data/reference/motion-audit/cost-coefficients.json读取已审计速度，统一已有攀爬及交接的已知移动时间。未知切换和下降攻击时间继续显式未知，不填造总时长。
 - planning-resources.toml的数值布局保持原契约，evidence统一引用data/reference/planning-motion-evidence.json；tools中的逐字节重复副本已移除。selection-notes.json是历史选择记录，不作为配置启用。
 
